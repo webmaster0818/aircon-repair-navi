@@ -8,7 +8,7 @@ import FelmatBanner from "@/app/components/FelmatBanner";
 
 export const metadata: Metadata = {
   title:
-    "エアホームのエアコン修理の評判｜口コミ・料金の調査結果【2026年10月】",
+    "エアホームのエアコン修理の評判｜口コミ・料金の調査結果【2026年11月】",
   description:
     "エアコン修理「エアホーム」(横浜市西区)の料金・口コミを公式サイトで調査(2026年10月15日再確認)。基本料金2,980円〜・出張費/見積もり0円・24時間365日受付と、保証・許認可・特定商取引法の表記が非掲載である点、依頼前に確認すべき点を中立的に解説します。",
   alternates: { canonical: "/company/airhome-support" },
@@ -90,7 +90,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "エアホームのエアコン修理の評判｜口コミ・料金の調査結果【2026年10月】",
+    "エアホームのエアコン修理の評判｜口コミ・料金の調査結果【2026年11月】",
   datePublished: "2026-06-28",
   dateModified: "2026-11-20",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -128,7 +128,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             エアホームのエアコン修理の評判
             <br className="hidden md:block" />
-            口コミ・料金の調査結果【2026年10月】
+            口コミ・料金の調査結果【2026年11月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

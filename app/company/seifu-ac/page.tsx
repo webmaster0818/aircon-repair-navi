@@ -8,7 +8,7 @@ import AffiliateBanner from "@/app/components/AffiliateBanner";
 
 export const metadata: Metadata = {
   title:
-    "エアコンクリーニング清風（せいふう）の評判・料金｜第三者の口コミはエキテン1件・運営会社と対応エリア【2026年11月】",
+    "エアコンクリーニング清風（せいふう）の評判・料金｜第三者の口コミはユアマイスター24件・エキテン1件・運営会社と対応エリア【2026年11月】",
   description:
     "エアコンクリーニング専門店「清風」の評判（ユアマイスター2店舗で計24件・エキテン1件）、税込・定額の料金、対応エリア、受付時間、メリットと利用前の注意点を中立的な立場で解説します。",
   alternates: { canonical: "/company/seifu-ac" },
@@ -85,7 +85,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "エアコンクリーニング清風（せいふう）の評判・料金｜第三者の口コミはエキテン1件・運営会社と対応エリア【2026年11月】",
+    "エアコンクリーニング清風（せいふう）の評判・料金｜第三者の口コミはユアマイスター24件・エキテン1件・運営会社と対応エリア【2026年11月】",
   datePublished: "2026-06-28",
   dateModified: "2026-11-24",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -123,7 +123,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             エアコンクリーニング清風（せいふう）の口コミ・評判
             <br className="hidden md:block" />
-            運営会社・料金・対応エリアの調査結果【2026年10月】
+            運営会社・料金・対応エリアの調査結果【2026年11月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

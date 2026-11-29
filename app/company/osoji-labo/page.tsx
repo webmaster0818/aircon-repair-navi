@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: "キャンセルや日程変更はいつまでできますか？",
-    a: "キャンセル・日時変更は前々日までと公式サイトに明記されています。予約日の前々日以降のお客様都合によるキャンセル・日時変更は、見積もり料金の100%がキャンセル料として発生し、不在などで作業ができなかった場合も同額です（2026年11月21日公式確認。8月2日の確認時点では「前日まで」でした）。予定が確定していない場合は、前々日までにご連絡ください。",
+    a: "キャンセル・日時変更は前々日までと公式サイトに明記されています。予約日の前々日以降のお客様都合によるキャンセル・日時変更は、見積もり料金の100%がキャンセル料として発生し、不在などで作業ができなかった場合も同額です（2026年11月29日公式確認。8月2日の確認時点では「前日まで」でした）。予定が確定していない場合は、前々日までにご連絡ください。",
   },
   {
     q: "クレジットカード払いはいつ支払いますか？",
@@ -534,7 +534,7 @@ export default function Page() {
           </section>
 
           <section id="payment" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">支払い方法・キャンセル規定（2026年11月21日 公式確認）</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">支払い方法・キャンセル規定（2026年11月29日 公式確認）</h2>
             <div className="overflow-hidden rounded-2xl border border-slate-200 mb-4">
               <table className="w-full text-[0.95rem]">
                 <tbody>
