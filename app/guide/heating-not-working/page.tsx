@@ -4,13 +4,13 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "エアコンの暖房が効かない・暖まらない原因｜霜取り・ランプ点滅の見分け方【メーカー公式FAQにもとづく】",
+    "エアコンの暖房がつかない・効かない・暖まらない原因｜霜取り・ランプ点滅の見分け方と修理が必要な症状【メーカー公式FAQ・2026年11月】",
   description:
-    "エアコンの暖房が効かない・暖かい風が出ない原因を、ダイキン・パナソニック・日立の公式FAQと三菱電機の取扱説明書にもとづいてご説明します。メーカー別の霜取り運転の時間とランプ点滅、故障を疑う目安（日立は25分以上）、公式が案内する3つの対処、霜取りを減らす設定温度、修理を依頼する判断の基準を掲載しています。",
+    "エアコンの暖房がつかない・効かない・暖かい風が出ない原因を、ダイキン・パナソニック・日立の公式FAQと三菱電機の取扱説明書にもとづいてご説明します。霜取り運転の時間とランプ点滅、お掃除運転・eco機能・外気温による停止、日立が点検を案内している3つの症状、公式の対処と修理の判断基準を掲載しています。",
   alternates: { canonical: "/guide/heating-not-working/" },
 };
 
-const UPDATED = "2026年11月16日";
+const UPDATED = "2026年11月29日";
 
 const faqs = [
   {
@@ -32,6 +32,14 @@ const faqs = [
   {
     q: "自分でできる対処はありますか？",
     a: "ダイキン公式FAQでは、次の3つの対処が案内されています。①エアフィルターのお手入れ（ホコリにより風量が弱くなり、部屋全体が暖まりにくくなるため）、②室外機の吹出口・吸込口まわりの障害物の除去（空気の通り道をふさぐと暖房効果が低下するため）、③本体のリセット（電源プラグまたはエアコン専用ブレーカーを1分OFFにしてから戻す）の順にお試しください（2026年10月27日確認）。",
+  },
+  {
+    q: "暖房がつかない（暖かい風が出ない）場合、修理が必要なのはどのような症状ですか？",
+    a: "日立の公式FAQでは、予熱運転（2〜3分）が終わったあとに次のいずれかに当てはまる場合は、本体の点検・修理が必要として、販売店または修理相談窓口への相談を案内しています（2026年11月29日確認）。①設置直後から暖かい風が出ない、②暖房32℃・風速自動に設定しても暖かい風が出ず、室外機のファンが回らない、③タイマーランプ・みはりランプ・除湿ランプのいずれかが点滅している。③のランプの名称は日立の機種のものです。他社の機種では、取扱説明書の「修理を依頼する症状」をご確認ください。",
+  },
+  {
+    q: "暖房が勝手に止まるのは、霜取り運転以外にどのような原因がありますか？",
+    a: "メーカー公式では、霜取り運転のほかに次の原因が案内されています（2026年11月29日確認）。お掃除機能のある機種は、一定時間を超えて連続運転すると運転を中断してフィルターのおそうじ運転を行います（パナソニック）。日立の「自動クリーン運転」搭載機種は、つけっぱなしの場合24時間ごとにフィルター掃除を行い、クリーンランプが点灯して約11分間送風運転になります。また、外気温が暖房の使用可能な範囲を超えている場合は、製品保護のため運転しないことがあります（日立。範囲は製品により異なるため取扱説明書でご確認ください）。",
   },
   {
     q: "暖房をつけてもしばらく風が出ないのは故障ですか？",
@@ -57,14 +65,14 @@ export default function HeatingNotWorkingPage() {
         <header className="max-w-3xl mx-auto px-5 pt-10 pb-6">
           <p className="text-sm font-semibold tracking-widest text-sky-700 mb-3">症状別ガイド</p>
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
-            暖房が効かない・暖まらない原因と
+            暖房がつかない・効かない原因と
             <br className="hidden md:block" />
             故障と正常動作の見分け方
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-16">最終更新：{UPDATED}</time>
+            <time dateTime="2026-11-29">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -167,6 +175,51 @@ export default function HeatingNotWorkingPage() {
                 雨や雪の寒い日に霜取りが増えるのはこのためであり、故障ではありません。霜取りを早める目的で<strong>室外機に水やお湯をかけることはお控えください</strong>（再凍結や熱交換器・電子部品の故障につながると、公式が注意を促しています）。
               </p>
             </div>
+          </section>
+
+          <section id="other" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">霜取り以外で暖房が止まる・つかない原因（公式FAQ）</h2>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm">
+                <thead>
+                  <tr>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">原因</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">公式の説明</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">対処</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">フィルターのお掃除運転</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">お掃除機能のある機種は、一定時間を超えて連続運転すると運転を中断し、フィルターのおそうじ運転を行います（パナソニック）。日立の「自動クリーン運転」搭載機種は、つけっぱなしの場合24時間ごとにフィルター掃除を行い、クリーンランプが点灯して約11分間送風運転になります</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">終了後に元の運転に戻ります。日立機はリモコンの「停止」または「暖房」ボタンで掃除を中断できます</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">eco機能（省エネ運転）</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">省エネを優先するため、暖まりにくいと感じることがあります（日立）</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">リモコンに「eco」と表示されている場合は、eco機能を解除します</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">外気温が使用範囲外</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">外気温が暖房の使用可能な範囲を超えていると、製品保護のため運転しないことがあります（日立）</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">使用可能な外気温の範囲は製品により異なります。取扱説明書でご確認ください</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="mt-5 rounded-2xl border border-rose-200 bg-rose-50/60 p-5">
+              <p className="font-bold text-rose-800 mb-1">点検・修理の相談が必要な症状（日立公式FAQ）</p>
+              <p className="text-sm leading-7 text-slate-700 mb-2">予熱運転（2〜3分）が終わったあとに次のいずれかに当てはまる場合は、本体の点検・修理が必要と案内されています。</p>
+              <ul className="list-disc pl-6 space-y-1 text-sm leading-7 text-slate-700">
+                <li>設置直後から暖かい風が出ない（本体または据付状態の問題の可能性）</li>
+                <li>暖房32℃・風速自動に設定しても暖かい風が出ず、<strong>室外機のファンが回らない</strong></li>
+                <li>タイマーランプ・みはりランプ・除湿ランプのいずれかが点滅している（日立の機種のランプ名です）</li>
+              </ul>
+              <p className="mt-2 text-sm leading-7 text-slate-700">室外機の状態の見分け方は<Link href="/guide/outdoor-unit-not-working/" className="text-sky-700 underline">室外機が動かない場合のガイド</Link>をご覧ください。他社の機種では、取扱説明書の「修理を依頼する症状」をご確認ください。</p>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-400">
+              ※出典: 日立 kadenfan よくあるご質問「暖房運転しても、部屋が暖まりません。」、パナソニック公式「冬の暖房時、エアコンが勝手に止まる原因は？ 霜取り運転について解説」（いずれも2026年11月29日確認）。
+            </p>
           </section>
 
           <section id="tips" className="scroll-mt-24">
