@@ -225,7 +225,7 @@ export default function Page() {
               口コミで多く見られる「作業後の水漏れ・部品の破損」に備えるうえで重要なのが、<strong className="font-semibold">満足の保証の申し出期限が短い</strong>点です。作業当日に運転して水漏れや異音がないかを確認し、気になる点は3日以内（土日祝を除く）に担当店へお伝えください。料金は「条件があります」と注記されており、本体の両側にファンがある機種はお掃除機能付きの料金になる、土日祝や夜間は受けられない・追加費用がかかる場合がある、作業前に下見の訪問がある、といった条件が公式サイトに記載されています。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
-              他社との料金比較は、首都圏の<Link href="/company/r-cleaning/" className="text-sky-600 underline underline-offset-2">アールクリーニング</Link>（壁掛けキャンペーン価格10,780円）、関東・関西・東海の<Link href="/company/seifu-ac/" className="text-sky-600 underline underline-offset-2">清風</Link>（壁掛け13,200円）など、同日に確認した各社の料金を<Link href="/cost/cleaning-fee/" className="text-sky-600 underline underline-offset-2">エアコンクリーニングの料金相場</Link>とあわせて見ると判断しやすくなります。
+              他社との料金比較は、首都圏の<Link href="/company/r-cleaning/" className="text-sky-600 underline underline-offset-2">アールクリーニング</Link>（壁掛け10,780円・12月1日確認）、関東・関西・東海の<Link href="/company/seifu-ac/" className="text-sky-600 underline underline-offset-2">清風</Link>（壁掛け13,200円）など、同日に確認した各社の料金を<Link href="/cost/cleaning-fee/" className="text-sky-600 underline underline-offset-2">エアコンクリーニングの料金相場</Link>とあわせて見ると判断しやすくなります。
             </p>
             <p className="mt-3 text-xs text-slate-400">出典：ダスキン公式サイト（エアコンクリーニング料金ページ・満足の保証、2026年10月14日確認／料金・キャンペーン表示は11月13日に再確認）。料金の適用条件は担当店にご確認ください。</p>
           </section>
@@ -402,7 +402,7 @@ export default function Page() {
                   {[
                     ["ダスキン", "15,400円（2台セット25,300円）", "26,400円", "2026年10月14日・11月13日（壁掛け）"],
                     ["おそうじ本舗", "通常14,300円（キャンペーン価格13,200円）", "通常24,200円（キャンペーン価格23,100円）", "2026年10月25日"],
-                    ["アールクリーニング", "10,780円（11月30日受付分までの特別価格・通常19,350円）", "18,700円", "2026年10月14日・11月21日"],
+                    ["アールクリーニング", "10,780円（12月1日確認。特別価格・通常価格の表示は11月30日で終了）", "18,700円", "2026年10月14日・12月1日"],
                     ["エアコンクリーニング清風", "13,200円", "18,700円", "2026年10月14日"],
                   ].map(([a, b, c, d], i) => (
                     <tr key={a} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
