@@ -266,6 +266,8 @@ export default function CleaningFeePage() {
                 { href: "/guide/ten-years-no-cleaning/", label: "エアコンを10年掃除していない場合" },
                 { href: "/guide/cleaning-failure/", label: "エアコンクリーニングの失敗を防ぐ方法" },
                 { href: "/guide/duskin-vs-osoujihonpo/", label: "ダスキンとおそうじ本舗の比較" },
+                { href: "/guide/outdoor-unit-cleaning/", label: "エアコンの室外機の掃除方法" },
+                { href: "/guide/internal-clean/", label: "エアコンの内部クリーンとは" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}

@@ -181,6 +181,26 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">エアコンの部品の名称と役割</span>
               <span className="block text-xs text-gray-500">室内機・室外機の各部とメーカー別の呼び方</span>
             </Link>
+            <Link href="/guide/outdoor-unit-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの室外機の掃除方法</span>
+              <span className="block text-xs text-gray-500">メーカー7社が案内する自分でできる範囲</span>
+            </Link>
+            <Link href="/guide/internal-clean/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの内部クリーンとは</span>
+              <span className="block text-xs text-gray-500">メーカー7社の運転時間・電気代</span>
+            </Link>
+            <Link href="/guide/piping-cover/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの配管カバーは必要か</span>
+              <span className="block text-xs text-gray-500">テープ巻きとの違いと料金</span>
+            </Link>
+            <Link href="/guide/vacuum-pumping/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの真空引きとは</span>
+              <span className="block text-xs text-gray-500">メーカー5社の据付説明書の時間と真空度</span>
+            </Link>
+            <Link href="/guide/subsidy/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの補助金（2026年度）</span>
+              <span className="block text-xs text-gray-500">国・東京都・市区5件の金額と条件</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>
