@@ -120,6 +120,21 @@ export default function RepairPricePage() {
           </section>
         ))}
 
+        {/* ルーバー（主ページ: /guide/louver-not-closing/ へ誘導） */}
+        <section id="louver">
+          <h2 className="text-xl font-bold text-slate-900 mb-4 pb-2 border-b-2 border-sky-500">ルーバー（風向板）が動かない・閉まらない場合の修理料金</h2>
+          <p className="text-sm text-gray-700 leading-7">
+            日立の公式「ルームエアコン 修理料金の目安一覧」では、「上下風向板／上下ルーバーが動かない」場合の修理料金の目安（技術料・部品代・出張料の合計・税込）を、
+            ルーバーの交換が<strong>16,000円〜21,000円前後</strong>、ステップモータの交換が<strong>33,000円〜38,000円前後</strong>（いずれも室内機の通常設置の場合）と掲載しています（2026年12月1日確認）。
+            見積もり後に修理をキャンセルした場合は、診断料と出張料の合計5,830円（税込）がかかると記載されています。
+          </p>
+          <p className="text-sm text-gray-700 leading-7 mt-2">
+            停止後にルーバーが開いたままになるのは、内部クリーン運転中など故障ではない場合も多くあります。修理を依頼する前の確認手順と、パナソニックの料金の目安は
+            <Link href="/guide/louver-not-closing/" className="text-sky-700 underline font-bold">エアコンのルーバーが閉まらない・動かない原因と修理料金</Link>でご説明しています。
+          </p>
+          <p className="text-xs text-gray-400 mt-2">出典：日立「ルームエアコン 修理料金の目安一覧」https://kadenfan.hitachi.co.jp/support/repair/raj.html（2026年12月1日確認）。点検の結果により目安を超える場合があります。</p>
+        </section>
+
         {/* Warning */}
         <div className="bg-gray-50 rounded-2xl p-6 border border-gray-200">
           <p className="text-xs text-gray-500 leading-relaxed">
