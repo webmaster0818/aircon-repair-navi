@@ -201,6 +201,26 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">エアコンの補助金（2026年度）</span>
               <span className="block text-xs text-gray-500">国・東京都・市区5件の金額と条件</span>
             </Link>
+            <Link href="/guide/2027-problem/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの2027年問題とは</span>
+              <span className="block text-xs text-gray-500">新しい省エネ基準と今のエアコンへの影響</span>
+            </Link>
+            <Link href="/guide/installation-time/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの取り付け時間</span>
+              <span className="block text-xs text-gray-500">公式の目安と長くなる条件</span>
+            </Link>
+            <Link href="/guide/dedicated-outlet/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの専用コンセントは必要か</span>
+              <span className="block text-xs text-gray-500">100V・200Vの形状と延長コードの禁止</span>
+            </Link>
+            <Link href="/guide/insect-cap/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの防虫キャップは必要か</span>
+              <span className="block text-xs text-gray-500">ドレンホースの虫対策と注意点</span>
+            </Link>
+            <Link href="/guide/kurashi-market-installation/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">くらしのマーケットでエアコン取り付け</span>
+              <span className="block text-xs text-gray-500">相場表示・キャンセル料・補償</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>
