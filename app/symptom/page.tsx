@@ -221,6 +221,26 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">くらしのマーケットでエアコン取り付け</span>
               <span className="block text-xs text-gray-500">相場表示・キャンセル料・補償</span>
             </Link>
+            <Link href="/guide/installation-license/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコン取り付けに資格は必要か</span>
+              <span className="block text-xs text-gray-500">電気工事士が必要な作業・不要な作業</span>
+            </Link>
+            <Link href="/guide/free-collection/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの無料回収は大丈夫か</span>
+              <span className="block text-xs text-gray-500">無許可業者の見分け方と正しい処分方法</span>
+            </Link>
+            <Link href="/guide/rental-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">賃貸のエアコンクリーニングは誰が負担するか</span>
+              <span className="block text-xs text-gray-500">ガイドラインの目安と特約の確認点</span>
+            </Link>
+            <Link href="/guide/cockroach/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンからゴキブリが入る経路と対策</span>
+              <span className="block text-xs text-gray-500">配管穴・ドレンホース・殺虫剤の注意</span>
+            </Link>
+            <Link href="/guide/moving-cost/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの引っ越し（移設）費用</span>
+              <span className="block text-xs text-gray-500">取り外し・取り付けの料金と頼み先</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>
