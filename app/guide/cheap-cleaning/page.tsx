@@ -263,6 +263,48 @@ export default function CheapCleaningPage() {
             <p className="mt-4 text-sm leading-7 text-slate-700">
               おそうじ本舗とダスキンについては、天井埋め込みタイプやオプションを含む料金表を<Link href="/cost/cleaning-fee/" className={linkCls}>エアコンクリーニング料金の比較</Link>に掲載しています。
             </p>
+            <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
+              <p className="font-bold text-slate-800 mb-2">参考：上の8社とは別に確認した事業者（2026年12月2日確認・税込）</p>
+              <p className="text-xs leading-6 text-slate-600 mb-3">
+                上の表の8社（2026年11月20日確認）とは確認日が異なるため、8社の料金の範囲・試算には含めず、同じ項目でそろえて参考として掲載しています。
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full border-collapse text-sm min-w-[960px] bg-white">
+                  <thead>
+                    <tr>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">事業者</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">お掃除機能なし（1台）</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">お掃除機能なし（複数台）</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">お掃除機能付き（1台）</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">お掃除機能付き（複数台）</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">防カビ・抗菌コート</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">室外機</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">出張費・駐車料金</th>
+                      <th className="border border-slate-300 bg-slate-100 px-3 py-2">割引・キャンペーン</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap align-top">
+                        {/* ASP: もしも 7744 承認後に設置 */}
+                        <Link href="/company/osouji-nikotto/" className={linkCls}>おそうじニコッと</Link>
+                      </td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top">11,000円〜</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">エアコン単品の複数台割引は記載なし。好きな4か所を選べるニコッとプラン27,610円の施工事例に「エアコン4台」の掲載あり（台数条件はプランのページに記載なし）</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top">16,500円〜（基本料金＋5,500円）</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">記載なし</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">エアコンクリーニングのページに記載なし</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">エアコンクリーニングのページに記載なし</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">出張費・見積もり費用0円。駐車スペースがない場合は近隣コインパーキング代を負担</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">確認日時点で掲載なし</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-2 text-xs leading-6 text-slate-400 break-all">
+                ※出典：おそうじニコッと「エアコンクリーニング」https://osoujinikotto.site/service/aircon-cleaning/ ・「ニコッとプラン」https://osoujinikotto.site/service/nikotto-plan/ （2026年12月2日確認）。担当する加盟店により対応地域が異なります。名前の似た別の事業者がある点は<Link href="/company/osouji-nikotto/" className={linkCls}>おそうじニコッとのページ</Link>でご説明しています。
+              </p>
+            </div>
           </section>
 
           <section id="how" className="scroll-mt-24">

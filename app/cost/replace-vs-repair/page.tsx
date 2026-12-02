@@ -226,6 +226,13 @@ export default function ReplaceVsRepairPage() {
           </div>
         </section>
 
+        <section>
+          <h2 className="text-xl font-bold text-slate-900 mb-4 pb-2 border-b-2 border-sky-500">店舗・事務所の業務用エアコンの場合</h2>
+          <p className="text-sm leading-7 text-gray-700">
+            本ページの判断基準は家庭用ルームエアコンを想定しています。店舗・事務所の業務用エアコンは、機器代に加えて形状ごとの設置工事費がかかり、フロン排出抑制法による点検・フロン類の回収の義務もあるため、家庭用とは費用の構成が異なります。業務用エアコンの交換工事費・延長保証の一例として、<Link href="/company/aircon-jp/" className="text-sky-700 underline">エアコンJP（業務用エアコン交換）の料金・保証</Link>に公式情報を整理しています（2026年12月2日確認）。
+          </p>
+        </section>
+
         {/* CTA */}
         <div className="bg-[var(--color-brand)] rounded-2xl p-8 text-center text-white">
           <h2 className="text-xl font-bold mb-3">専門業者へのご相談</h2>

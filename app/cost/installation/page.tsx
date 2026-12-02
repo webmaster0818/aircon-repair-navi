@@ -226,6 +226,9 @@ export default function InstallationCostPage() {
               取り付け後の施工不良や室内機の脱落などのトラブルへの対処は、<Link href="/guide/installation-trouble/" className="text-sky-600 underline underline-offset-2">取り付け工事のトラブルの対処</Link>でご説明しています。
               既存のエアコンを修理するか買い替えるかの判断は<Link href="/cost/replace-vs-repair/" className="text-sky-600 underline underline-offset-2">修理と買い替えの比較</Link>を、修理を依頼する業者は<Link href="/ranking/" className="text-sky-600 underline underline-offset-2">エアコン修理業者ランキング</Link>をご覧ください。
             </p>
+            <p className="mt-4 text-sm leading-7 text-slate-700">
+              本ページの料金は家庭用ルームエアコンの標準工事です。店舗・事務所の業務用エアコンは形状ごとに設置工事費が異なり、たとえばエアコンJPは天井カセット形の設置標準工事費を85,000円〜（税込）と案内しています（2026年12月2日確認）。詳しくは<Link href="/company/aircon-jp/" className="text-sky-600 underline underline-offset-2">エアコンJP（業務用エアコン交換）の料金・保証</Link>をご覧ください。
+            </p>
           </section>
 
           <section id="faq" className="scroll-mt-24">
