@@ -273,6 +273,8 @@ export default function CleaningFeePage() {
                 { href: "/guide/internal-clean/", label: "エアコンの内部クリーンとは" },
                 { href: "/guide/rental-cleaning/", label: "賃貸のエアコンクリーニングは誰が負担するか" },
                 { href: "/guide/cockroach/", label: "エアコンからゴキブリが入る経路と対策" },
+                { href: "/guide/kurashi-market-cleaning/", label: "くらしのマーケットのエアコンクリーニング料金" },
+                { href: "/guide/cleaning-detergent/", label: "エアコン掃除に使える洗剤" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}

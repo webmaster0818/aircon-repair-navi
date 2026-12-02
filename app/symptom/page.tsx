@@ -241,6 +241,22 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">エアコンの引っ越し（移設）費用</span>
               <span className="block text-xs text-gray-500">取り外し・取り付けの料金と頼み先</span>
             </Link>
+            <Link href="/guide/breaker-trips/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンでブレーカーが落ちる原因と対処</span>
+              <span className="block text-xs text-gray-500">契約アンペア・セーブ運転・漏電の見分け方</span>
+            </Link>
+            <Link href="/guide/heating-smell/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの暖房が臭い原因と対処</span>
+              <span className="block text-xs text-gray-500">においの種類別の見分け方と試運転</span>
+            </Link>
+            <Link href="/guide/cleaning-detergent/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコン掃除に使える洗剤</span>
+              <span className="block text-xs text-gray-500">メーカー5社の取扱説明書で比較</span>
+            </Link>
+            <Link href="/guide/kurashi-market-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">くらしのマーケットのエアコンクリーニング料金</span>
+              <span className="block text-xs text-gray-500">相場表示・掲載価格の分布・キャンセル料</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>
