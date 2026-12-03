@@ -277,6 +277,10 @@ export default function CleaningFeePage() {
                 { href: "/guide/cleaning-detergent/", label: "エアコン掃除に使える洗剤" },
                 { href: "/guide/mold-prevention/", label: "エアコンのカビ予防" },
                 { href: "/guide/hitachi-freeze-wash/", label: "日立の凍結洗浄とは" },
+                { href: "/guide/floor-standing-cleaning/", label: "床置きエアコンのクリーニング料金" },
+                { href: "/guide/window-aircon-cleaning/", label: "窓用エアコンのクリーニング" },
+                { href: "/guide/panasonic-cleaning/", label: "パナソニックのエアコンクリーニング料金" },
+                { href: "/guide/cainz-cleaning/", label: "カインズのエアコンクリーニング料金" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}

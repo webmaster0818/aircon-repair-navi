@@ -277,6 +277,7 @@ export default function InstallationCostPage() {
                 { href: "/guide/pipe-reuse/", label: "エアコンの配管は再利用できるか" },
                 { href: "/guide/outdoor-unit-location/", label: "エアコン室外機の設置場所" },
                 { href: "/guide/outdoor-unit-ceiling/", label: "室外機の天吊り（公団吊り）の工事費" },
+                { href: "/guide/used-aircon-installation/", label: "中古エアコンの取り付け" },
                 { href: "/cost/replace-vs-repair/", label: "修理と買い替えの比較" },
                 { href: "/cost/repair-price/", label: "エアコン修理費用の相場" },
                 { href: "/guide/lifespan/", label: "エアコンの寿命と買い替えの判断" },

@@ -277,6 +277,26 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">室外機の天吊り（公団吊り）の工事費</span>
               <span className="block text-xs text-gray-500">販売店3社の料金と修理費の差</span>
             </Link>
+            <Link href="/guide/floor-standing-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">床置きエアコンのクリーニング料金</span>
+              <span className="block text-xs text-gray-500">対応する業者と壁掛けとの価格差</span>
+            </Link>
+            <Link href="/guide/window-aircon-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">窓用エアコンのクリーニング</span>
+              <span className="block text-xs text-gray-500">対応業者の料金と自分でできるお手入れ</span>
+            </Link>
+            <Link href="/guide/panasonic-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">パナソニックのエアコンクリーニング料金</span>
+              <span className="block text-xs text-gray-500">2つのコースの違いと対象外の機種</span>
+            </Link>
+            <Link href="/guide/cainz-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">カインズのエアコンクリーニング料金</span>
+              <span className="block text-xs text-gray-500">台数別の料金と申し込みの流れ</span>
+            </Link>
+            <Link href="/guide/used-aircon-installation/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">中古エアコンの取り付け</span>
+              <span className="block text-xs text-gray-500">依頼先・料金の目安と購入前の確認事項</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>
