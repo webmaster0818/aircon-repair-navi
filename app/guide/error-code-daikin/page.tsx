@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   title:
     "ダイキンエアコンのエラーコード一覧【家庭用】U4・E7・A3など主要コードの意味・対処・修理費用",
   description:
-    "ダイキン家庭用ルームエアコンのエラーコードを、公式データベース（エラーコード検索）にもとづいてご説明します。U4（室内外通信）・E7（ファンモータ）・A3（ドレン）・A5（凍結防止）・U0（冷媒不足）など主要16コードの意味・想定要因と、ご自身で安全に確認できる範囲、修理費用の目安を掲載しています。",
+    "ダイキン家庭用ルームエアコンのエラーコードを公式データベースにもとづいてご説明します。U4・E7・A3・A5・U0など主要16コードの意味と対処、修理費用の目安、暖房中に温風が止まる霜取り運転との見分け方を掲載しています。",
   alternates: { canonical: "/guide/error-code-daikin/" },
 };
 
-const UPDATED = "2026年11月18日";
+const UPDATED = "2026年12月3日";
 
 const codes = [
   { code: "U4", fee: "30,000〜105,000円", mean: "室内機と室外機間の通信不具合による停止", cause: "室内/室外プリント基板・室外ファンモータ・内外連絡線の接続部・ノイズ等の外的要因", self: "電源プラグ(ブレーカー)を入れ直し、再発するかを確認します" },
@@ -49,6 +49,10 @@ const faqs = [
     a: "修理内容により大きく異なります。当サイトが確認したダイキン公式の目安では、エラーコード別の修理目安は、A1が30,000〜55,000円、A3が30,000〜80,000円、U4が30,000〜105,000円、U0が30,000〜111,000円です（税込・出張料等を含む・保証期間終了後）。点検後に修理しなかった場合も、出張点検費8,500〜25,300円がかかります（いずれも2026年11月18日確認）。早見表に各コードの目安を載せています。詳しくは、メーカー修理費用の比較ページをご覧ください。",
   },
   {
+    q: "暖房中に温風が止まり、エラーコードが表示されない場合は故障ですか？",
+    a: "エラーコードが表示されず、しばらくすると暖房が再開する場合は、霜取り運転の可能性があります。ダイキン公式FAQ「霜取り運転とは」（2026年12月3日確認）では、暖房運転中に室外機の熱交換器に付いた霜を溶かすため、暖房運転を一時的に止めて霜取り運転を行うこと、その間は暖かい風が出ないものの、しばらくすると暖房運転が再開することが説明されています。霜取り運転が頻繁な場合は、暖房の設定温度を1〜2℃下げる、室外機の前の障害物や積もった雪を取り除く、という対処が案内されています。なお、このFAQは公式サイトでは店舗・オフィスエアコンの分類に掲載されているため、ルームエアコンの細かな動作（ランプ表示など）はお使いの機種の取扱説明書もあわせてご確認ください。暖房が再開しない場合やエラーコードが表示される場合は、早見表のコードをご確認のうえ点検をご依頼ください。",
+  },
+  {
     q: "他のメーカーのエラーコードも確認できますか？",
     a: "各社が公式のエラーコード検索・FAQを用意しています（パナソニック・三菱・日立・シャープなど）。当サイトでは、症状別ページ（エラーコードが出る）で一般的な切り分けの手順をご説明しています。メーカーごとの窓口は、修理の依頼先のガイドに掲載しています。",
   },
@@ -75,7 +79,7 @@ export default function ErrorCodeDaikinPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-18">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-03">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -154,6 +158,46 @@ export default function ErrorCodeDaikinPage() {
             </div>
           </section>
 
+          <section id="defrost" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">暖房中に温風が止まる場合：エラーか霜取り運転かの見分け方</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-4">
+              冬の暖房中に温風が止まっても、エラーコードが表示されない場合は、故障ではなく<strong className="font-semibold text-slate-900">霜取り運転</strong>の可能性があります。
+              ダイキン公式FAQ「霜取り運転とは」（2026年12月3日確認）の説明をもとに、見分け方を整理しました。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[620px]">
+                <thead>
+                  <tr>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">状態</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">考えられること</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">対応</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">温風が止まるが、エラーコードは表示されず、しばらくすると暖房が再開する</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">霜取り運転（室外機に付いた霜を自動で溶かす機能）。公式は、故障と勘違いされることもあると説明しています</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">そのままお待ちください。室内機から「プシュー」「シャー」「ポコポコ」という冷媒の流れる音がしても、公式では故障ではないとされています</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">霜取り運転が頻繁に起こる</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">室外機に霜が付きやすい状態</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">公式の案内どおり、暖房の設定温度を1〜2℃下げる／室外機の前の障害物を取り除く／雪が積もっていれば取り除く</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">暖房が再開しない、または運転ランプの点滅・エラーコードが表示される</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">霜取り運転以外の不具合の可能性</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6"><a href="#table" className="text-sky-600 underline underline-offset-2">早見表</a>でコードを確認し、再発する場合は点検をご依頼ください</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-400">
+              ※出典: ダイキン公式FAQ「霜取り運転とは」(daikincc.com/faq/customer/web/knowledge2841.html・2026年12月3日確認)。このFAQは公式サイトで「店舗・オフィスエアコン」の分類に掲載されています。霜取り運転の仕組み（暖房中は室外機の熱交換器が冷たくなり霜が付く）はヒートポンプ式の暖房に共通するものですが、ルームエアコンでのランプ表示や所要時間は機種によって異なるため、お使いの機種の取扱説明書をご確認ください。所要時間は公式FAQに記載がないため、当サイトでは記載していません。
+              暖房が効かない場合のほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
+            </p>
+          </section>
+
           <section id="cost" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">エラーコード別の修理費用の目安</h2>
             <p className="text-sm leading-7 text-slate-700">
@@ -183,6 +227,7 @@ export default function ErrorCodeDaikinPage() {
               <ul className="space-y-1">
                 <li>・ダイキン公式「エラーコード検索」(daikincc.com/errorcode/)の家庭用ルームエアコン公表データ(2026年10月25日確認)</li>
                 <li>・ダイキン公式FAQ「運転ランプが点滅する・エラーコードが表示される（修理金額）」「出張(引取)点検費のご案内」(2026年11月18日確認)</li>
+                <li>・ダイキン公式FAQ「霜取り運転とは」(daikincc.com/faq/customer/web/knowledge2841.html・2026年12月3日確認)</li>
                 <li>・修理費用の目安額：当サイトの各費用ガイドの調査値（確認日は各ページに明記）</li>
                 
               </ul>
@@ -196,6 +241,7 @@ export default function ErrorCodeDaikinPage() {
               {[
                 { href: "/guide/error-code-mitsubishi/", label: "三菱(霧ヶ峰)のランプ点滅・エラー表示" },
                 { href: "/symptom/error-code/", label: "エラーコードが出る(症状別の切り分け)" },
+                { href: "/guide/heating-not-working/", label: "暖房が効かない・暖まらない原因" },
                 { href: "/cost/maker-repair-fee/", label: "メーカー修理費用の比較" },
                 { href: "/guide/where-to-repair/", label: "エアコン修理の依頼先の選び方" },
                 { href: "/ranking", label: "エアコン修理業者ランキング" },
