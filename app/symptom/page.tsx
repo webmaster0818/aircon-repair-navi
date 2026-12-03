@@ -257,6 +257,26 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">くらしのマーケットのエアコンクリーニング料金</span>
               <span className="block text-xs text-gray-500">相場表示・掲載価格の分布・キャンセル料</span>
             </Link>
+            <Link href="/guide/mold-prevention/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンのカビ予防</span>
+              <span className="block text-xs text-gray-500">乾燥運転の時間とフィルター掃除の目安</span>
+            </Link>
+            <Link href="/guide/hitachi-freeze-wash/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">日立の凍結洗浄とは</span>
+              <span className="block text-xs text-gray-500">動く条件・時間・電気代と使い方</span>
+            </Link>
+            <Link href="/guide/pipe-reuse/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの配管は再利用できるか</span>
+              <span className="block text-xs text-gray-500">メーカーの条件と洗浄が要る場合</span>
+            </Link>
+            <Link href="/guide/outdoor-unit-location/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコン室外機の設置場所</span>
+              <span className="block text-xs text-gray-500">必要なスペースと避ける場所</span>
+            </Link>
+            <Link href="/guide/outdoor-unit-ceiling/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">室外機の天吊り（公団吊り）の工事費</span>
+              <span className="block text-xs text-gray-500">販売店3社の料金と修理費の差</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>
