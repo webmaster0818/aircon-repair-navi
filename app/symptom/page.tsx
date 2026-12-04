@@ -297,6 +297,26 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">中古エアコンの取り付け</span>
               <span className="block text-xs text-gray-500">依頼先・料金の目安と購入前の確認事項</span>
             </Link>
+            <Link href="/guide/vent-water-droplets/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの吹き出し口に水滴がつく原因</span>
+              <span className="block text-xs text-gray-500">風向板の向き・湿度と試す順番</span>
+            </Link>
+            <Link href="/guide/pipe-hole-position/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの配管穴の位置と大きさ</span>
+              <span className="block text-xs text-gray-500">穴径φ65mmと買い替え時の確認点</span>
+            </Link>
+            <Link href="/guide/condo-installation/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">マンションでのエアコン取り付け</span>
+              <span className="block text-xs text-gray-500">管理規約で申請が要る工事と室外機の置き場所</span>
+            </Link>
+            <Link href="/guide/outdoor-unit-rust/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">室外機の錆と塩害対策</span>
+              <span className="block text-xs text-gray-500">耐塩害仕様の目安と点検を頼む目安</span>
+            </Link>
+            <Link href="/guide/r22/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">R22のエアコンは使い続けられるか</span>
+              <span className="block text-xs text-gray-500">生産全廃後の修理と買い替えの判断</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>
