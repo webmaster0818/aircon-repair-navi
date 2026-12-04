@@ -281,6 +281,9 @@ export default function CleaningFeePage() {
                 { href: "/guide/window-aircon-cleaning/", label: "窓用エアコンのクリーニング" },
                 { href: "/guide/panasonic-cleaning/", label: "パナソニックのエアコンクリーニング料金" },
                 { href: "/guide/cainz-cleaning/", label: "カインズのエアコンクリーニング料金" },
+                { href: "/guide/palsystem-cleaning/", label: "パルシステムのエアコンクリーニング料金" },
+                { href: "/guide/cleaning-estimate/", label: "エアコンクリーニングの見積もりで確認すること" },
+                { href: "/guide/leak-after-cleaning/", label: "エアコンクリーニング後の水漏れ" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}

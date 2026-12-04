@@ -317,6 +317,14 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">R22のエアコンは使い続けられるか</span>
               <span className="block text-xs text-gray-500">生産全廃後の修理と買い替えの判断</span>
             </Link>
+            <Link href="/guide/leak-after-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンクリーニング後に水漏れした場合</span>
+              <span className="block text-xs text-gray-500">確認の手順と依頼先への連絡期限</span>
+            </Link>
+            <Link href="/guide/rental-hole-drilling/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">賃貸でエアコンの穴あけはできるか</span>
+              <span className="block text-xs text-gray-500">承諾の取り方と退去時の負担</span>
+            </Link>
             <Link href="/ranking" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理業者ランキング</span>
               <span className="block text-xs text-gray-500">編集部が比較した修理業者の一覧</span>

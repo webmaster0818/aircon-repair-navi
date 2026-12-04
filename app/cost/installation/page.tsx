@@ -282,6 +282,7 @@ export default function InstallationCostPage() {
                 { href: "/guide/condo-installation/", label: "マンションでのエアコン取り付け" },
                 { href: "/guide/outdoor-unit-rust/", label: "室外機の錆と塩害対策" },
                 { href: "/guide/r22/", label: "R22のエアコンは使い続けられるか" },
+                { href: "/guide/rental-hole-drilling/", label: "賃貸でエアコンの穴あけはできるか" },
                 { href: "/cost/replace-vs-repair/", label: "修理と買い替えの比較" },
                 { href: "/cost/repair-price/", label: "エアコン修理費用の相場" },
                 { href: "/guide/lifespan/", label: "エアコンの寿命と買い替えの判断" },
