@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/error-code-hitachi/" },
 };
 
-const UPDATED = "2026年11月22日";
+const UPDATED = "2026年12月4日";
 const CHECKED = "2026年11月22日確認";
 
 const timerLamp = [
@@ -96,7 +96,7 @@ export default function ErrorCodeHitachiPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-22">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-04">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -113,6 +113,9 @@ export default function ErrorCodeHitachiPage() {
               <li>電源プラグを抜くかブレーカーを切り、約3分後に入れ直して運転します。</li>
               <li>それでも点滅する場合は使用を中止し、販売店または日立の修理窓口に、メモした回数を伝えて点検を依頼します。</li>
             </ol>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              <strong className="font-semibold text-slate-900">暖房中に風が止まり、運転ランプが点灯と減光を繰り返す場合</strong>は、日立公式FAQでは予熱運転（2〜3分）または室外機の霜取り運転（霜の付き具合により5〜22分）中であり、故障ではないとされています。霜取りが終わると暖房は自動で再開します。25分以上たっても点滅が止まらない場合は点検の相談が案内されています（2026年12月4日再確認）。暖房が効かないほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
+            </p>
           </div>
         </div>
 
@@ -269,10 +272,10 @@ export default function ErrorCodeHitachiPage() {
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">出典・注記</h2>
             <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-sm leading-7 text-slate-600">
               <ul className="space-y-1">
-                <li>・日立公式FAQ（kadenfan.hitachi.co.jp/support/ra/q_a/ の a42・post-97・post-98・post-141・post-145・a33・a10）</li>
+                <li>・日立公式FAQ（kadenfan.hitachi.co.jp/support/ra/q_a/ の a42・post-97・post-98・post-141・post-145・a33・a10。2026年12月4日時点では www.kadenova.global/ja-jp/hitachi/support/ra/q_a/ に転送されます）</li>
                 <li>・日立ルームエアコン取扱説明書（RAS-XC2226S ほか）</li>
                 <li>・日立公式「ルームエアコン 修理料金の目安」「出張修理のご依頼」「修理のご相談」</li>
-                <li>・確認日：いずれも2026年11月22日</li>
+                <li>・確認日：いずれも2026年11月22日（a10「暖房運転時、運転ランプが点滅します。」は2026年12月4日に再確認）</li>
               </ul>
               <p className="mt-2">ランプ表示は機種によって異なると公式に注記されています。正確な内容はお使いの機種の取扱説明書でご確認ください。本記事は依頼の判断にお役立ていただくためのもので、分解・修理はメーカーまたは専門業者へご依頼ください。</p>
             </div>
@@ -285,6 +288,7 @@ export default function ErrorCodeHitachiPage() {
                 { href: "/symptom/error-code/", label: "エラーコードが出る（症状別の切り分け）" },
                 { href: "/guide/error-code-daikin/", label: "ダイキンのエラーコード一覧" },
                 { href: "/guide/error-code-mitsubishi/", label: "三菱(霧ヶ峰)のランプ点滅・エラー表示" },
+                { href: "/guide/heating-not-working/", label: "暖房が効かない・暖まらない原因" },
                 { href: "/cost/maker-repair-fee/", label: "メーカー修理費用の比較" },
                 { href: "/guide/where-to-repair/", label: "エアコン修理の依頼先の選び方" },
                 { href: "/ranking/", label: "エアコン修理業者ランキング" },
