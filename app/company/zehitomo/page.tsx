@@ -4,6 +4,9 @@ import Link from "next/link";
 import Breadcrumb from "@/app/components/Breadcrumb";
 import SiteShot from "@/app/components/SiteShot";
 
+// ゼヒトモ A8アフィリエイト(2026-12-04設置・A8 s00000026122001 提携承認)。1文字も改変しないこと。
+const ZEHITOMO_A8_HTML = `<a href="https://px.a8.net/svt/ejp?a8mat=4BIH3G+728DCI+5LK4+5YJRM" rel="sponsored nofollow">ゼヒトモ</a>     <img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIH3G+728DCI+5LK4+5YJRM" alt="">`;
+
 export const metadata: Metadata = {
   title:
     "ゼヒトモの評判・口コミ・レビュー｜公式4.81とみん評2.84の違い、エアコン修理の料金【2026年11月】",
@@ -390,9 +393,9 @@ export default function Page() {
             <div className="mt-8 rounded-2xl bg-[var(--color-brand)] p-7 text-center text-white">
               <p className="text-lg font-bold mb-2">複数の業者を比較して選びたい方へ</p>
               <p className="text-sky-100 text-sm mb-5">フォームに入力すると、プロからの提案と費用の目安をご確認いただけます。</p>
-              <a href="https://www.zehitomo.com/" target="_blank" rel="noopener noreferrer" className="inline-block rounded-full bg-white px-7 py-3 font-bold text-sky-800 hover:bg-sky-50 transition-colors">
-                ゼヒトモ公式サイトを見る
-              </a>
+              <p className="mb-2"><span className="inline-block rounded bg-white/20 px-2 py-0.5 text-xs font-bold tracking-wider">PR</span> <span className="text-sm text-sky-100">ゼヒトモ公式サイト（提携リンク）</span></p>
+              {/* A8発行コード(s00000026122001)のバイト厳密一致。改変は rel への sponsored 付与のみ。リンクURLと0.gifは対で残す */}
+              <div className="[&_a]:inline-block [&_a]:rounded-full [&_a]:bg-white [&_a]:px-7 [&_a]:py-3 [&_a]:font-bold [&_a]:text-sky-800 [&_a:hover]:bg-sky-50" dangerouslySetInnerHTML={{ __html: ZEHITOMO_A8_HTML }} />
             </div>
           </section>
 
