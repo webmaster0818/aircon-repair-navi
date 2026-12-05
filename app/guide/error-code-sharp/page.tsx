@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/error-code-sharp/" },
 };
 
-const UPDATED = "2026年11月22日";
+const UPDATED = "2026年12月5日";
 const CHECKED = "2026年11月22日確認";
 
 const selfCheck = [
@@ -76,7 +76,7 @@ export default function ErrorCodeSharpPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-22">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-05">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -93,6 +93,9 @@ export default function ErrorCodeSharpPage() {
               <li>1分以上たってから電源プラグを差し込み、運転します。</li>
               <li>再び点滅する場合はエラー番号を確認し、下の表に該当しない番号であれば販売店または修理窓口にご連絡ください。</li>
             </ol>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              <strong className="font-semibold text-slate-900">暖房中に風が止まり、運転ランプ（緑）がゆっくり点滅する場合</strong>は、取扱説明書（AY-L22EE8 ほか L-EE8シリーズ）では霜取り運転中とされています。霜取り運転は約5〜10分で、終了後約1〜5分で温風が出ます（2026年12月5日再確認）。3つのランプが順に点滅する異常表示とは異なります。暖房が効かないほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
+            </p>
           </div>
         </div>
 
@@ -237,7 +240,7 @@ export default function ErrorCodeSharpPage() {
                 <li>・シャープ ルームエアコン取扱説明書（L-EE8・L-N・Sシリーズ）</li>
                 <li>・シャープ公式「故障診断ナビ」ルームエアコン（cs.sharp.co.jp）</li>
                 <li>・シャープ公式「修理料金の目安 エアコン」「修理の電話相談窓口」</li>
-                <li>・確認日：いずれも2026年11月22日</li>
+                <li>・確認日：いずれも2026年11月22日（霜取り運転の時間は、取扱説明書 AY-L22EE8 ほか〈jp.sharp/support/air_con/doc/ayl22_63ee8_mn.pdf〉の「霜取り運転について」で2026年12月5日に再確認）</li>
               </ul>
               <p className="mt-2">表示の内容・確認方法は機種によって異なる場合があります。正確な内容はお使いの機種の取扱説明書でご確認ください。本記事は依頼の判断にお役立ていただくためのもので、分解・修理はメーカーまたは専門業者へご依頼ください。</p>
             </div>
@@ -251,6 +254,7 @@ export default function ErrorCodeSharpPage() {
                 { href: "/guide/error-code-panasonic/", label: "パナソニックのエラーコード一覧" },
                 { href: "/guide/error-code-daikin/", label: "ダイキンのエラーコード一覧" },
                 { href: "/guide/error-code-hitachi/", label: "日立(白くまくん)のランプ点滅の意味" },
+                { href: "/guide/heating-not-working/", label: "暖房が効かない・暖まらない原因" },
                 { href: "/cost/maker-repair-fee/", label: "メーカー修理費用の比較" },
                 { href: "/ranking/", label: "エアコン修理業者ランキング" },
               ].map((l) => (

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/error-code-panasonic/" },
 };
 
-const UPDATED = "2026年11月22日";
+const UPDATED = "2026年12月5日";
 const CHECKED = "2026年11月22日確認";
 
 const codes = [
@@ -77,7 +77,7 @@ export default function ErrorCodePanasonicPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-22">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-05">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -93,6 +93,9 @@ export default function ErrorCodePanasonicPage() {
               <li>一覧表でコードの意味を確認します。H00は異常なし、H96は設置時の試運転でのみ表示されるコードです。</li>
               <li>それ以外のコードの場合は、コードと品番を控えて、パナソニックの修理窓口または販売店にご相談ください。</li>
             </ol>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              <strong className="font-semibold text-slate-900">暖房中に風が止まり、運転ランプが点滅する場合</strong>は、パナソニック公式の案内では室外機の霜取り運転中であり、ルーバーが開いたまま暖房が止まります。最長で12分程度かかることがありますが故障ではなく、終わると運転ランプが点灯に変わって暖房を再開します（2026年12月5日再確認）。タイマーランプの点滅とは意味が異なります。暖房が効かないほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
+            </p>
           </div>
         </div>
 
@@ -211,7 +214,7 @@ export default function ErrorCodePanasonicPage() {
                 <li>・パナソニック公式FAQ（jpn.faq.panasonic.com）a_id/9669・26922・63915</li>
                 <li>・パナソニック公式「エアコン サポート」（panasonic.jp/aircon/support.html）</li>
                 <li>・パナソニック「自己診断コード早見表（携帯版）」（is.jp.panasonic.com・一覧外のコードの参照先として）</li>
-                <li>・確認日：いずれも2026年11月22日</li>
+                <li>・確認日：いずれも2026年11月22日（暖房中の運転ランプ点滅は、パナソニック公式「冬の暖房時、エアコンが勝手に止まる原因は？」panasonic.jp/aircon/contents/defrosting.html で2026年12月5日に再確認）</li>
               </ul>
               <p className="mt-2">表示の内容・確認方法は機種によって異なる場合があります。正確な内容はお使いの機種の取扱説明書でご確認ください。本記事は依頼の判断にお役立ていただくためのもので、分解・修理はメーカーまたは専門業者へご依頼ください。</p>
             </div>
@@ -225,6 +228,7 @@ export default function ErrorCodePanasonicPage() {
                 { href: "/guide/error-code-daikin/", label: "ダイキンのエラーコード一覧" },
                 { href: "/guide/error-code-hitachi/", label: "日立(白くまくん)のランプ点滅の意味" },
                 { href: "/guide/error-code-mitsubishi/", label: "三菱(霧ヶ峰)のランプ点滅・エラー表示" },
+                { href: "/guide/heating-not-working/", label: "暖房が効かない・暖まらない原因" },
                 { href: "/cost/maker-repair-fee/", label: "メーカー修理費用の比較" },
                 { href: "/ranking/", label: "エアコン修理業者ランキング" },
               ].map((l) => (

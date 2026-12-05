@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/error-code-toshiba/" },
 };
 
-const UPDATED = "2026年11月22日";
+const UPDATED = "2026年12月5日";
 const CHECKED = "2026年11月22日確認";
 
 const known = [
@@ -82,7 +82,7 @@ export default function ErrorCodeToshibaPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-22">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-05">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -99,6 +99,9 @@ export default function ErrorCodeToshibaPage() {
               <li>運転ランプの点滅回数と、タイマーランプの状態（点灯・消灯・点滅の回数）をメモします。リモコンにコードが出ている場合はコードも控えます。</li>
               <li>運転を停止し、販売店または東芝の修理窓口に、メモした内容を伝えて相談します。</li>
             </ol>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              <strong className="font-semibold text-slate-900">暖房中に温風が止まる場合</strong>は、東芝ライフスタイル公式FAQでは室外機の霜取り運転（除霜運転）の可能性があり、一回あたり最長約15分程度の正常な動作とされています。終わると自動的に暖房運転を再開し、その間に室外機から水や湯気が出ることもあります（2026年12月5日再確認・id=718）。暖房が効かないほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
+            </p>
           </div>
         </div>
 
@@ -232,7 +235,7 @@ export default function ErrorCodeToshibaPage() {
                 <li>・東芝ライフスタイル公式FAQ（faq-toshiba-lifestyle.dga.jp）id=2411・2580・708・2497・718・2028</li>
                 <li>・東芝ルームエアコン取扱説明書・据付説明書（RAS-U221/251/281XT）</li>
                 <li>・東芝ライフスタイル公式「修理料金の目安 ルームエアコン」「お問い合わせ・修理のご依頼」</li>
-                <li>・確認日：いずれも2026年11月22日</li>
+                <li>・確認日：いずれも2026年11月22日（霜取り運転〈id=718「暖房中に止まってしまう（除霜運転）」〉は2026年12月5日に再確認）</li>
               </ul>
               <p className="mt-2">表示の内容は機種によって異なる場合があります。正確な内容はお使いの機種の取扱説明書でご確認ください。本記事は依頼の判断にお役立ていただくためのもので、分解・修理はメーカーまたは専門業者へご依頼ください。</p>
             </div>
@@ -246,6 +249,7 @@ export default function ErrorCodeToshibaPage() {
                 { href: "/guide/error-code-hitachi/", label: "日立(白くまくん)のランプ点滅の意味" },
                 { href: "/guide/error-code-daikin/", label: "ダイキンのエラーコード一覧" },
                 { href: "/guide/error-code-mitsubishi/", label: "三菱(霧ヶ峰)のランプ点滅・エラー表示" },
+                { href: "/guide/heating-not-working/", label: "暖房が効かない・暖まらない原因" },
                 { href: "/cost/maker-repair-fee/", label: "メーカー修理費用の比較" },
                 { href: "/ranking/", label: "エアコン修理業者ランキング" },
               ].map((l) => (
