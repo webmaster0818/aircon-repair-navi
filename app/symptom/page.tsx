@@ -261,6 +261,10 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">エアコンのカビ予防</span>
               <span className="block text-xs text-gray-500">乾燥運転の時間とフィルター掃除の目安</span>
             </Link>
+            <Link href="/guide/eolia-kabi-mihari/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エオリアのカビみはりとは</span>
+              <span className="block text-xs text-gray-500">停止中に動く条件と対応シリーズ</span>
+            </Link>
             <Link href="/guide/hitachi-freeze-wash/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">日立の凍結洗浄とは</span>
               <span className="block text-xs text-gray-500">動く条件・時間・電気代と使い方</span>
@@ -308,6 +312,10 @@ export default function SymptomHubPage() {
             <Link href="/guide/condo-installation/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">マンションでのエアコン取り付け</span>
               <span className="block text-xs text-gray-500">管理規約で申請が要る工事と室外機の置き場所</span>
+            </Link>
+            <Link href="/guide/installation-timing/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの取り付け時期</span>
+              <span className="block text-xs text-gray-500">月別の価格の動きと工事が混み合う時期</span>
             </Link>
             <Link href="/guide/outdoor-unit-rust/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">室外機の錆と塩害対策</span>

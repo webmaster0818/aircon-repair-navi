@@ -268,6 +268,7 @@ export default function InstallationCostPage() {
                 { href: "/guide/vacuum-pumping/", label: "エアコンの真空引きとは" },
                 { href: "/guide/subsidy/", label: "エアコンの補助金（2026年度）" },
                 { href: "/guide/installation-time/", label: "エアコンの取り付け時間" },
+                { href: "/guide/installation-timing/", label: "エアコンの取り付け時期" },
                 { href: "/guide/dedicated-outlet/", label: "エアコンの専用コンセントは必要か" },
                 { href: "/guide/installation-license/", label: "エアコン取り付けに資格は必要か" },
                 { href: "/guide/free-collection/", label: "エアコンの無料回収は大丈夫か" },

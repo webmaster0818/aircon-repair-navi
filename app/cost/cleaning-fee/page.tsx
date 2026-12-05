@@ -271,6 +271,7 @@ export default function CleaningFeePage() {
                 { href: "/guide/duskin-vs-osoujihonpo/", label: "ダスキンとおそうじ本舗の比較" },
                 { href: "/guide/outdoor-unit-cleaning/", label: "エアコンの室外機の掃除方法" },
                 { href: "/guide/internal-clean/", label: "エアコンの内部クリーンとは" },
+                { href: "/guide/eolia-kabi-mihari/", label: "エオリアのカビみはりとは" },
                 { href: "/guide/rental-cleaning/", label: "賃貸のエアコンクリーニングは誰が負担するか" },
                 { href: "/guide/cockroach/", label: "エアコンからゴキブリが入る経路と対策" },
                 { href: "/guide/kurashi-market-cleaning/", label: "くらしのマーケットのエアコンクリーニング料金" },
