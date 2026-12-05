@@ -284,6 +284,11 @@ export default function CleaningFeePage() {
                 { href: "/guide/palsystem-cleaning/", label: "パルシステムのエアコンクリーニング料金" },
                 { href: "/guide/cleaning-estimate/", label: "エアコンクリーニングの見積もりで確認すること" },
                 { href: "/guide/leak-after-cleaning/", label: "エアコンクリーニング後の水漏れ" },
+                { href: "/guide/casy-cleaning/", label: "CaSy（カジー）のエアコンクリーニング料金" },
+                { href: "/guide/auto-clean-identify/", label: "お掃除機能付きエアコンの見分け方" },
+                { href: "/guide/moving-cleaning/", label: "引っ越しに合わせたエアコンクリーニング" },
+                { href: "/guide/female-staff-cleaning/", label: "エアコンクリーニングで女性スタッフを希望する方法" },
+                { href: "/guide/kirigamine-removable-body/", label: "霧ヶ峰の「はずせるボディ」" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}
