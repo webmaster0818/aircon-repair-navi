@@ -285,6 +285,8 @@ export default function CleaningFeePage() {
                 { href: "/guide/palsystem-cleaning/", label: "パルシステムのエアコンクリーニング料金" },
                 { href: "/guide/cleaning-estimate/", label: "エアコンクリーニングの見積もりで確認すること" },
                 { href: "/guide/leak-after-cleaning/", label: "エアコンクリーニング後の水漏れ" },
+                { href: "/guide/smell-after-cleaning/", label: "エアコンクリーニング後も臭いが残る場合" },
+                { href: "/guide/mold-health/", label: "エアコンのカビによる健康被害" },
                 { href: "/guide/casy-cleaning/", label: "CaSy（カジー）のエアコンクリーニング料金" },
                 { href: "/guide/auto-clean-identify/", label: "お掃除機能付きエアコンの見分け方" },
                 { href: "/guide/moving-cleaning/", label: "引っ越しに合わせたエアコンクリーニング" },

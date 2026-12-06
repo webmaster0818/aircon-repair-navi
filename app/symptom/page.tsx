@@ -329,6 +329,14 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">エアコンクリーニング後に水漏れした場合</span>
               <span className="block text-xs text-gray-500">確認の手順と依頼先への連絡期限</span>
             </Link>
+            <Link href="/guide/smell-after-cleaning/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンクリーニング後も臭いが残る場合</span>
+              <span className="block text-xs text-gray-500">業者・メーカーの公式回答と連絡前の確認</span>
+            </Link>
+            <Link href="/guide/mold-health/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンのカビによる健康被害</span>
+              <span className="block text-xs text-gray-500">関係するとされる病気と掃除の目安</span>
+            </Link>
             <Link href="/guide/rental-hole-drilling/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">賃貸でエアコンの穴あけはできるか</span>
               <span className="block text-xs text-gray-500">承諾の取り方と退去時の負担</span>
