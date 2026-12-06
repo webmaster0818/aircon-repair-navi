@@ -337,6 +337,18 @@ export default function SymptomHubPage() {
               <span className="block font-bold text-slate-900 mb-1">エアコンのカビによる健康被害</span>
               <span className="block text-xs text-gray-500">関係するとされる病気と掃除の目安</span>
             </Link>
+            <Link href="/guide/pokopoko-noise/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンのポコポコ音の原因と止め方</span>
+              <span className="block text-xs text-gray-500">メーカー5社の説明と逆流防止弁</span>
+            </Link>
+            <Link href="/guide/outdoor-unit-water/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの室外機から水が出る原因</span>
+              <span className="block text-xs text-gray-500">冷房・暖房別の見分け方</span>
+            </Link>
+            <Link href="/guide/test-run/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">エアコンの試運転のやり方</span>
+              <span className="block text-xs text-gray-500">冷房の設定温度と時間をメーカー4社で比較</span>
+            </Link>
             <Link href="/guide/rental-hole-drilling/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">賃貸でエアコンの穴あけはできるか</span>
               <span className="block text-xs text-gray-500">承諾の取り方と退去時の負担</span>
