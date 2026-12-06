@@ -164,7 +164,7 @@ export default function TestRunPage() {
             <h2 className="text-xl font-bold text-slate-900 mb-3">出典（{UPDATED}確認）</h2>
             <ul className="list-disc pl-6 space-y-1 text-xs leading-6 text-slate-500 break-all">
               <li>日立 よくあるご質問「夏季になる前に行う、エアコンの試運転の方法を知りたいです。」https://www.kadenova.global/ja-jp/hitachi/support/ra/q_a/post-101.html</li>
-              <li>三菱電機「エアコン試運転。準備から確認ポイントまで徹底解説！」https://www.mitsubishielectric.co.jp/home/kirigamine_user/smart_use/vol1/</li>
+              <li>三菱電機 霧ヶ峰「1年中エアコン使いこなし術」エアコン試運転のページhttps://www.mitsubishielectric.co.jp/home/kirigamine_user/smart_use/vol1/</li>
               <li>シャープ「夏本番に備えて、エアコンのおためし運転をおこないませんか？」https://jp.sharp/support/air_con/doc/trial_check.html</li>
               <li>パナソニック「冷房を使い始める前に エアコンの試運転のやり方」https://panasonic.jp/aircon/contents/tips/season-trouble/test-run.html</li>
               <li>日本冷凍空調工業会・家電製品協会・全国電機商業組合連合会・大手家電流通協会「夏シーズンの前に今すぐエアコンの試運転を実施しよう！」（長浜市掲載）https://www.city.nagahama.lg.jp/cmsfiles/contents/0000011/11631/6_Arcondicionado.pdf</li>
