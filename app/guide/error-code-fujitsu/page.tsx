@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/error-code-fujitsu/" },
 };
 
-const UPDATED = "2026年11月24日";
+const UPDATED = "2026年12月6日";
 const CHECKED = "2026年11月24日確認";
 
 const blink = [
@@ -90,7 +90,7 @@ export default function ErrorCodeFujitsuPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-24">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-06">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -107,6 +107,9 @@ export default function ErrorCodeFujitsuPage() {
               <li>形名（室内機の銘板または保証書に記載）から生産年度を調べ、下の早見表で内容を確認します。</li>
               <li>点検・修理が必要な表示であれば、運転を停止して電源プラグを抜き、販売店またはゼネラルコールセンターに形名と点滅の状態を伝えます。</li>
             </ol>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              <strong className="font-semibold text-slate-900">暖房中に温風が止まり、運転ランプだけがおそい点滅（7秒点灯・2秒消灯）をしている場合</strong>は、ゼネラル公式の「よくあるご質問」では室外機の霜を溶かす霜取り運転中とされ、故障ではありません。霜取り運転は1回につき通常4〜15分程度で、その後暖房運転を再開します。再開しない場合は故障の可能性があるとされています（2026年12月6日再確認・AS-0039／AS-0040）。暖房が効かないほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
+            </p>
           </div>
         </div>
 
@@ -249,7 +252,8 @@ export default function ErrorCodeFujitsuPage() {
                 <li>・ゼネラル公式「自己診断早見表」「室内機のランプが点滅する」</li>
                 <li>・ゼネラル公式「エアコンの保証期間を知りたい」「補修用性能部品の保有期間を知りたい」</li>
                 <li>・ゼネラル公式「お問い合わせ 修理・工事・アフターサポート」、企業情報（社名変更の告知）</li>
-                <li>・確認日：いずれも2026年11月24日</li>
+                <li>・ゼネラル公式「よくあるご質問」AS-0039「緑（または赤）の運転ランプがおそい点滅をしている」・AS-0040「霜取り運転とはどのような機能ですか？」</li>
+                <li>・確認日：いずれも2026年11月24日（霜取り運転〈AS-0039・AS-0040〉は2026年12月6日に確認）</li>
               </ul>
               <p className="mt-2">表示の内容は機種によって異なる場合があります。正確な内容はお使いの機種の取扱説明書でご確認ください。本記事は依頼の判断にお役立ていただくためのもので、分解・修理はメーカーまたは専門業者へご依頼ください。</p>
             </div>
@@ -263,6 +267,7 @@ export default function ErrorCodeFujitsuPage() {
                 { href: "/guide/error-code-daikin/", label: "ダイキンのエラーコード一覧" },
                 { href: "/guide/error-code-panasonic/", label: "パナソニックのエラーコード一覧" },
                 { href: "/guide/error-code-sharp/", label: "シャープのエラー番号の確認方法と意味" },
+                { href: "/guide/heating-not-working/", label: "暖房が効かない・暖まらない原因" },
                 { href: "/cost/maker-repair-fee/", label: "メーカー修理費用の比較" },
                 { href: "/ranking/", label: "エアコン修理業者ランキング" },
               ].map((l) => (
