@@ -72,19 +72,19 @@ const faqJsonLd = {
 const h2Cls = "text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5";
 const linkCls = "text-sky-700 underline underline-offset-2";
 
+// もしもアフィリエイト p_id=7744（2026-12-07設置）。ASP支給コードをそのまま描画する（改変禁止。https: の付与・<a>内の文言・計測画像への alt="" 追加（site-precheck の alt 検査対応）のみ変更）
+const MOSHIMO_NIKOTTO_HTML =
+  '<a href="https://af.moshimo.com/af/c/click?a_id=5939218&p_id=7744&pc_id=22453&pl_id=96545" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>おそうじニコッとの公式サイトで問い合わせる</a><img src="https://i.moshimo.com/af/i/impression?a_id=5939218&p_id=7744&pc_id=22453&pl_id=96545" width="1" height="1" style="border:none;" loading="lazy" alt="">';
+
+const moshimoBtnCls =
+  "[&>a]:inline-flex [&>a]:items-center [&>a]:justify-center [&>a]:font-bold [&>a]:leading-[1.4] [&>a]:rounded-lg [&>a]:border [&>a]:border-[var(--color-cta)] [&>a]:bg-[var(--color-cta)] [&>a]:text-white [&>a]:px-8 [&>a]:py-3 [&>a:hover]:bg-[var(--color-cta-dark)] [&>a:hover]:border-[var(--color-cta-dark)] [&>img]:inline";
+
 function OfficialButton() {
   return (
     <div className="mt-6 text-center">
-      {/* ASP: もしも 7744 承認後に設置 */}
-      <a
-        href="https://osoujinikotto.site/"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="ac-btn ac-btn-cta inline-block px-8 py-3"
-      >
-        公式サイトで無料見積もりを依頼する
-      </a>
+      <div className={moshimoBtnCls} dangerouslySetInnerHTML={{ __html: MOSHIMO_NIKOTTO_HTML }} />
       <p className="mt-2 text-xs text-slate-500">出張費・見積もり費用は0円と公式サイトに記載されています（{CHECKED}）。</p>
+      <p className="mt-1 text-xs text-slate-400">※本リンクはプロモーション（PR）です。</p>
     </div>
   );
 }
@@ -334,10 +334,11 @@ export default function Page() {
             <div className="mt-8 rounded-2xl bg-[var(--color-brand)] p-7 text-center text-white">
               <p className="text-lg font-bold mb-2">エアコンのニオイ・汚れが気になる方へ</p>
               <p className="text-sky-100 text-sm mb-5">ご依頼前に、公式サイトにて最新の料金と担当地域をご確認ください。</p>
-              {/* ASP: もしも 7744 承認後に設置 */}
-              <a href="https://osoujinikotto.site/" target="_blank" rel="noopener noreferrer" className="inline-block rounded-full bg-white px-7 py-3 font-bold text-sky-800 hover:bg-sky-50 transition-colors">
-                公式サイトで無料見積もりを依頼する
-              </a>
+              <div
+                className="[&>a]:inline-block [&>a]:rounded-full [&>a]:bg-white [&>a]:px-7 [&>a]:py-3 [&>a]:font-bold [&>a]:text-sky-800 [&>a:hover]:bg-sky-50 [&>img]:inline"
+                dangerouslySetInnerHTML={{ __html: MOSHIMO_NIKOTTO_HTML }}
+              />
+              <p className="mt-3 text-xs text-sky-100">※本リンクはプロモーション（PR）です。</p>
             </div>
           </section>
 

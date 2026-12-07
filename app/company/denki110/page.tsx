@@ -79,6 +79,10 @@ const faqJsonLd = {
   })),
 };
 
+// A8 電気工事110番（シェアリングテクノロジー）s00000015223037（2026-12-07設置）。ASP支給コードをバイト厳密一致でそのまま描画する（改変禁止）
+const A8_DENKIKOUJI110_HTML =
+  '<a href="https://px.a8.net/svt/ejp?a8mat=4BIH3G+711I4Y+39GM+64AT9E" rel="nofollow">電気工事に困ったら【電気工事110番】</a> <img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BIH3G+711I4Y+39GM+64AT9E" alt="">';
+
 export default function Page() {
   return (
     <>
@@ -141,6 +145,14 @@ export default function Page() {
               <li>・受付：0120-949-684（24時間365日）</li>
             </ul>
             <p className="mt-2 text-xs text-slate-400">出典：シェアリングテクノロジー「電気工事110番」公式（sharing-tech.co.jp/denki/ ・ /denki/price/、2026年10月27日確認。注意書き・受付番号は2026年10月30日に再確認）。満足度の数値は、公式の画像表示のみで本文に記載がないため掲載していません。公式に掲載された口コミの内訳は「評判・口コミの確認結果」の節に記載しています（2026年11月14日確認）。</p>
+            <div className="mt-4 border-t border-slate-200 pt-4 text-center">
+              <p className="text-sm font-semibold text-slate-900 mb-2">「電気工事110番」（シェアリングテクノロジー）の公式サイト</p>
+              <div
+                className="[&>a]:text-sky-700 [&>a]:font-bold [&>a]:underline [&>a]:underline-offset-2 [&>img]:inline"
+                dangerouslySetInnerHTML={{ __html: A8_DENKIKOUJI110_HTML }}
+              />
+              <p className="mt-1 text-xs text-slate-400">※本リンクはプロモーション（PR）です。DENKI110（イエノナカカンパニー）のサイトではありません。</p>
+            </div>
           </div>
           <p className="mt-4 text-sm leading-7 text-slate-500">
             ※料金や対応内容は時期・地域・症状により変わるため、最新の情報は問い合わせ時にご確認ください（調査日：2026年10月20日）。
