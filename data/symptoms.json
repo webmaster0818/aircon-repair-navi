@@ -177,7 +177,11 @@
       "life-kyukyusha"
     ],
     "relatedGuides": [
-      "repair-cost"
+      "repair-cost",
+      "water-leak",
+      "vent-water-droplets",
+      "outdoor-unit-water",
+      "leak-after-cleaning"
     ],
     "relatedSymptoms": [
       "not-cooling",
@@ -368,7 +372,8 @@
     ],
     "relatedGuides": [
       "noise",
-      "repair-cost"
+      "repair-cost",
+      "pokopoko-noise"
     ],
     "relatedSymptoms": [
       "not-cooling",
@@ -478,7 +483,11 @@
     "relatedGuides": [
       "repair-cost",
       "power-not-on",
-      "repair-days"
+      "repair-days",
+      "outdoor-unit-not-working",
+      "breaker-trips",
+      "stops-midway",
+      "heating-not-working"
     ],
     "relatedSymptoms": [
       "error-code",
@@ -560,7 +569,8 @@
     "seoDescription": "エアコンのリモコンが反応しない・ボタンを押しても動かない原因を解説しています。電池交換や受光部の清掃などご自身でできる対処、スマホでの故障確認方法、リモコン・受光部の交換費用の目安（要見積もり）までまとめた2026年版ガイドです。",
     "description": "エアコンのリモコンが反応しない、ボタンを押しても動かないなど、リモコンのトラブルについて原因と対処法を解説します。",
     "relatedGuides": [
-      "repair-cost"
+      "repair-cost",
+      "remote-not-working"
     ],
     "relatedSymptoms": [
       "not-starting",
@@ -645,7 +655,8 @@
       "error-code-panasonic",
       "error-code-sharp",
       "error-code-fujitsu",
-      "iris-ohyama-repair"
+      "iris-ohyama-repair",
+      "heating-not-working"
     ],
     "relatedSymptoms": [
       "not-starting",

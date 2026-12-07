@@ -85,7 +85,19 @@ export default function SymptomHubPage() {
         <section>
           <h2 className="text-xl font-bold text-slate-900 mb-4 pb-2 border-b-2 border-sky-500">関連ガイド</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <Link href="/cost/repair-price/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+            <Link href="/guide/heating-not-working/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">暖房が効かない原因と故障の見分け方</span>
+              <span className="block text-xs text-gray-500">霜取り運転など故障ではない場合の確認手順</span>
+            </Link>
+            <Link href="/guide/error-code-mitsubishi/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">三菱(霧ヶ峰)のランプ点滅・エラー表示の意味</span>
+              <span className="block text-xs text-gray-500">メーカー公式の情報にもとづく表示の意味と対処</span>
+            </Link>
+            <Link href="/guide/error-code-daikin/" className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
+              <span className="block font-bold text-slate-900 mb-1">ダイキンのエラーコード一覧</span>
+              <span className="block text-xs text-gray-500">メーカー公式の情報にもとづくエラーコードの意味と対処</span>
+            </Link>
+            <Link href="/cost/repair-price/"className="block bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-300 hover:shadow-md transition-all">
               <span className="block font-bold text-slate-900 mb-1">エアコン修理費用の相場ガイド</span>
               <span className="block text-xs text-gray-500">症状・修理内容別の費用相場と見積もりのポイント</span>
             </Link>

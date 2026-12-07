@@ -65,6 +65,15 @@ const guideMeta: Record<string, { href: string; label: string }> = {
   "error-code-sharp": { href: "/guide/error-code-sharp/", label: "シャープのエラー番号の確認方法と意味" },
   "error-code-fujitsu": { href: "/guide/error-code-fujitsu/", label: "富士通（ゼネラル）のランプ点滅の意味" },
   "iris-ohyama-repair": { href: "/guide/iris-ohyama-repair/", label: "アイリスオーヤマのエアコン修理とエラーコード" },
+  "water-leak": { href: "/guide/water-leak/", label: "エアコンの水漏れをご自身で確認する手順（メーカー公式の手順）" },
+  "vent-water-droplets": { href: "/guide/vent-water-droplets/", label: "吹き出し口に水滴がつく・水が飛ぶ原因" },
+  "outdoor-unit-water": { href: "/guide/outdoor-unit-water/", label: "室外機から水が出る原因（冷房・暖房別）" },
+  "leak-after-cleaning": { href: "/guide/leak-after-cleaning/", label: "クリーニング後に水漏れした場合の対処" },
+  "pokopoko-noise": { href: "/guide/pokopoko-noise/", label: "ポコポコ音の原因と止め方" },
+  "outdoor-unit-not-working": { href: "/guide/outdoor-unit-not-working/", label: "室外機が動かない・回らない原因" },
+  "breaker-trips": { href: "/guide/breaker-trips/", label: "エアコンでブレーカーが落ちる原因と対処" },
+  "stops-midway": { href: "/guide/stops-midway/", label: "エアコンが途中で止まる原因" },
+  "remote-not-working": { href: "/guide/remote-not-working/", label: "リモコンが効かない・紛失した場合の応急運転" },
 };
 
 export async function generateStaticParams() {
