@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/osoji-labo" },
 };
 
-const UPDATED = "2026年11月29日";
+const UPDATED = "2026年12月12日";
 
 const toc = [
   { id: "summary", label: "おそうじLaboとは" },
@@ -89,7 +89,7 @@ const articleJsonLd = {
   headline:
     "おそうじLabo（おそうじラボ）の口コミ・評判｜セーフリー31件の内訳と大阪・兵庫の料金【2026年11月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-11-29",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -130,7 +130,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-29">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-12">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -582,12 +582,13 @@ export default function Page() {
               また「おそうじラボ」で検索すると、<strong className="font-semibold">宮城県仙台市の「スッキリおそうじラボ」</strong>（ミツモアで評価4.9・口コミ87件、2026年10月23日確認）や、全国チェーンの「おそうじ本舗」の口コミページも上位に表示されます（2026年10月14日確認）。いずれも本記事のおそうじLaboとは別の事業者であり、口コミの件数や評点も別個のものです。
             </p>
             <p className="leading-8 text-slate-700 mt-4">
-              「おそうじラボ 口コミ」「おそうじラボ 評判」で検索した場合に上位に表示される口コミページも、2026年11月21日に当サイトで確認したところ、いずれも本記事のおそうじLaboとは別の事業者のものでした。
+              「おそうじラボ 口コミ」「おそうじラボ 評判」で検索した場合に上位に表示される口コミページも、2026年11月21日・12月12日に当サイトで確認したところ、いずれも本記事のおそうじLaboとは別の事業者のものでした。
             </p>
             <ul className="mt-3 space-y-2 text-slate-700 leading-7">
               <li>・<strong className="font-semibold">おうちにプロの「おそうじラボ」</strong>：提供会社は東京都豊島区の株式会社おそうじラボ（上記ユアマイスターと同じ東京の別法人）で、対応エリアは東京・神奈川・埼玉・千葉です。口コミは3件・評点4.2で、最新の利用日は2017年6月です</li>
               <li>・<strong className="font-semibold">くらしのマーケットの「おそうじラボ」</strong>：店舗の所在地は大分県別府市で、ハウスクリーニングの口コミ22件・評点4.72が掲載されています</li>
               <li>・<strong className="font-semibold">「お掃除ラボ〜tsubasa〜」</strong>：埼玉県川越市のハウスクリーニング事業者の公式サイトで、同サイトの口コミページはこの事業者のものです</li>
+              <li>・<strong className="font-semibold">ユアマイスターの「ハウスクリーニング ラボ」</strong>：所在地は大阪府枚方市で、対応地域は大阪府北部・東部と大阪市、奈良県生駒市・奈良市です。口コミは63件（総合評価は店舗ページで4.75、口コミ一覧で4.74と表示）で、最新の投稿は2020年5月です（2026年12月12日確認）。名称が似ており同じ大阪府内の事業者ですが、運営元・所在地がおそうじLabo（大阪市中央区・株式会社ペイストレージ）と異なるため、別の事業者として扱っています</li>
             </ul>
             <p className="leading-8 text-slate-700 mt-4">
               本記事で扱う「おそうじLabo」は、<strong className="font-semibold">株式会社ペイストレージ運営・大阪市中央区南船場拠点・公式ドメイン osojilabo.com</strong>のサービスです。口コミを調べる際は、運営法人名と所在地（大阪か東京か）が一致しているかをご確認ください。
