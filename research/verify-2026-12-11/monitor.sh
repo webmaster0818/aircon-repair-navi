@@ -23,4 +23,7 @@ saitama https://www.city.saitama.lg.jp/006/014/008/003/015/005/p133069.html
 kumamoto https://www.city.kumamoto.jp/kiji00369554/index.html
 odawara2 https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/topics/p41229.html
 maebashi https://www.city.maebashi.gunma.jp/soshiki/fukushibu/chojuhokatsukea/gyomu/2/4/50852.html
+arakawa https://www.city.arakawa.tokyo.jp/a026/fukushisuishin/airconjyosei/eakonnjyoseikinkaisi.html
+arakawa2 https://www.city.arakawa.tokyo.jp/a024/kankyou/ekojyosei.html
+itabashi https://www.city.itabashi.tokyo.jp/bousai/kankyo/carbon/1065216.html
 L
