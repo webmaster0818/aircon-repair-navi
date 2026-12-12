@@ -1,0 +1,75 @@
+{
+    "mainMenus": [
+        {
+            "title": "家庭用壁掛けエアコン",
+            "meuns": [
+                {
+                    "label": "通常タイプ",
+                    "workingTimes": "約120分",
+                    "workingFee": "14,190円",
+                    "campaignWorkingFee": "",
+                    "hour": "約120分",
+                    "apply_date": "",
+                    "work_date": "",
+                    "href": "https://www.happy-bears.com/house_cleaning/check_areas?redirect_to=menu-select/houseclean/option?serviceId=1&menuId=89&typeId=15257",
+                    "src": "/wp/wp-content/uploads/2022/12/img_houseclean_plan_aircon_360.webp",
+                    "alt": "壁掛けエアコンクリーニング.png"
+                },
+                {
+                    "label": "お掃除機能付き",
+                    "workingTimes": "約180分",
+                    "workingFee": "21,780円",
+                    "campaignWorkingFee": "",
+                    "hour": "約180分",
+                    "apply_date": "",
+                    "work_date": "",
+                    "href": "https://www.happy-bears.com/house_cleaning/check_areas?redirect_to=menu-select/houseclean/option?serviceId=1&menuId=89&typeId=15258",
+                    "src": "/wp/wp-content/uploads/2022/12/img_houseclean_plan_aircon_360.webp",
+                    "alt": "壁掛けエアコンクリーニング.png"
+                }
+            ]
+        }
+    ],
+    "options": [
+        {
+            "label": "室外機",
+            "description": "砂埃などの目詰まりをしっかり清掃することで、エアコンの効き・消費電力が改善します。\r\n",
+            "workingFee": "+5,500円（税込）",
+            "campaignWorkingFee": "",
+            "apply_date": "",
+            "work_date": "",
+            "src": "/wp/wp-content/uploads/2022/12/img_houseclean_plan_airconshitsugaiki_360.webp",
+            "alt": "bg_kv_plan_houseclean_express1.jpg"
+        },
+        {
+            "label": "汚れ防止コーティング",
+            "description": "\r\nエアコン内部の熱交換器に抗菌効果のあるコーティング剤を塗布することで、細菌などの繁殖を抑制します。 \r\n",
+            "workingFee": "+2,200円（税込）",
+            "campaignWorkingFee": "",
+            "apply_date": "",
+            "work_date": "",
+            "src": "/wp/wp-content/uploads/2022/12/9edf808e62fe664f667f3292e2d011de.webp",
+            "alt": "DSC_0510.jpg"
+        },
+        {
+            "label": "防カビコーティング",
+            "description": "エアコン内部の熱交換器に防菌・防カビ効果のあるコーティング剤を塗布することで、カビの発生を抑制します。\r\n\r\n",
+            "workingFee": "+5,500円（税込）",
+            "campaignWorkingFee": "",
+            "apply_date": "",
+            "work_date": "",
+            "src": "/wp/wp-content/uploads/2022/12/9edf808e62fe664f667f3292e2d011de.webp",
+            "alt": "DSC_0510.jpg"
+        },
+        {
+            "label": "ダクトキャップ",
+            "description": "エアコンの排水ホース（ドレンホース）に専用キャップを取り付けることで害虫の侵入を防止します。",
+            "workingFee": "+1,100円（税込）",
+            "campaignWorkingFee": "",
+            "apply_date": "",
+            "work_date": "",
+            "src": "/wp/wp-content/uploads/2022/12/5b5be209467fbdf6266127f1e2ab4a86.webp",
+            "alt": "3896226_s.jpg"
+        }
+    ]
+}
