@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   title:
     "テイクサービス（テイクサービス・エアコン）の口コミ・評判｜完全見積制の料金と注意点【2026年11月】",
   description:
-    "エアコン修理のテイクサービス（運営: 株式会社アシスト）の口コミ傾向・料金の仕組みを当サイトが公式ページで調査（2026年10月30日再確認）。出張費・見積もり・依頼前キャンセルは無料で、症状別の実額は公開されていない完全見積制です。調査費用が有料になる条件と、依頼前に確認すべき3点もあわせて解説します。",
+    "テイクサービス（運営: 株式会社アシスト）の口コミ傾向・料金の仕組みを公式ページで調査（2026年12月13日再確認）。出張費・見積もり・依頼前キャンセルは無料で、料金は修理8,800円〜などの最低料金が公式に掲載され、最終金額は現地見積もりで決まります。調査費用が有料になる条件と依頼前の確認点も解説します。",
   alternates: { canonical: "/company/take-service" },
 };
 
-const UPDATED = "2026年11月22日";
+const UPDATED = "2026年12月13日";
 
 const toc = [
   { id: "summary", label: "テイクサービスとは" },
@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: "料金はどのくらいかかりますか？",
-    a: "症状別の料金表は公式に掲載されておらず、現地見積もりで金額が決まる完全見積制です。公式ページの比較画像には作業事例として「作業料金（基本料金込み）8,800円・出張費0円・部品代金5,500円・合計14,300円（税込）」が掲載されています（2026年10月24日確認）が、症状によって金額は変わります。「見積金額の範囲内での作業」を公式に明記しているため、作業前に総額見積もりを書面で受け取ったうえでご判断ください。相場の目安は当サイトの料金調査（/cost/price-index/）が参考になります。",
+    a: "公式受付ページのサービス一覧の画像に、修理8,800円（税込）〜・故障原因特定の診断料8,800円〜・ガスチャージ（R22）8,800円〜・ガスチャージ（R410A）17,600円〜・水漏れ3,300円〜・高所作業費3,300円〜（設置環境に応じて発生）の最低料金が掲載されています（2026年12月13日確認）。最終的な金額は現地見積もりで決まります。比較画像には作業事例として「作業料金（基本料金込み）8,800円・出張費0円・部品代金5,500円・合計14,300円（税込）」が掲載されています（2026年10月24日確認）が、症状によって金額は変わります。「見積金額の範囲内での作業」を公式に明記しているため、作業前に総額見積もりを書面で受け取ったうえでご判断ください。相場の目安は当サイトの料金調査（/cost/price-index/）が参考になります。",
   },
   {
     q: "誰が修理に来るのですか？",
@@ -91,7 +91,7 @@ const articleJsonLd = {
   headline:
     "テイクサービス（テイクサービス・エアコン）の口コミ・評判｜完全見積制の料金と注意点【2026年11月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-11-22",
+  dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -132,7 +132,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-22">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-13">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -161,11 +161,11 @@ export default function Page() {
             <p className="font-bold text-slate-900 mb-3">本記事の要点</p>
             <ul className="space-y-2 text-[0.95rem] leading-7 text-slate-700">
               <li>・公式受付ページ（aircon.assist-life-service.com）の表記は<strong>「テイクサービス・エアコン」</strong>で、フッターの運営表記は Assist Corp.（株式会社アシスト）です（2026年10月30日確認）</li>
-              <li>・<strong>出張費・見積もり・依頼前キャンセルは無料</strong>（公式明記）。ただし<strong>症状別の料金実額は公式に掲載がなく「完全見積制」</strong>です</li>
+              <li>・<strong>出張費・見積もり・依頼前キャンセルは無料</strong>（公式明記）。料金は<strong>メニュー別の最低料金（修理8,800円〜・水漏れ3,300円〜など）が公式に掲載</strong>されており、最終的な金額は現地見積もりで決まります（2026年12月13日確認）</li>
               <li>・実態は<strong>全国の加盟店を紹介する受付サービス（紹介型）</strong>。施工は加盟店が行い、保証内容も工事内容・加盟店により異なります</li>
-              <li>・夜間や急ぎで早期の訪問を希望される方に適しています。<strong>金額を比較してから決めたい方には、実額を公開している業者との相見積もりをおすすめします</strong>（<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査一覧</Link>）</li>
+              <li>・夜間や急ぎで早期の訪問を希望される方に適しています。<strong>公式の料金は最低料金のため、金額を比較してから決めたい方には他社との相見積もりをおすすめします</strong>（<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査一覧</Link>）</li>
             </ul>
-            <p className="mt-3 text-xs text-slate-400">※2026年7月7日に公式受付ページで確認した内容です。</p>
+            <p className="mt-3 text-xs text-slate-400">※2026年7月7日に公式受付ページで確認した内容です（料金の記載は2026年12月13日に再確認）。</p>
           </div>
         </div>
 
@@ -301,7 +301,7 @@ export default function Page() {
               <p className="mt-3 text-xs text-slate-400">※件数は各ページに掲載されている口コミ・回答を当サイトで数えたものです（2026年11月22日時点）。口評の良い口コミの多くはエアコン以外の電気工事に関するもので、エアコン修理の評価として読める件数は限られています。</p>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
-              否定的な傾向はいずれも「金額の認識の相違」に関するものです。完全見積制のサービスのため、<strong className="font-semibold">作業前に総額見積もりを書面（またはスマートフォンの写真）で残す</strong>ことで、多くのトラブルを防ぐことができます。
+              否定的な傾向はいずれも「金額の認識の相違」に関するものです。公式に掲載されているのは「〜」付きの最低料金で、最終的な金額は現地見積もりで決まるため、<strong className="font-semibold">作業前に総額見積もりを書面（またはスマートフォンの写真）で残す</strong>ことで、多くのトラブルを防ぐことができます。
             </p>
           </section>
 
@@ -312,7 +312,7 @@ export default function Page() {
           <section id="bad" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">制限条件・利用前の注意点（公式確認ベース）</h2>
             <ul className="space-y-3 text-slate-700 leading-7">
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>症状別の料金表は公式に掲載がありません</strong>（完全見積制）。「最安値挑戦」等の文言と作業事例1件（合計14,300円）は掲載されていますが、症状別の金額は分からないため、金額を重視される方には、症状別の料金を公開している業者との比較をおすすめします</span></li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>公式に掲載されている料金は「〜」付きの最低料金です</strong>（修理8,800円〜・ガスチャージ〈R410A〉17,600円〜など。2026年12月13日確認）。作業事例1件（合計14,300円）も掲載されていますが、部品代を含む最終的な金額は現地見積もりで決まるため、金額を重視される方には、他社との相見積もりをおすすめします</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span><strong>見積もりは無料でも、調査は有料になる場合があります</strong>——器具の取り外し作業・通電チェック・電波状況調査・漏電調査は調査費用が発生すると公式に明記されています（金額は非公開）</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>保証の期間・詳細は工事内容と加盟店により異なります</strong>。「同じ症状の再発は無料保証・別箇所の故障は対象外」が公式の基本方針ですが、期間の明記はないため、作業前に必ずご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>クレジットカードが使えない加盟店があります</strong>（VISA・マスター・JCB対応は「一部加盟店では不可」と注記）。カード払いを希望される場合は、受付時にお伝えください</span></li>
@@ -375,7 +375,7 @@ export default function Page() {
                     ["見積もり", "無料"],
                     ["依頼前キャンセル", "無料"],
                     ["調査費用", "器具外し・通電チェック・電波状況調査・漏電調査は有料（金額非公開）"],
-                    ["症状別の修理実額", "公式に掲載なし（完全見積制）。作業事例として合計14,300円（作業料金8,800円＋部品代5,500円・出張費0円）の掲載あり"],
+                    ["症状別の修理料金", "最低料金の掲載あり（修理8,800円〜・診断料8,800円〜・ガスチャージ R22 8,800円〜／R410A 17,600円〜・水漏れ3,300円〜・高所作業費3,300円〜、いずれも税込・2026年12月13日確認）。最終金額は現地見積もり。作業事例として合計14,300円（作業料金8,800円＋部品代5,500円・出張費0円）の掲載あり"],
                     ["深夜・早朝の割増", "記載なし（受付時に要確認）"],
                   ].map(([k, v], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
@@ -387,7 +387,7 @@ export default function Page() {
               </table>
             </div>
             <p className="leading-8 text-slate-700">
-              症状別の実額を公開している業者（例: 修理3,300円〜等）と異なり、テイクサービスは<strong className="font-semibold">現地見積もりで金額が決まる方式</strong>です。「見積金額の範囲内での作業」を公式に明記しているため、<strong className="font-semibold">提示された見積もりを書面で残す</strong>ことが重要です。相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>で確認できます。
+              テイクサービスは修理8,800円〜などの最低料金を公式に掲載していますが、<strong className="font-semibold">最終的な金額は現地見積もりで決まる方式</strong>です。「見積金額の範囲内での作業」を公式に明記しているため、<strong className="font-semibold">提示された見積もりを書面で残す</strong>ことが重要です。相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>で確認できます。
             </p>
           </section>
 
@@ -449,16 +449,16 @@ export default function Page() {
           <section id="menu-price" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">対応メニューと料金の見方</h2>
             <p className="leading-8 text-slate-700">
-              2026年10月24日に公式受付ページを確認したところ、サービス一覧には次の4つが掲載されていました（ガスチャージは「お悩み」の一つとして掲載）。いずれも<strong className="font-semibold">個別の料金表は掲載されておらず、現地見積もりで金額が決まる完全見積制</strong>です。
+              公式受付ページのサービス一覧には次の4つのメニューが、それぞれ「〜」付きの最低料金（税込）とともに画像で掲載されています（2026年12月13日確認）。<strong className="font-semibold">最終的な金額は現地見積もりで決まります</strong>。
             </p>
             <div className="mt-4 overflow-hidden rounded-2xl border border-slate-200">
               <table className="w-full text-[0.95rem]">
                 <tbody>
                   {[
-                    ["エアコン修理", "冷えない・水漏れ・異音・電源が入らない等のトラブル対応。実額は現地見積もり"],
-                    ["エアコンクリーニング", "メニューとして掲載あり。料金掲載なし"],
-                    ["エアコン取り付け", "メニューとして掲載あり。料金掲載なし"],
-                    ["エアコン取り外し", "メニューとして掲載あり。料金掲載なし"],
+                    ["エアコン修理", "修理8,800円〜・故障原因特定の診断料8,800円〜・ガスチャージ（R22）8,800円〜・ガスチャージ（R410A）17,600円〜・水漏れ3,300円〜・高所作業費3,300円〜"],
+                    ["エアコンクリーニング", "クリーニング10,450円〜・お掃除機能付き16,500円〜・分解清掃費は要見積り・高所作業費3,300円〜"],
+                    ["エアコン取り付け", "取り付け5,500円〜・配管3,300円/m〜・移設の運搬費3,300円〜・隠蔽配管2,750円〜・高所作業費3,300円〜"],
+                    ["エアコン取り外し", "取り外し5,500円〜（取り外しのみの依頼は8,800円〜）・処分費6,600円〜・高所作業費3,300円〜"],
                   ].map(([k, v], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <th className="text-left align-top font-semibold text-slate-600 w-1/3 px-4 py-3 border-b border-slate-100">{k}</th>
@@ -469,9 +469,9 @@ export default function Page() {
               </table>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
-              完全見積制のサービスで金額の妥当性を判断するには、<strong className="font-semibold">症状別の相場を事前に把握したうえで見積もりを受ける</strong>ことが有効です。ガス補充・基板交換・水漏れ修理などの相場は、当サイトの<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>と<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>で確認できます。提示額が相場から大きく外れている場合は、内訳(部品代・技術料・出張関連費)の説明を求めることをおすすめします。
+              最低料金だけでは最終的な金額が分からないため、金額の妥当性を判断するには、<strong className="font-semibold">症状別の相場を事前に把握したうえで見積もりを受ける</strong>ことが有効です。ガス補充・基板交換・水漏れ修理などの相場は、当サイトの<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>と<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>で確認できます。提示額が相場から大きく外れている場合は、内訳(部品代・技術料・出張関連費)の説明を求めることをおすすめします。
             </p>
-            <p className="mt-3 text-xs text-slate-400">※メニューの掲載内容は2026年8月2日に公式受付ページで確認したものです。対応可否は症状・機種・地域により異なります。</p>
+            <p className="mt-3 text-xs text-slate-400">※メニューと料金は2026年12月13日に公式受付ページ（aircon.assist-life-service.com）のサービス一覧の画像で確認したものです。高所作業費は設置環境に応じて発生する場合があると注記されています。対応可否は症状・機種・地域により異なります。</p>
           </section>
 
           <section id="payment" className="scroll-mt-24">
@@ -507,7 +507,7 @@ export default function Page() {
           <section id="checklist" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">見積もりで確認すべきチェックポイント</h2>
             <p className="leading-8 text-slate-700 mb-4">
-              テイクサービスは完全見積制かつ施工が加盟店に委ねられる仕組みのため、<strong className="font-semibold">見積もり時点でどこまで条件を確定できるか</strong>がトラブル回避の要点です。訪問スタッフに次の点をご確認ください。
+              テイクサービスは最終金額が現地見積もりで決まり、施工が加盟店に委ねられる仕組みのため、<strong className="font-semibold">見積もり時点でどこまで条件を確定できるか</strong>がトラブル回避の要点です。訪問スタッフに次の点をご確認ください。
             </p>
             <ul className="space-y-3 text-slate-700 leading-7">
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span><span><strong className="font-semibold">総額と内訳</strong>：部品代・技術料・その他費用を分けた書面見積もり(またはスマホ写真での記録)。「見積金額の範囲内での作業」が公式の方針のため、最も重要な確認事項です</span></li>
@@ -555,7 +555,7 @@ export default function Page() {
           <section id="last" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">まとめ</h2>
             <p className="leading-8 text-slate-700">
-              テイクサービスは、24時間受付・出張費と見積もりが無料で、急なエアコントラブルをすぐに相談できる受付窓口です。一方で料金は完全見積制（実額非公開）で、施工は加盟店が行うため品質や保証は担当店により差があります。依頼時には「総額見積もりを書面で」「保証期間の確認」「カード可否の確認」の3点を確認することで、紹介型サービスに伴う主な懸念点に対処できます。
+              テイクサービスは、24時間受付・出張費と見積もりが無料で、急なエアコントラブルをすぐに相談できる受付窓口です。一方で公式に掲載されている料金は最低料金（修理8,800円〜など）で最終金額は現地見積もりのため、施工は加盟店が行うため品質や保証は担当店により差があります。依頼時には「総額見積もりを書面で」「保証期間の確認」「カード可否の確認」の3点を確認することで、紹介型サービスに伴う主な懸念点に対処できます。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               エアコン修理は症状によって費用が変わります。急ぎでない場合は、複数の業者から見積もりを取り、料金と対応を比較して選ぶことをおすすめします。

@@ -10,11 +10,11 @@ export const metadata: Metadata = {
   title:
     "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年11月】",
   description:
-    "エアコントラブルセンター（運営: 株式会社Composure）の口コミ傾向・料金の仕組みを公式ページで確認しました（2026年10月23日）。出張費・見積もり・施工前キャンセルは無料で、料金は基本料金8,800円〜の公称のみ掲載されており、症状別の実額は非公開です。全国2,000社の加盟店を手配する紹介型です。",
+    "エアコントラブルセンター（運営: 株式会社Composure）の口コミ傾向・料金の仕組みを公式ページで確認しました（2026年12月13日）。出張費・見積もり・施工前キャンセルは無料で、料金は修理8,800円〜などの最低料金が公式に掲載され、最終金額は現地見積もりで決まります。加盟店を手配する紹介型です。",
   alternates: { canonical: "/company/aircon-trouble-center" },
 };
 
-const UPDATED = "2026年11月20日";
+const UPDATED = "2026年12月13日";
 
 const toc = [
   { id: "summary", label: "エアコントラブルセンターとは" },
@@ -38,11 +38,11 @@ const toc = [
 const faqs = [
   {
     q: "エアコントラブルセンターの出張費・見積もりは無料ですか？",
-    a: "はい。公式サイトのよくある質問に「出張料・見積もり料金はいただいておりません」「施行依頼前のキャンセル料金は掛かりません」と明記されています（2026年10月23日確認）。ただし無料なのは相談・見積もりまでで、実際に施工に至った場合は基本料金（公称8,800円〜）以降の作業料金が発生します。",
+    a: "はい。公式サイトのよくある質問に「出張料・見積もり料金はいただいておりません」「施行依頼前のキャンセル料金は掛かりません」と明記されています（2026年10月23日確認）。ただし無料なのは相談・見積もりまでで、実際に施工に至った場合は作業料金（公式のサービス一覧では修理8,800円〜）が発生します。",
   },
   {
     q: "料金はどのくらいかかりますか？",
-    a: "公式サイトの掲載は「基本料金8,800円〜」という公称のみで、症状別の実額は公式には掲載されていません（現地見積制）。第三者の紹介掲載サイト（EPARKくらしのレスキュー）ではガスチャージ・修理が8,800円〜、真空引き・高所作業が3,300円〜、新規取付65,000円〜といった参考額も掲載されていますが、公式の公称と数値が異なるため、必ず現地見積もりで総額を確認してください。相場の目安は当サイトの料金調査（/cost/price-index/）が参考になります。",
+    a: "公式サイトのサービス一覧（画像）には、エアコン修理として修理8,800円〜・故障原因特定診断料8,800円〜・ガスチャージ（R22）8,800円〜・ガスチャージ（R410A）17,600円〜・水漏れ修理8,800円〜・高所作業員3,300円〜（設置環境に応じて発生）の最低料金が掲載されています。クリーニングは16,200円〜（お掃除機能付き21,600円〜）、新規取付は65,000円〜です（2026年12月13日確認）。いずれも「〜」付きの最低料金で、最終的な金額は現地見積もりで決まるため、必ず現地見積もりで総額を確認してください。相場の目安は当サイトの料金調査（/cost/price-index/）が参考になります。",
   },
   {
     q: "誰が修理に来るのですか？",
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年11月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-11-20",
+  dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-20">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-13">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -156,9 +156,9 @@ export default function Page() {
           <div className="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-6">
             <p className="font-bold text-slate-900 mb-3">本記事の要点</p>
             <ul className="space-y-2 text-[0.95rem] leading-7 text-slate-700">
-              <li>・<strong>出張費・見積もり・施工前キャンセルは無料</strong>（公式明記）。ただし<strong>公式の料金掲載は「基本料金8,800円〜」の公称のみで、症状別の実額は非公開</strong>です</li>
+              <li>・<strong>出張費・見積もり・施工前キャンセルは無料</strong>（公式明記）。料金は<strong>症状別の最低料金（修理8,800円〜・ガスチャージ〈R410A〉17,600円〜など）が公式に掲載</strong>されており、最終金額は現地見積もりで決まります（2026年12月13日確認）</li>
               <li>・実態は<strong>全国2,000社の加盟店を手配する紹介型サービス</strong>。運営会社（株式会社Composure）の事業内容は情報通信業で、施工は加盟店が行います。保証の規定は公式に記載がありません</li>
-              <li>・夜間や急ぎで早期の訪問を希望される方に適しています。<strong>金額を比較してから決めたい方には、実額を公開している業者との相見積もりをおすすめします</strong>（<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査一覧</Link>）</li>
+              <li>・夜間や急ぎで早期の訪問を希望される方に適しています。<strong>公式の料金は最低料金のため、金額を比較してから決めたい方には他社との相見積もりをおすすめします</strong>（<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査一覧</Link>）</li>
             </ul>
             <p className="mt-3 text-xs text-slate-400">※2026年10月23日に公式受付ページ（aircon-troubleone.com）で再確認した内容です。</p>
           </div>
@@ -333,7 +333,7 @@ export default function Page() {
           <section id="bad" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">制限条件・利用前の注意点（公式確認ベース）</h2>
             <ul className="space-y-3 text-slate-700 leading-7">
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>症状別の料金実額は公式に掲載がありません</strong>。掲載は「基本料金8,800円〜」の公称のみで金額の根拠は非公開のため、金額を重視される方には、実額を公開している業者との比較をおすすめします</span></li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>公式に掲載されている料金は「〜」付きの最低料金です</strong>（修理8,800円〜・故障原因特定診断料8,800円〜・ガスチャージ〈R410A〉17,600円〜など。2026年12月13日確認）。部品代を含む最終的な金額は現地見積もりで決まるため、金額を重視される方には、他社との相見積もりをおすすめします</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span><strong>運営会社は施工会社ではなく紹介型です</strong>。運営元（株式会社Composure）の事業内容は情報通信業で、施工は全国2,000社の加盟店が行うため、品質・保証・カード可否は担当加盟店により異なります</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>保証の規定が公式に記載されていません</strong>。「全額返金」の文言は「お客様の声」の体験談に含まれるもので、サービスの保証規定ではありません。保証の有無・期間・条件は、作業前に必ず加盟店へご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>深夜・休日は割増になる場合があります</strong>。公式に割増料金の明記はありませんが、レビューでは深夜・休日の割増を指摘する声があるため、時間外に依頼する際は受付時にご確認ください</span></li>
@@ -359,7 +359,7 @@ export default function Page() {
               <div className="rounded-2xl border border-slate-200 bg-white p-6">
                 <h3 className="font-bold text-slate-700 mb-3">デメリット・注意点</h3>
                 <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>症状別の実額は非公開で、事前の見積もり確認が前提</li>
+                  <li>公式の料金は最低料金で、最終金額は事前の見積もり確認が前提</li>
                   <li>施工は加盟店が行うため、品質・保証に差が出る場合あり</li>
                   <li>繁忙期・遠方は予約が取りにくく、到着が遅れる場合あり</li>
                   <li>建設業許可・電気工事業登録などの許認可表示なし</li>
@@ -399,8 +399,8 @@ export default function Page() {
                     ["出張費", "無料（公式明記）"],
                     ["見積もり", "無料（公式明記）"],
                     ["施工前キャンセル", "無料（公式明記）"],
-                    ["基本料金", "8,800円〜（公称）"],
-                    ["症状別の修理実額", "公式に掲載なし（現地見積制）"],
+                    ["修理料金（公式のサービス一覧）", "修理8,800円〜・故障原因特定診断料8,800円〜・ガスチャージ（R22）8,800円〜・ガスチャージ（R410A）17,600円〜・水漏れ修理8,800円〜・高所作業員3,300円〜（いずれも最低料金）"],
+                    ["最終金額", "現地見積もりで決定"],
                     ["深夜・早朝の割増", "公式に記載なし（受付時に要確認）"],
                   ].map(([k, v], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
@@ -412,9 +412,9 @@ export default function Page() {
               </table>
             </div>
             <p className="leading-8 text-slate-700">
-              公式の料金掲載は「基本料金8,800円〜」の公称のみで、症状別の実額は<strong className="font-semibold">現地見積もりで決まる方式</strong>です。第三者の紹介掲載サイト（EPARKくらしのレスキュー）では、ガスチャージ・修理が8,800円〜、真空引き・高所作業が3,300円〜、新規取付65,000円〜といった参考額も掲載されていますが、公式の公称と数値が異なるため、<strong className="font-semibold">提示された見積もりを書面で残す</strong>ことが重要です。相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>で確認できます。
+              公式のサービス一覧には症状別の最低料金が掲載されていますが、最終的な金額は<strong className="font-semibold">現地見積もりで決まる方式</strong>です。そのため、<strong className="font-semibold">提示された見積もりを書面で残す</strong>ことが重要です。相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>で確認できます。
             </p>
-            <p className="mt-3 text-xs text-slate-400">出典：公式サイト（aircon-troubleone.com・基本料金8,800円〜）、EPARKくらしのレスキュー掲載情報（症状別参考額）。公式は2026年10月23日、EPARKは2026年7月11日に確認。</p>
+            <p className="mt-3 text-xs text-slate-400">出典：公式サイト（aircon-troubleone.com）のサービス一覧の画像。2026年12月13日に確認。</p>
           </section>
 
           <MiniCta href="https://t.felmat.net/fmcl?ak=N119806.1.G1645575.X138222G" label="エアコントラブルセンター公式サイトを見る" lead="料金の詳細と正確な見積もりは、公式サイトの無料相談でご確認いただけます" />
@@ -527,16 +527,16 @@ export default function Page() {
           <section id="checklist" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">見積もりで確認すべきチェックポイント</h2>
             <p className="leading-8 text-slate-700 mb-4">
-              料金の仕組みの表で見たとおり、無料なのは「出張費・見積もり・施工前キャンセル」までで、基本料金8,800円〜の先の実額は現地見積もりで決まります。見積書を受け取ったら、<strong className="font-semibold">事前作業承諾書に署名する前に</strong>次の7点をご確認ください。
+              料金の仕組みの表で見たとおり、無料なのは「出張費・見積もり・施工前キャンセル」までで、最低料金（修理8,800円〜など）の先の実額は現地見積もりで決まります。見積書を受け取ったら、<strong className="font-semibold">事前作業承諾書に署名する前に</strong>次の7点をご確認ください。
             </p>
             <ul className="space-y-3 text-slate-700 leading-7">
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>総額の内訳</strong>——基本料金8,800円〜に何が含まれ、部品代・作業料・ガス代がいくら上乗せされるのか、見積書で項目ごとに確認します</span></li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>総額の内訳</strong>——最低料金（修理8,800円〜）に何が含まれ、部品代・作業料・ガス代がいくら上乗せされるのか、見積書で項目ごとに確認します</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span><strong>深夜・休日の割増の有無</strong>——公式に割増の記載がないため、時間外の依頼では、見積額に割増が含まれているかを確認します</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>保証の有無・期間・条件</strong>——公式に保証規定の記載がないため、口頭ではなく見積書・承諾書に書面で残るかを確認します</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>担当加盟店の名称・連絡先</strong>——請求書に事業所名・担当者名が記載されるかを確認します。過去の相談事例（Yahoo!知恵袋）で問題となった点です</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑤</span><span><strong>カード払いの可否</strong>——公式は対応と案内していますが、加盟店により異なる場合があるため、作業前に確認します</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑥</span><span><strong>クーポン適用後の金額</strong>——WEB限定1,000円OFFクーポンが見積額に反映されているかを確認します</span></li>
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑦</span><span><strong>診断・点検費（技術料）の有無</strong>——公式は出張料・見積もり料金を無料と案内していますが、EPARKくらしのレスキューの掲載ページには「故障特定診断費（技術料）8,800円〜」の記載があり、診断費を支払ったという口コミもあります（2026年11月20日確認）。修理を依頼せずに断った場合に診断費がかかるかを、訪問前の電話で確認します</span></li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑦</span><span><strong>診断・点検費（技術料）の有無</strong>——公式は出張料・見積もり料金を無料と案内する一方、公式のサービス一覧には「故障原因特定診断料 8,800円〜」が掲載されており（2026年12月13日確認）、EPARKくらしのレスキューの掲載ページにも「故障特定診断費（技術料）8,800円〜」の記載があり、診断費を支払ったという口コミもあります（2026年11月20日確認）。修理を依頼せずに断った場合に診断費がかかるかを、訪問前の電話で確認します</span></li>
             </ul>
             <div className="mt-5 rounded-2xl border border-amber-200 bg-amber-50/60 p-5">
               <p className="font-bold text-amber-900 text-sm mb-2">参考：国民生活センターの注意喚起（2026年6月3日公表）</p>
@@ -579,7 +579,7 @@ export default function Page() {
           <section id="last" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">まとめ</h2>
             <p className="leading-8 text-slate-700">
-              エアコントラブルセンターは、24時間受付・出張費と見積もりが無料で、急なエアコントラブルをすぐに相談できる受付窓口です。一方で公式の料金掲載は「基本料金8,800円〜」の公称のみで症状別実額は非公開、施工は全国2,000社の加盟店が行うため品質や保証は担当店により差があります。依頼時には「総額見積もりを書面で」「保証期間の確認」「カード可否・担当者の資格の確認」の3点を確認することで、紹介型サービスに伴う主な懸念点に対処できます。
+              エアコントラブルセンターは、24時間受付・出張費と見積もりが無料で、急なエアコントラブルをすぐに相談できる受付窓口です。一方で公式に掲載されている料金は最低料金（修理8,800円〜など）で最終金額は現地見積もりのため、施工は全国2,000社の加盟店が行うため品質や保証は担当店により差があります。依頼時には「総額見積もりを書面で」「保証期間の確認」「カード可否・担当者の資格の確認」の3点を確認することで、紹介型サービスに伴う主な懸念点に対処できます。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               エアコン修理は症状によって費用が変わります。急ぎでない場合は、複数の業者から見積もりを取り、料金と対応を比較して選ぶことをおすすめします。
