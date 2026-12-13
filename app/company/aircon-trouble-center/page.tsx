@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/aircon-trouble-center" },
 };
 
-const UPDATED = "2026年12月13日";
+const UPDATED = "2026年12月14日";
 
 const toc = [
   { id: "summary", label: "エアコントラブルセンターとは" },
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年11月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-13",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-13">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-14">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -316,7 +316,7 @@ export default function Page() {
               </div>
               <ul className="space-y-2 text-[0.9rem] leading-7 text-slate-600">
                 <li>・同じ掲載ページの料金欄には「エアコン故障特定診断費（技術料）8,800円〜」と記載されています。公式サイトは「出張料・見積もり料金はいただいておりません」と案内しているため、<strong className="font-semibold">診断・点検に費用がかかるかどうかを訪問前に確認する</strong>ことをおすすめします</li>
-                <li>・同じ掲載ページでは、営業時間8:00〜22:00、対応エリアは茨城・栃木・群馬・埼玉・千葉・東京・富山・石川・岐阜・愛知・三重・大阪・兵庫・奈良・和歌山・岡山・広島の17都府県と表示されています。公式サイトの「24時間365日受付・全国対応」とは記載が異なるため、ご自宅の地域と訪問可能な時間を受付時にご確認ください</li>
+                <li>・同じ掲載ページでは、営業時間8:00〜22:00、対応エリアは茨城・栃木・群馬・埼玉・千葉・東京・富山・石川・岐阜・愛知・三重・岡山・広島の13都県と表示されています（2026年12月14日確認。掲載エリアは変わることがあります）。公式サイトの「24時間365日受付・全国対応」とは記載が異なるため、ご自宅の地域と訪問可能な時間を受付時にご確認ください</li>
                 <li>・否定的な口コミのうち1件には、作業完了時に担当者からその場でEPARKへのレビュー投稿を依頼されたとの記載があります。評点は参考情報としてご覧ください</li>
               </ul>
               <p className="mt-3 text-xs text-slate-400">出典：EPARKくらしのレスキュー「エアコントラブルセンター」掲載ページ（rescue.epark.jp/detail/2718・口コミ1〜27件目、2026年11月20日確認）。分類は当サイトによるもので、口コミは投稿者個人の体験です。EPARK経由で依頼した利用者の投稿であり、加盟店ごとに担当者が異なります。</p>
