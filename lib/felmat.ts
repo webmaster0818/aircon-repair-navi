@@ -31,6 +31,12 @@ export const FELMAT: Record<string, FelmatEntry> = {
     clickUrl: "https://t.felmat.net/fmcl?ak=A11875S.1.V1646036.X138222G",
     label: "おそうじLabo公式サイトを見る",
   },
+  // ④ ハウスクリーニング110番（シェアリングテクノロジー・felmat 9631・テキストリンク＋インプレッションpixel・2026-12-14設置）
+  "house-cleaning-110": {
+    html: `<a href="https://t.felmat.net/fmcl?ak=A9631V.1.R1398324.X138222G" target="_blank" rel="nofollow noopener">お掃除のプロが丁寧に対応いたします！【ハウスクリーニング110番】</a><img src="https://t.felmat.net/fmimp/A9631V.R1398324.X138222G" width="1" height="1" alt="" style="border:none;" />`,
+    clickUrl: "https://t.felmat.net/fmcl?ak=A9631V.1.R1398324.X138222G",
+    label: "ハウスクリーニング110番公式サイトを見る",
+  },
 };
 
 export function getFelmat(slug: string): FelmatEntry | undefined {

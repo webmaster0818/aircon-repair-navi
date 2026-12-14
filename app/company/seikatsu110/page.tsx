@@ -384,6 +384,7 @@ export default function Page() {
                 { href: "/ranking/fast", label: "対応が早い修理業者" },
                 { href: "/cost/repair-price", label: "エアコン修理の料金相場" },
                 { href: "/cost/replace-vs-repair", label: "修理と買い替えどちらが得か" },
+                { href: "/company/house-cleaning-110/", label: "ハウスクリーニング110番（同じ運営会社）の料金" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}

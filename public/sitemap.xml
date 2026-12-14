@@ -1325,7 +1325,7 @@
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/guide/cheap-cleaning/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1536,6 +1536,12 @@
   <url>
     <loc>https://aircon-maintenance-navi.com/company/osouji-nikotto/</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aircon-maintenance-navi.com/company/house-cleaning-110/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

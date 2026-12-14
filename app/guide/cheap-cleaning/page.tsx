@@ -264,7 +264,7 @@ export default function CheapCleaningPage() {
               おそうじ本舗とダスキンについては、天井埋め込みタイプやオプションを含む料金表を<Link href="/cost/cleaning-fee/" className={linkCls}>エアコンクリーニング料金の比較</Link>に掲載しています。
             </p>
             <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
-              <p className="font-bold text-slate-800 mb-2">参考：上の8社とは別に確認した事業者（2026年12月2日確認・税込）</p>
+              <p className="font-bold text-slate-800 mb-2">参考：上の8社とは別に確認した事業者（税込・確認日は下の出典に記載）</p>
               <p className="text-xs leading-6 text-slate-600 mb-3">
                 上の表の8社（2026年11月20日確認）とは確認日が異なるため、8社の料金の範囲・試算には含めず、同じ項目でそろえて参考として掲載しています。
               </p>
@@ -298,11 +298,24 @@ export default function CheapCleaningPage() {
                       <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">出張費・見積もり費用0円。駐車スペースがない場合は近隣コインパーキング代を負担</td>
                       <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">確認日時点で掲載なし</td>
                     </tr>
+                    <tr>
+                      <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap align-top">
+                        <Link href="/company/house-cleaning-110/" className={linkCls}>ハウスクリーニング110番</Link>
+                      </td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top">15,200円〜（エアコン分解洗浄）</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">料金表に記載なし</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top">19,600円〜（自動おそうじ付き）</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">料金表に記載なし</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">料金表に記載なし</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">料金表に記載なし</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">現地調査・見積もり無料（エリア・加盟店・現場状況により費用の場合あり）。一部地域で出張費用あり</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top text-xs">確認日時点で掲載なし</td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
               <p className="mt-2 text-xs leading-6 text-slate-400 break-all">
-                ※出典：おそうじニコッと「エアコンクリーニング」https://osoujinikotto.site/service/aircon-cleaning/ ・「ニコッとプラン」https://osoujinikotto.site/service/nikotto-plan/ （2026年12月2日確認）。担当する加盟店により対応地域が異なります。名前の似た別の事業者がある点は<Link href="/company/osouji-nikotto/" className={linkCls}>おそうじニコッとのページ</Link>でご説明しています。
+                ※出典：おそうじニコッと「エアコンクリーニング」https://osoujinikotto.site/service/aircon-cleaning/ ・「ニコッとプラン」https://osoujinikotto.site/service/nikotto-plan/ （2026年12月2日確認）。担当する加盟店により対応地域が異なります。名前の似た別の事業者がある点は<Link href="/company/osouji-nikotto/" className={linkCls}>おそうじニコッとのページ</Link>でご説明しています。ハウスクリーニング110番（運営：シェアリングテクノロジー株式会社・作業は加盟店）は「料金のご案内」https://www.hoycambiomibombilla.com/price/ （2026年12月14日確認）。
               </p>
             </div>
           </section>
