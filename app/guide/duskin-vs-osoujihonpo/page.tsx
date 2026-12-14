@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/app/components/Breadcrumb";
 
+// A8 おそうじ本舗 s00000026415001（2026-12-14設置）。ASP支給コードをバイト厳密一致でそのまま描画する（改変禁止）。例外は <a> の表示文言のみブランド名に変更
+const A8_OSOUJIHONPO_HTML =
+  '<a href="https://px.a8.net/svt/ejp?a8mat=4BGO4M+3VX576+5NTI+6H72A" rel="nofollow">おそうじ本舗のエアコンクリーニング</a> <img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BGO4M+3VX576+5NTI+6H72A" alt="">';
+
 export const metadata: Metadata = {
   title:
     "ダスキンとおそうじ本舗のエアコンクリーニング比較｜壁掛け・天井埋込（業務用）の料金、作業時間・補償を公式で確認【2026年11月】",
@@ -191,6 +195,14 @@ export default function DuskinVsOsoujihonpoPage() {
                   <tr><td className="border border-slate-300 px-3 py-2">室外機もまとめて頼みたい</td><td className="border border-slate-300 px-3 py-2">おそうじ本舗</td><td className="border border-slate-300 px-3 py-2 leading-6">室外機5,500円（ダスキン6,600円）</td></tr>
                 </tbody>
               </table>
+            </div>
+            <div className="mt-5 rounded-xl border border-slate-200 bg-slate-50 p-4">
+              <p className="text-sm font-semibold text-slate-900 mb-2">おそうじ本舗の公式サイト（料金・完全分解洗浄オプション・予約）</p>
+              <div
+                className="[&>a]:text-sky-700 [&>a]:font-bold [&>a]:underline [&>a]:underline-offset-2 [&>img]:inline"
+                dangerouslySetInnerHTML={{ __html: A8_OSOUJIHONPO_HTML }}
+              />
+              <p className="mt-1 text-xs text-slate-400">※本リンクはプロモーション（PR）です。</p>
             </div>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               完全分解洗浄と通常の分解洗浄の違いは<Link href="/guide/disassembly-cleaning/" className="text-sky-700 underline">完全分解洗浄とは</Link>に、両社以外を含む料金の比較は<Link href="/guide/cheap-cleaning/" className="text-sky-700 underline">エアコンクリーニングを安く頼む方法</Link>と<Link href="/cost/cleaning-fee/" className="text-sky-700 underline">エアコンクリーニングの料金相場</Link>に掲載しています。
