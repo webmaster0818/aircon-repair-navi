@@ -27,3 +27,11 @@ arakawa2 https://www.city.arakawa.tokyo.jp/a024/kankyou/ekojyosei.html
 itabashi https://www.city.itabashi.tokyo.jp/bousai/kankyo/carbon/1065216.html
 sapporo https://www.city.sapporo.jp/s076/180654.html
 L
+# 12/14 追加: カジタクは静的HTMLに終了済みキャンペーンの文言・価格が残る（JS で非表示）。表示どおりの価格は headless の DOM で見る
+H=$(ls -d ~/.cache/puppeteer/chrome-headless-shell/*/*/chrome-headless-shell | tail -1)
+perl -e 'alarm 90; exec @ARGV' "$H" --headless --disable-gpu --virtual-time-budget=15000 --dump-dom https://www.kajitaku.com/house-cleaning/airconditioner/ > "$O/mon-kajitaku-dom.html" 2>/dev/null
+python3 - "$O/mon-kajitaku-dom.html" <<'PY'
+import re,sys
+t=re.sub(r'<[^>]+>',' ',open(sys.argv[1],encoding='utf-8').read())
+for k in ['9,700','10,780','11,880','14,300','11,550','25,080','18,900','25,300','36,080','今だけ']: print('kajitaku-dom',k,t.count(k))
+PY
