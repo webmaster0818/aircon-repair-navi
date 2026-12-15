@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/warranty/" },
 };
 
-const UPDATED = "2026年11月18日";
+const UPDATED = "2026年12月15日";
 
 const faqs = [
   {
@@ -56,7 +56,7 @@ export default function WarrantyPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-18">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -135,7 +135,7 @@ export default function WarrantyPage() {
                 <li>対象外の例: リモコン・フィルター等の付属品、エアコンのガスチャージ、フィルター詰まりの除去 など</li>
               </ul>
               <p>
-                ケーズデンキの「長期無料保証」は、あんしんパスポート（加入料・年会費無料）と連携した制度です。エアコンの保証年数と加入条件は、2026年10月に当サイトから公式サイトへ接続できず再確認できていないため、当ページでは記載を控えています。購入時の保証書または公式サイトでご確認ください。
+                ケーズデンキの「長期無料保証」は、あんしんパスポート（加入料・年会費無料）と連携した制度です。エアコンは指定機種により10年・5年・3年の保証で、メーカー保証期間を含みます。免責金額と修理回数の制限はなく、コンプレッサーも保証対象です（2026年11月9日時点の公式ページの保存版で確認）。購入した機種の年数は保証書でご確認ください。
                 ビックカメラ・ヨドバシカメラ・エディオンなどにも同様の制度がありますが、年数・条件は各社で異なります。
               </p>
               <p className="text-sm leading-7 text-slate-500">
@@ -193,7 +193,7 @@ export default function WarrantyPage() {
                 <li>・三菱電機公式FAQ（冷媒回路5年保証）</li>
                 <li>・シャープ「エアコン 出張修理概算料金」（冷媒回路の保証記載）</li>
                 <li>・ヤマダデンキ「無料 長期保証 保証書内容確認」（2025年9月版の保証規定）</li>
-                <li>・ケーズデンキ「長期無料保証」・あんしんパスポート（2026年7月11日確認。10月は接続できず未再確認）</li>
+                <li>・ケーズデンキ「長期無料保証」・あんしんパスポート（2026年7月11日確認。保証年数・範囲は2026年11月9日時点の保存版〔Internet Archive〕で確認）</li>
               </ul>
             </div>
           </section>
