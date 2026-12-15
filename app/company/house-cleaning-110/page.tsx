@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/house-cleaning-110/" },
 };
 
-const UPDATED = "2026年12月15日";
+const UPDATED = "2026年12月16日";
 const CHECKED = "2026年12月14日確認";
 const OFFICIAL = "https://www.hoycambiomibombilla.com/";
 
@@ -33,7 +33,7 @@ const toc = [
 const faqs = [
   {
     q: "ハウスクリーニング110番の口コミ・評判はどこで確認できますか？",
-    a: "当サイトが2026年12月15日に検索した範囲では、ハウスクリーニング110番を対象にした第三者の口コミページは見つかりませんでした。作業は加盟店が行うため、見積もりの際に訪問する加盟店の名前を確認し、その店舗の口コミをお調べいただく方法が確実です。",
+    a: "口コミを紹介する記事や投稿欄のあるページはありますが、当サイトが2026年12月16日に検索上位のページを確認した範囲では、利用者の投稿を件数と日付つきで読める第三者のページは見つかりませんでした。EPARKくらしのレスキューの掲載ページには投稿の表示がなく、生活110番の掲載ページは口コミ0件です。作業は加盟店が行うため、見積もりの際に訪問する加盟店の名前を確認し、その店舗の口コミをお調べいただく方法が確実です。",
   },
   {
     q: "ハウスクリーニング110番のエアコンクリーニングはいくらですか？",
@@ -62,7 +62,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "ハウスクリーニング110番の料金・運営会社・依頼の流れ",
   datePublished: "2026-12-14",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-16",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -130,7 +130,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-16">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -207,7 +207,25 @@ export default function Page() {
           <section id="reviews" className="scroll-mt-24">
             <h2 className={h2Cls}>口コミ・評判の確認状況</h2>
             <p className="leading-8 text-slate-700">
-              当サイトでは、2026年12月15日に「ハウスクリーニング110番 口コミ」「ハウスクリーニング110番 評判」などの語で検索しましたが、このサービスを対象にした第三者の口コミページは見つかりませんでした。検索結果に表示されるのは、ダスキンやおそうじ本舗など別の事業者や、同じ運営会社の「生活110番」の口コミです。これらはハウスクリーニング110番の評価ではないため、区別してご覧ください。
+              ハウスクリーニング110番の口コミを紹介する記事や、口コミの投稿欄があるページは複数あります。ただし、当サイトが2026年12月16日に「ハウスクリーニング110番」「ハウスクリーニング110番 口コミ」「ハウスクリーニング110番 評判」の検索上位のページを確認した範囲では、利用者の投稿を件数と日付つきで読める第三者のページは見つかりませんでした。主なページの状況は次のとおりです。
+            </p>
+            <div className="mt-4">
+              <Table
+                head={["ページ", "口コミの掲載状況（2026年12月16日確認）"]}
+                rows={[
+                  ["EPARKくらしのレスキュー", "口コミ欄はありますが、投稿の表示はありません"],
+                  ["生活110番（同じ運営会社）", "口コミ0件"],
+                  ["AnyLIFE（紹介記事）", "利用者へのインタビューとして、良い口コミと悪い口コミを1件ずつ掲載。利用時期の記載はありません"],
+                  ["kk-bless.com（紹介記事）", "口コミの傾向を紹介。評価は「みん評などの口コミをもとにした、独自評価」と記載され、評価の算出に使った件数の記載はありません"],
+                  ["公式サイト「お客様の声」", "運営会社が自社で掲載している感想です"],
+                ]}
+              />
+            </div>
+            <p className="mt-2 text-xs text-slate-500 break-all">
+              出典：https://rescue.epark.jp/detail/3647 ・ https://www.seikatsu110.jp/service/clean/cl_house/681092/ ・ https://anylife.jp/house-cleaning/house-cleaning-110/ ・ https://kk-bless.com/article/housecleaning110ban-kuchikomi/ ・ https://www.hoycambiomibombilla.com/voice/ （2026年12月16日確認）
+            </p>
+            <p className="mt-4 leading-8 text-slate-700">
+              件数や投稿日を確かめられないため、当サイトではこれらを評価の根拠とせず、良い・悪いの判断は控えています。検索結果には「おそうじ110番」など名前の似た別の事業者の口コミも表示されますので、運営会社名をご確認ください。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               作業の質や対応は、訪問する加盟店によって変わります。見積もりの際に加盟店名を確認し、その店舗の口コミ・作業範囲・総額・作業後の補償を比べたうえで判断されることをおすすめします。同じ運営会社の評判は<Link href="/company/seikatsu110" className={linkCls}>生活110番の口コミ・評判</Link>、口コミの件数が多い事業者は<Link href="/company/osouji-honpo/" className={linkCls}>おそうじ本舗の口コミ・評判</Link>に掲載しています。
