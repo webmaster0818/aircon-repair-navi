@@ -9,13 +9,13 @@ const ZEHITOMO_A8_HTML = `<a href="https://px.a8.net/svt/ejp?a8mat=4BIH3G+728DCI
 
 export const metadata: Metadata = {
   title:
-    "ゼヒトモの評判・口コミ・レビュー｜公式4.81とみん評2.84の違い、エアコン修理の料金【2026年11月】",
+    "ゼヒトモの評判・口コミ・レビュー｜公式4.8とみん評2.84の違い、エアコン修理の料金【2026年11月】",
   description:
-    "ゼヒトモ（株式会社Zehitomo）の評判を、公式のエアコン修理カテゴリのレビュー（4.81・2,730件）、みん評（2.84・230件）、App Store（3.7・3件）の3つで比較しました。評価が分かれる理由、利用者の手数料、症状別の費用目安を公式で確認してご説明します。",
+    "ゼヒトモ（株式会社Zehitomo）の評判を、公式のエアコン修理カテゴリのレビュー（4.8・2,747件）、みん評（2.84・237件）、App Store（3.7・3件）の3つで比較しました。評価が分かれる理由、利用者の手数料、症状別の費用目安を公式で確認してご説明します。",
   alternates: { canonical: "/company/zehitomo" },
 };
 
-const UPDATED = "2026年11月28日";
+const UPDATED = "2026年12月15日";
 
 const toc = [
   { id: "conclusion", label: "結論：評判は3つの出典で分かれます" },
@@ -23,6 +23,7 @@ const toc = [
   { id: "company", label: "運営会社・基本情報" },
   { id: "good", label: "口コミ・評判の傾向" },
   { id: "bad", label: "ご利用前の注意点" },
+  { id: "stop", label: "プロからの連絡を止める方法・キャンセル" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
   { id: "price", label: "料金の目安" },
@@ -42,7 +43,7 @@ const faqs = [
   },
   {
     q: "ゼヒトモの評判は良いですか、悪いですか？",
-    a: "出典によって大きく異なります。公式のエアコン修理カテゴリでは、依頼者が登録プロを評価したレビューが平均4.81（2,730件）と表示されています。一方、みん評は平均2.84（230件）で、その多くはプロ（事業者）として登録した側の投稿です。App Storeのアプリ評価は3.7（3件）です（いずれも2026年11月28日確認、みん評は11月13日に全件確認）。依頼者として判断する場合は、依頼候補のプロ個別のレビューを確認されることをおすすめします。",
+    a: "出典によって大きく異なります。公式のエアコン修理カテゴリでは、依頼者が登録プロを評価したレビューが平均4.8（2,747件）と表示されています。一方、みん評は平均2.84（237件）で、その多くはプロ（事業者）として登録した側の投稿です。App Storeのアプリ評価は3.7（3件）です（いずれも2026年12月15日確認）。依頼者として判断する場合は、依頼候補のプロ個別のレビューを確認されることをおすすめします。",
   },
   {
     q: "対応エリアはどこまでですか？",
@@ -51,6 +52,10 @@ const faqs = [
   {
     q: "提案や見積もりを受け取るのに費用はかかりますか？",
     a: "かかりません。公式の料金ページでは、利用者の登録・依頼の作成・プロの採用はいずれも無料で、ゼヒトモに支払う手数料はなく、採用したプロに承諾した金額を支払う仕組みと記載されています（2026年11月28日確認）。一方、プロ（事業者）側には有料の課金があり、みん評ではその仕組みへの不満が多く投稿されています。",
+  },
+  {
+    q: "プロからの連絡がしつこいと感じた場合、止められますか？",
+    a: "依頼をキャンセルすると、提案したプロに自動で通知が届きます。公式ヘルプでも、不要な連絡を避けるため、プロを選ばない場合は極力キャンセルを選ぶよう案内しています。ダッシュボードで該当の依頼を開き、「検討状況を更新/キャンセル」から手続きします。ゼヒトモからのメールは、アカウント設定の「通知設定」で配信を止められます（2026年12月15日確認）。",
   },
   {
     q: "料金はどのくらいかかりますか？",
@@ -62,9 +67,9 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "ゼヒトモの評判・口コミ・レビュー｜公式4.81とみん評2.84の違い、エアコン修理の料金【2026年11月】",
+    "ゼヒトモの評判・口コミ・レビュー｜公式4.8とみん評2.84の違い、エアコン修理の料金【2026年11月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -100,12 +105,12 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             ゼヒトモの評判・口コミ・レビュー
             <br className="hidden md:block" />
-            公式4.81とみん評2.84の違い、エアコン修理の料金【2026年11月】
+            公式4.8とみん評2.84の違い、エアコン修理の料金【2026年11月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-28">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -157,9 +162,9 @@ export default function Page() {
                 </thead>
                 <tbody>
                   {[
-                    ["ゼヒトモ公式（エアコン修理カテゴリ）", "平均4.81・2,730件", "依頼者が、担当したエアコン修理のプロを評価（ゼヒトモが自社サイトに表示する値）", "2026年11月28日"],
-                    ["みん評", "平均2.84・230件", "ゼヒトモ全体（全カテゴリ）。プロ（事業者）側の投稿が多く、エアコンに関する投稿は3件", "2026年11月13日（全件確認）"],
-                    ["App Store（iPhoneアプリ）", "★3.7・3件", "アプリの評価（提供元 ZEHITOMO INC.・2026年8月公開）", "2026年11月28日"],
+                    ["ゼヒトモ公式（エアコン修理カテゴリ）", "平均4.8・2,747件", "依頼者が、担当したエアコン修理のプロを評価（ゼヒトモが自社サイトに表示する値）", "2026年12月15日"],
+                    ["みん評", "平均2.84・237件", "ゼヒトモ全体（全カテゴリ）。プロ（事業者）側の投稿が多く、エアコンに関する投稿は3件", "2026年12月15日（分類は11月13日時点の230件）"],
+                    ["App Store（iPhoneアプリ）", "★3.7・3件", "アプリの評価（提供元 ZEHITOMO INC.・2026年9月更新）", "2026年12月15日"],
                   ].map((r, i) => (
                     <tr key={r[0]} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       {r.map((c, j) => (
@@ -170,7 +175,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 text-xs text-slate-400">出典：ゼヒトモ公式「エアコン修理業者を探す」ページの表示（プロ1,403人・評価4.81・2,730件）、<a href="https://minhyo.jp/zehitomo" target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2">みん評</a>、App Store（iTunes Search API で取得）。公式の値はゼヒトモ自身が集計・表示しているもので、当サイトでは件数の内訳を確認できていません。数値は日々変わります。</p>
+            <p className="mt-3 text-xs text-slate-400">出典：ゼヒトモ公式「エアコン修理業者を探す」ページの表示（プロ1,402人・評価4.8・2,747件。2026年12月15日確認）、<a href="https://minhyo.jp/zehitomo" target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2">みん評</a>、App Store（iTunes Search API で取得）。公式の値はゼヒトモ自身が集計・表示しているもので、当サイトでは件数の内訳を確認できていません。数値は日々変わります。</p>
           </section>
 
           <section id="summary" className="scroll-mt-24">
@@ -179,7 +184,7 @@ export default function Page() {
               ゼヒトモは、株式会社Zehitomo（東京都品川区・2015年設立）が運営するマッチングサービスです。フォームに依頼内容を入力すると、登録しているプロ（業者）から見積もりや提案が届く仕組みで、利用者は複数の提案を比較したうえで依頼先を選べます。エアコンの修理・取り付けをはじめ、暮らしのさまざまな依頼に対応しています。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
-              公式サイトのエアコン修理カテゴリには、2026年11月28日時点で1,403人のプロが登録されています。依頼内容を入力すると最大5人のプロから提案を受けられる仕組みで、複数の業者を比較してから依頼先を決めたい方に適しています。
+              公式サイトのエアコン修理カテゴリには、2026年12月15日時点で1,402人のプロが登録されています。依頼内容を入力すると最大5人のプロから提案を受けられる仕組みで、複数の業者を比較してから依頼先を決めたい方に適しています。
             </p>
           </section>
 
@@ -196,7 +201,7 @@ export default function Page() {
                     ["サービス形態", "フォーム入力でプロから相見積もり提案が届くマッチング"],
                     ["対応エリア", "全国（登録プロのエリアにより変動）"],
                     ["主な対応内容", "エアコン修理・取り付けほか暮らしの依頼全般"],
-                    ["エアコン修理のプロ数", "1,403人（公式カテゴリページ表示）"],
+                    ["エアコン修理のプロ数", "1,402人（公式カテゴリページ表示）"],
                     ["提案数", "最大5人のプロから提案"],
                     ["利用者の費用", "登録・依頼・採用は無料。ゼヒトモへの手数料なし（作業代金は採用したプロに支払い）"],
                     ["料金", "依頼するプロ・作業内容により変動（提案で確認可能）"],
@@ -257,6 +262,42 @@ export default function Page() {
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>症状（エラー表示・発生時期・型番）を具体的に入力すると、プロが見積もりを出しやすくなります。</li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>依頼前に、各プロの作業範囲と総額の見積もりを比較・確認することをおすすめします。</li>
             </ul>
+          </section>
+
+          <section id="stop" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">プロからの連絡を止める方法・キャンセル</h2>
+            <p className="leading-8 text-slate-700 mb-4">
+              ゼヒトモでは1件の依頼に複数のプロから提案が届くため、依頼先を決めたあとも連絡が続く場合があります。公式ヘルプで案内されている手続きを、目的別に整理しました。
+            </p>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200">
+              <table className="w-full text-[0.95rem]">
+                <thead>
+                  <tr className="bg-slate-100 text-slate-700">
+                    <th className="text-left px-4 py-3 font-semibold">目的</th>
+                    <th className="text-left px-4 py-3 font-semibold">手続き</th>
+                    <th className="text-left px-4 py-3 font-semibold">注意点</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["提案したプロからの連絡を止めたい", "ダッシュボードで該当の依頼を開き、「検討状況を更新/キャンセル」から「この依頼をキャンセルする」を選んで送信", "提案したプロに自動で通知が届きます。採用ボタンを押した後はシステム上でキャンセルできず、プロに直接伝えます"],
+                    ["ゼヒトモからのメールを止めたい", "アカウント設定の「通知設定」で不要なメールのチェックを外し、「保存する」を選択", "保存しないと変更が反映されません"],
+                    ["退会したい", "公式ヘルプの退会申請フォームから申請", "退会後も最大2〜3週間ほどメールが届く場合があります"],
+                    ["採用したプロへの依頼を取りやめたい", "採用したプロ本人に、取りやめる旨を伝える", "作業当日のキャンセルは控えるよう案内されています"],
+                  ].map((r, i) => (
+                    <tr key={r[0]} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      {r.map((c, j) => (
+                        <td key={j} className="px-4 py-3 border-t border-slate-100 align-top text-slate-700 leading-7">{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 leading-8 text-slate-700">
+              金額の交渉や日時の変更、プロとのトラブルについて、ゼヒトモは原則として仲介・関与しないと公式ヘルプに記載されています。エアコン修理では、作業範囲・総額・作業後の不具合への対応を、採用する前にチャットの文面で確認しておくと、後から確かめやすくなります。みん評には2026年12月にも、リフォームの依頼で、約束した訪問日に業者が来なかったという依頼者の投稿がありました。
+            </p>
+            <p className="mt-3 text-xs text-slate-400 break-all">出典：ゼヒトモ公式ヘルプ「依頼のキャンセル方法について」https://support.zehitomo.com/hc/ja/articles/360006915611 ・「メールの配信停止方法」https://support.zehitomo.com/hc/ja/articles/6175996682381 ・「退会をご検討されている方へ」https://support.zehitomo.com/hc/ja/articles/360007648331 ・「プロとの連絡手段について」https://support.zehitomo.com/hc/ja/articles/360006915431 ・「プロ採用後のキャンセルについて」https://support.zehitomo.com/hc/ja/articles/360006914771 （いずれも2026年12月15日確認）</p>
           </section>
 
           <section id="merit" className="scroll-mt-24">
@@ -341,7 +382,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 text-xs text-slate-400">出典：ゼヒトモ公式「エアコン修理業者を探す」ページの「エアコン修理の費用と工事時間」（2026年11月28日確認）。ゼヒトモが掲載する一般的な目安で、実際の金額は届いた見積もりで決まります。同ページでは、10万円を超える場合は買い替えも検討するよう案内しています（<Link href="/cost/replace-vs-repair" className="underline underline-offset-2">修理と買い替えの比較</Link>）。</p>
+            <p className="mt-3 text-xs text-slate-400">出典：ゼヒトモ公式「エアコン修理業者を探す」ページの「エアコン修理の費用と工事時間」（2026年12月15日確認）。ゼヒトモが掲載する一般的な目安で、実際の金額は届いた見積もりで決まります。同ページでは、10万円を超える場合は買い替えも検討するよう案内しています（<Link href="/cost/replace-vs-repair" className="underline underline-offset-2">修理と買い替えの比較</Link>）。</p>
             <p className="mt-3 text-xs text-slate-400">※料金は依頼するプロ・作業内容により異なります。正確な金額は届いた提案でご確認ください。</p>
           </section>
 

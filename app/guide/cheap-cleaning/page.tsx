@@ -474,6 +474,7 @@ export default function CheapCleaningPage() {
                 { href: "/guide/smell/", label: "エアコンの臭いの原因と対処" },
                 { href: "/guide/auto-clean-function/", label: "お掃除機能付きエアコンは必要か" },
                 { href: "/guide/cleaning-effect/", label: "エアコンクリーニングの効果と依頼の判断" },
+                { href: "/company/osouji-honpo/", label: "おそうじ本舗の口コミ・評判" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-sky-700 transition-colors">
                   {l.label}

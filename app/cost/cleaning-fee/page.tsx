@@ -13,12 +13,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/cost/cleaning-fee/" },
 };
 
-const UPDATED = "2026年11月18日";
+const UPDATED = "2026年12月15日";
 
 const faqs = [
   {
     q: "エアコンクリーニングの料金はいくらですか？",
-    a: "大手2社の公式掲載価格（税込・2026年10月25日確認）では、壁掛けタイプ・お掃除機能なしで、おそうじ本舗が通常価格14,300円（2台以上は1台12,100円。キャンペーン価格13,200円）、ダスキン15,400円（2台セット25,300円）です。フィルター自動お掃除機能付きは分解に手間がかかるため、おそうじ本舗が通常価格24,200円（キャンペーン価格23,100円）・ダスキン26,400円と、1万円前後高くなります。",
+    a: "大手2社の公式掲載価格（税込・2026年10月25日確認）では、壁掛けタイプ・お掃除機能なしで、おそうじ本舗が14,300円（2台以上は1台12,100円）、ダスキン15,400円（2台セット25,300円）です。フィルター自動お掃除機能付きは分解に手間がかかるため、おそうじ本舗24,200円・ダスキン26,400円と、1万円前後高くなります。",
   },
   {
     q: "お掃除機能付きはなぜ高いのですか？",
@@ -59,7 +59,7 @@ export default function CleaningFeePage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-18">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -128,7 +128,7 @@ export default function CleaningFeePage() {
             <p className="mt-2 text-xs leading-6 text-slate-400">
               ※おそうじ本舗はエアコンクリーニング料金一覧、ダスキンは壁掛けタイプ（幅120cm未満）の公式ページの掲載価格です（いずれも2026年10月25日確認）。
               ダスキンは、幅120cm以上のお掃除機能なしが18,700円であり、複数台料金は同一世帯に限ること、土日祝や夜間は追加費用が発生する場合があることを公式に注記しています。
-              おそうじ本舗の表の金額は通常価格です。2026年10月25日時点では、キャンペーン価格（お掃除機能なし13,200円・2台目以降1台11,000円／お掃除機能付き23,100円・2台目以降1台20,900円）が公式サイトに掲載されています。完全分解洗浄+8,800円などのオプションもあります。最新の価格・キャンペーンは、各社の公式サイトにてご確認ください。
+              おそうじ本舗の金額は2026年12月15日にも公式サイトで確認し、変更はありませんでした。10月に掲載されていた壁掛けタイプのキャンペーン価格（お掃除機能なし13,200円など）は、12月15日時点では掲載を確認できませんでした。完全分解洗浄+8,800円などのオプションもあります。最新の価格・キャンペーンは、各社の公式サイトにてご確認ください。
             </p>
             <p className="mt-3 text-sm leading-7 text-slate-700">
               天井埋め込みタイプは、大手2社以外の事業者でも料金を公開している場合があります。たとえばおそうじニコッとは、天井カセット形1〜2方向27,500円・4方向33,000円、天吊り形27,500円（いずれも税込・2026年12月2日確認）と案内しています。詳しくは<Link href="/company/osouji-nikotto/" className="text-sky-700 underline underline-offset-2">おそうじニコッとの料金・運営会社</Link>をご覧ください。
@@ -209,6 +209,13 @@ export default function CleaningFeePage() {
                   </tr>
                 </thead>
                 <tbody>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">
+                      <Link href="/company/osouji-honpo/" className="text-sky-600 underline underline-offset-2">おそうじ本舗の口コミ・評判</Link>
+                    </td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">全国の加盟店（地域・店舗により異なる）</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">完全分解洗浄（追加8,800円）に対応。補償期間は作業後30日間</td>
+                  </tr>
                   {CLEANING_SLUGS.map((slug) => {
                     const c = companies.find((x) => x.slug === slug);
                     if (!c) return null;

@@ -206,7 +206,7 @@ export default function DuskinVsOsoujihonpoPage() {
             </div>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               完全分解洗浄と通常の分解洗浄の違いは<Link href="/guide/disassembly-cleaning/" className="text-sky-700 underline">完全分解洗浄とは</Link>に、両社以外を含む料金の比較は<Link href="/guide/cheap-cleaning/" className="text-sky-700 underline">エアコンクリーニングを安く頼む方法</Link>と<Link href="/cost/cleaning-fee/" className="text-sky-700 underline">エアコンクリーニングの料金相場</Link>に掲載しています。
-              ダスキンについては<Link href="/company/duskin-servicemaster/" className="text-sky-700 underline">ダスキン サービスマスターの紹介ページ</Link>もご覧ください。
+              ダスキンについては<Link href="/company/duskin-servicemaster/" className="text-sky-700 underline">ダスキン サービスマスターの紹介ページ</Link>、おそうじ本舗の評判は<Link href="/company/osouji-honpo/" className="text-sky-700 underline">おそうじ本舗の口コミ・評判</Link>もご覧ください。
             </p>
           </section>
 

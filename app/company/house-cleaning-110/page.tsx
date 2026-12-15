@@ -15,13 +15,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/house-cleaning-110/" },
 };
 
-const UPDATED = "2026年12月14日";
+const UPDATED = "2026年12月15日";
 const CHECKED = "2026年12月14日確認";
 const OFFICIAL = "https://www.hoycambiomibombilla.com/";
 
 const toc = [
   { id: "summary", label: "ハウスクリーニング110番の概要" },
   { id: "company", label: "運営会社・基本情報" },
+  { id: "reviews", label: "口コミ・評判の確認状況" },
   { id: "price", label: "エアコンクリーニングとほかの場所の料金" },
   { id: "flow", label: "相談から作業完了までの流れ" },
   { id: "check", label: "依頼前にご確認いただきたい点" },
@@ -30,6 +31,10 @@ const toc = [
 ];
 
 const faqs = [
+  {
+    q: "ハウスクリーニング110番の口コミ・評判はどこで確認できますか？",
+    a: "当サイトが2026年12月15日に検索した範囲では、ハウスクリーニング110番を対象にした第三者の口コミページは見つかりませんでした。作業は加盟店が行うため、見積もりの際に訪問する加盟店の名前を確認し、その店舗の口コミをお調べいただく方法が確実です。",
+  },
   {
     q: "ハウスクリーニング110番のエアコンクリーニングはいくらですか？",
     a: "公式サイトの料金表では、エアコン分解洗浄が13,818円〜（税込15,200円〜）、自動おそうじ付きのエアコン分解洗浄が17,818円〜（税込19,600円〜）です。一部地域では出張費用が発生する場合があると記載されています（2026年12月14日確認）。",
@@ -57,7 +62,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "ハウスクリーニング110番の料金・運営会社・依頼の流れ",
   datePublished: "2026-12-14",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -125,7 +130,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-14">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -196,6 +201,16 @@ export default function Page() {
             </p>
             <p className="mt-2 text-xs text-slate-500 break-all">
               出典：ハウスクリーニング110番「運営企業」https://www.hoycambiomibombilla.com/company/ ・「ハウスクリーニング110番とは」https://www.hoycambiomibombilla.com/about/ （{CHECKED}）
+            </p>
+          </section>
+
+          <section id="reviews" className="scroll-mt-24">
+            <h2 className={h2Cls}>口コミ・評判の確認状況</h2>
+            <p className="leading-8 text-slate-700">
+              当サイトでは、2026年12月15日に「ハウスクリーニング110番 口コミ」「ハウスクリーニング110番 評判」などの語で検索しましたが、このサービスを対象にした第三者の口コミページは見つかりませんでした。検索結果に表示されるのは、ダスキンやおそうじ本舗など別の事業者や、同じ運営会社の「生活110番」の口コミです。これらはハウスクリーニング110番の評価ではないため、区別してご覧ください。
+            </p>
+            <p className="mt-4 leading-8 text-slate-700">
+              作業の質や対応は、訪問する加盟店によって変わります。見積もりの際に加盟店名を確認し、その店舗の口コミ・作業範囲・総額・作業後の補償を比べたうえで判断されることをおすすめします。同じ運営会社の評判は<Link href="/company/seikatsu110" className={linkCls}>生活110番の口コミ・評判</Link>、口コミの件数が多い事業者は<Link href="/company/osouji-honpo/" className={linkCls}>おそうじ本舗の口コミ・評判</Link>に掲載しています。
             </p>
           </section>
 

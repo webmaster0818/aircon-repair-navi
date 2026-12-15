@@ -231,6 +231,7 @@ export default function CleaningFailurePage() {
                 { href: "/guide/cheap-cleaning/", label: "エアコンクリーニングを安く頼む方法" },
                 { href: "/guide/duskin-vs-osoujihonpo/", label: "ダスキンとおそうじ本舗の比較" },
                 { href: "/cost/cleaning-fee/", label: "エアコンクリーニング料金の比較" },
+                { href: "/company/osouji-honpo/", label: "おそうじ本舗の口コミ・評判" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-sky-700 transition-colors">
                   {l.label}

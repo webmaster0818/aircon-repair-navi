@@ -261,6 +261,7 @@ export default function DisassemblyCleaningPage() {
                 { href: "/company/duskin-servicemaster/", label: "ダスキンのエアコンクリーニングの評判" },
                 { href: "/guide/smell/", label: "エアコンの臭いの原因と対処" },
                 { href: "/guide/parts-names/", label: "エアコンの部品の名称と役割" },
+                { href: "/company/osouji-honpo/", label: "おそうじ本舗の口コミ・評判" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-sky-700 transition-colors">
                   {l.label}
