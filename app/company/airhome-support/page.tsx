@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/airhome-support" },
 };
 
-const UPDATED = "2026年11月20日";
+const UPDATED = "2026年12月17日";
 
 const toc = [
   { id: "summary", label: "エアホームとは" },
@@ -92,7 +92,7 @@ const articleJsonLd = {
   headline:
     "エアホームのエアコン修理の評判｜口コミ・料金の調査結果【2026年11月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-11-20",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -133,7 +133,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-20">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-17">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -261,7 +261,7 @@ export default function Page() {
           <section id="bad" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">制限条件・利用前の注意点（公式確認ベース）</h2>
             <ul className="space-y-3 text-slate-700 leading-7">
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>症状別の修理実額は公式サイトに掲載されていません</strong>——公式に掲載されているのは基本料金2,980円〜（通常6,000円）と出張費・相談・見積もり0円のみで、「故障診断に別途料金が発生する場合がございます」と注記されています（2026年10月15日確認）。キャンセル料・深夜割増も記載がありません。金額を重視される方には、実額を公開している業者との比較をおすすめします</span></li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>症状別の修理実額は公式サイトに掲載されていません</strong>——公式に掲載されているのは基本料金2,980円〜（通常6,000円）と出張費・相談・見積もり0円のみで、「故障診断に別途料金が発生する場合がございます」と注記されています（2026年10月15日確認）。深夜・早朝の割増も記載がありません。キャンセル料は、よくある質問に「作業確定前までは無料、事前連絡なしの場合は基本料金のみ請求」と掲載されています（2026年12月17日確認）。金額を重視される方には、実額を公開している業者との比較をおすすめします</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span><strong>運営会社の正式名称・代表者・特定商取引法に基づく表記が確認できません</strong>。契約前に事業者情報(法人名・所在地・連絡先)を電話でご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>建設業許可・電気工事業登録などの許認可の記載がありません</strong>。ガス補充や電気系統を伴う作業では、有資格者が対応するかを依頼前にご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>保証内容の記載がありません</strong>。修理後に同じ症状が再発した場合の保証の有無・期間・範囲を、作業前に必ず確認してください</span></li>
