@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/panasonic-repair" },
 };
 
-const UPDATED = "2026年12月2日";
+const UPDATED = "2026年12月16日";
 
 const toc = [
   { id: "conclusion", label: "本記事の要点" },
@@ -77,6 +77,10 @@ const faqs = [
     a: "パナソニックのエアコンの補修用性能部品の保有期間は製造打ち切りから10年です（公式・2026年10月18日確認）。この期間を過ぎると補修用部品が入手できず、メーカーでの修理を受けられない場合があります。年式が古い機種は、修理と買い替えのどちらが経済的かを費用面から判断することをおすすめします。",
   },
   {
+    q: "パナソニックの修理の電話は、いつつながりやすいですか？",
+    a: "公式サイトの混雑状況の目安では、火曜〜金曜の12時〜15時が「比較的空いている」、土曜・日曜・祝日・月曜の12時〜15時が「やや混雑」です。9時〜12時と15時〜18時は全曜日で「大変混雑」とされています。修理ご相談窓口は0120-878-554（9:00〜18:00・年中無休）で、つながらない場合は03-6633-6700（有料）が案内されています（2026年12月16日確認）。",
+  },
+  {
     q: "パナソニックのエアコンの修理費用の目安は、どこで調べられますか？",
     a: "パナソニック公式の「修理診断ナビ 修理料金の目安」で確認できます。品番を選び、エラーコードやランプの状態などから症状を1つ選ぶと、故障内容と料金の目安が表示されます。目安金額には技術料・部品代・出張料が含まれます。ただし、点検の結果、複数の部品を交換する必要がある場合などは、目安金額を超えることがあると公式に記載されています（公式FAQ・2026年10月18日確認）。",
   },
@@ -92,7 +96,7 @@ const articleJsonLd = {
   headline:
     "パナソニックの出張修理料金｜出張料（出張費）4,950円＋技術料＋部品代・キャンセル料・料金の目安の調べ方【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-16",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -133,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-02">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-16">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -231,7 +235,7 @@ export default function Page() {
                     ["支払い方法", "現地でのクレジットカード払い（VISA・Mastercard・JCB・American Express・Diners、1回払いのみ）、または請求書払い（修理完了後10〜20日後に発送・コンビニ／郵便局／銀行で支払い）"],
                     ["遠方・特殊料金", "一部のエリアでは、フェリーなどの特殊料金や遠方料金を加算する場合あり（金額は公式に記載なし）"],
                     ["料金の調べ方", "公式「修理診断ナビ 修理料金の目安」で、①品番を選ぶ ②エラーコード・ランプの状態などから症状を1つ選ぶ ③故障内容と料金の目安を確認。目安には技術料・部品代・出張料を含む。複数の部品交換が必要な場合などは目安を超えることあり"],
-                    ["受付", "修理ご相談窓口 0120-878-554（受付9:00〜18:00・年中無休）。フリーダイヤルがつながらない場合は 03-6633-6700（通話料有料）／Web申込は随時（2026年10月18日・公式確認）"],
+                    ["受付", "修理ご相談窓口 0120-878-554（受付9:00〜18:00・年中無休）。フリーダイヤルがつながらない場合は 03-6633-6700（通話料有料）／Web申込は随時（電話番号・受付時間は2026年12月16日、Web申込は2026年10月18日に公式確認）"],
                   ].map(([k, v], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <th className="text-left align-top font-semibold text-slate-600 w-1/3 px-4 py-3 border-b border-slate-100">{k}</th>
@@ -242,6 +246,39 @@ export default function Page() {
               </table>
             </div>
             <p className="mt-3 text-xs text-slate-400">出典：パナソニック公式FAQ「修理にかかる料金は」（jpn.faq.panasonic.com/app/answers/detail/a_id/63915）・「修理申込みのキャンセル料は」（a_id/63917）・キャンセル方法（a_id/63901）・支払い方法（a_id/63918）、パナソニック公式「エアコン サポート」。当サイト確認日：2026年10月18日（キャンセル方法・支払い方法は2026年10月27日）（出張料・指定料金・キャンセル時の扱いは2026年7月12日の確認時から変更なし）。料金は税込で、地域・商品グレード・交換箇所により上記以外の費用がかかる場合があります。</p>
+            <h3 id="phone" className="scroll-mt-24 mt-8 mb-3 text-lg font-bold text-slate-900">修理の電話がつながりやすい時間帯（公式の混雑状況の目安）</h3>
+            <p className="leading-8 text-slate-700">
+              修理ご相談窓口（0120-878-554・9:00〜18:00・年中無休）は、<strong className="font-semibold">火曜〜金曜の12時〜15時が「比較的空いている」</strong>と公式サイトに示されています。9時〜12時と15時〜18時は、曜日を問わず「大変混雑」です。
+            </p>
+            <div className="mt-4 overflow-hidden rounded-2xl border border-slate-200">
+              <table className="w-full text-[0.95rem]">
+                <thead>
+                  <tr className="bg-slate-800 text-white">
+                    <th className="px-3 py-3 text-left">曜日</th>
+                    <th className="px-3 py-3 text-left">9〜12時</th>
+                    <th className="px-3 py-3 text-left">12〜15時</th>
+                    <th className="px-3 py-3 text-left">15〜18時</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["火曜〜金曜", "大変混雑", "比較的空いている", "大変混雑"],
+                    ["土曜・日曜・祝日・月曜", "大変混雑", "やや混雑", "大変混雑"],
+                  ].map(([d, a, b, c], i) => (
+                    <tr key={d} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      <th className="text-left align-top font-semibold text-slate-600 px-3 py-3">{d}</th>
+                      <td className="text-slate-700 px-3 py-3">{a}</td>
+                      <td className="text-slate-700 px-3 py-3 font-semibold">{b}</td>
+                      <td className="text-slate-700 px-3 py-3">{c}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-sm leading-7 text-slate-600">
+              お電話の前に、商品名と品番をお手元にご用意ください。販売店の延長保証（長期保証）に加入している場合は、パナソニックではなく購入した販売店が相談先です。
+            </p>
+            <p className="mt-2 text-xs text-slate-400">出典：<a href="https://panasonic.jp/aircon/support.html" target="_blank" rel="noopener noreferrer" className="underline">パナソニック公式「エアコン サポート」</a>（2026年12月16日確認）。混雑状況は公式も「あくまでも目安」としています。</p>
             <div className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-6">
               <p className="font-bold text-amber-900 mb-1">費用が発生する条件について</p>
               <p className="text-sm text-slate-700 leading-7">
