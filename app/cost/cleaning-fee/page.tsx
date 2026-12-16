@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/cost/cleaning-fee/" },
 };
 
-const UPDATED = "2026年12月15日";
+const UPDATED = "2026年12月16日";
 
 const faqs = [
   {
@@ -59,7 +59,7 @@ export default function CleaningFeePage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-16">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -215,6 +215,13 @@ export default function CleaningFeePage() {
                     </td>
                     <td className="border border-slate-300 px-3 py-2 leading-7">全国の加盟店（地域・店舗により異なる）</td>
                     <td className="border border-slate-300 px-3 py-2 leading-7">完全分解洗浄（追加8,800円）に対応。補償期間は作業後30日間</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">
+                      <Link href="/company/house-cleaning-110/" className="text-sky-600 underline underline-offset-2">ハウスクリーニング110番の料金・口コミ</Link>
+                    </td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">日本全国で受付（加盟店を紹介・地域により異なる）</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">エアコン分解洗浄は税込15,200円〜（2026年12月16日確認）</td>
                   </tr>
                   {CLEANING_SLUGS.map((slug) => {
                     const c = companies.find((x) => x.slug === slug);

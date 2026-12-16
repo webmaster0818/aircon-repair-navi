@@ -115,6 +115,26 @@ export default function RankingPage() {
           <Link href="/cost/price-index/" className="font-bold text-sky-700 hover:underline">各社の料金調査データ（出張費・見積もり無料の有無・公式掲載額の一覧）→</Link>
         </div>
 
+        {/* 26社の比較に含まれないクリーニング事業者への導線（2026-12-16） */}
+        <section className="mt-6 bg-white border border-gray-100 rounded-xl p-5 text-sm">
+          <h2 className="text-base font-bold text-slate-900 mb-2">26社のほかに料金を確認しているクリーニング事業者</h2>
+          <p className="text-slate-700 leading-7 mb-3">
+            次の3つは、ランキングの26社には含めていませんが、公式サイトの料金と運営会社を個別のページで確認しています。
+          </p>
+          <ul className="space-y-1 text-slate-700">
+              <li>
+              <Link href="/company/osouji-honpo/" className="font-bold text-sky-700 hover:underline">おそうじ本舗の口コミ・評判</Link>（壁掛け14,300円）
+            </li>
+            <li>
+              <Link href="/company/house-cleaning-110/" className="font-bold text-sky-700 hover:underline">ハウスクリーニング110番の料金・口コミの確認状況</Link>（分解洗浄15,200円〜）
+            </li>
+            <li>
+              <Link href="/company/osouji-nikotto/" className="font-bold text-sky-700 hover:underline">おそうじニコッとの料金・運営会社</Link>（壁掛け11,000円〜）
+            </li>
+          </ul>
+          <p className="text-xs text-gray-500 mt-2">※料金はお掃除機能なしの壁掛けエアコン1台・税込の公式掲載額です（2026年12月16日確認）。</p>
+        </section>
+
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-4">
           <Link href="/ranking/fast" className="flex items-center gap-4 bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:border-sky-200 transition-colors">
             <span className="text-3xl"></span>

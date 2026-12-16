@@ -289,6 +289,23 @@ export default function HomePage() {
               エアコンクリーニング料金と業者別の口コミ
             </Link>
           </div>
+
+          {/* 26社の比較表に含まれないクリーニング事業者への導線（2026-12-16） */}
+          <div className="mt-6 text-sm">
+            <p className="font-bold mb-2">比較表の26社とは別に、料金を公式サイトで確認しているクリーニング事業者</p>
+            <ul className="space-y-1 text-[var(--color-ink-2)]">
+              <li>
+                <Link href="/company/osouji-honpo/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">おそうじ本舗の口コミ・評判</Link>（壁掛け14,300円）
+              </li>
+              <li>
+                <Link href="/company/house-cleaning-110/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">ハウスクリーニング110番の料金・口コミの確認状況</Link>（分解洗浄15,200円〜）
+              </li>
+              <li>
+                <Link href="/company/osouji-nikotto/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">おそうじニコッとの料金・運営会社</Link>（壁掛け11,000円〜）
+              </li>
+            </ul>
+            <p className="text-xs text-[var(--color-ink-3)] mt-2">※料金はお掃除機能なしの壁掛けエアコン1台・税込の公式掲載額です（2026年12月16日確認）。</p>
+          </div>
         </div>
       </section>
 
