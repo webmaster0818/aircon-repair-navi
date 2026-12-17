@@ -293,6 +293,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `【2026年最新】${area.name}のエアコン修理業者おすすめ${n}選｜料金相場・口コミの比較`,
     description: `${area.name}でエアコン修理・クリーニングを依頼できる業者${n}社を比較しています。各社公式サイトの確認結果にもとづき、料金・受付時間・${area.prefName}の対応状況を確認日とともに掲載しています。${area.prefName}の登録業者数・料金相場のデータや、悪質業者によるトラブルの防止方法もご説明します。`,
     alternates: { canonical: `/area/${area.slug}/` },
+    // その地域だけの公式情報（city-facts.json）が無いページは検索に出さない（2026-12-16 okina 指示・案A）。
+    // 事実を足すと自動で index に戻る。sitemap は research/verify-2026-12-17/noindex-areas.py で同期する。
+    ...(CITY_FACTS[area.slug]?.length ? {} : { robots: { index: false, follow: true } }),
   };
 }
 

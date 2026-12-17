@@ -312,190 +312,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/hokkaido/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/aomori/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/iwate/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/miyagi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/akita/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/yamagata/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/fukushima/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ibaraki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/tochigi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/gunma/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/saitama/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/chiba/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/tokyo/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kanagawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/niigata/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/toyama/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ishikawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/fukui/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/yamanashi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/nagano/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/gifu/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/shizuoka/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/aichi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/mie/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/shiga/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kyoto/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/hyogo/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/nara/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/wakayama/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/tottori/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/shimane/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/okayama/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/hiroshima/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/yamaguchi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/tokushima/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kagawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ehime/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kochi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/fukuoka/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/saga/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/nagasaki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kumamoto/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/oita/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/miyazaki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kagoshima/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/okinawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/sapporo/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -517,14 +333,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/tokorozawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/chiba-city/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/funabashi/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -537,24 +345,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/hachioji/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/machida/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/tachikawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/yokohama/</loc>
     <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kawasaki/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
@@ -568,10 +360,6 @@
     <priority>0.7</priority>
   </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/maebashi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/takasaki/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
@@ -589,14 +377,6 @@
     <priority>0.7</priority>
   </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/kanazawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/toyama-city/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/fukui-city/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
@@ -624,22 +404,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/toyohashi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/okazaki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ichinomiya/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/yokkaichi/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/otsu/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -650,10 +414,6 @@
   </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/kobe/</loc>
     <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/himeji/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
@@ -685,19 +445,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/takatsuki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/nara-city/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/wakayama-city/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/okayama-city/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
@@ -775,23 +523,11 @@
     <loc>https://aircon-maintenance-navi.com/area/fukuyama/</loc>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/shimonoseki/</loc>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/tokushima-city/</loc>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/takamatsu/</loc>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/matsuyama/</loc>
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/area/kochi-city/</loc>
     <lastmod>2026-11-16</lastmod>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kurume/</loc>
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/area/nagasaki-city/</loc>
@@ -833,22 +569,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/soka/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/kasukabe/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ageo/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kumagaya/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -864,17 +585,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/yachiyo/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/nagareyama/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/urayasu/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -885,11 +596,6 @@
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/area/chofu/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/mitaka/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -905,22 +611,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/hiratsuka/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/chigasaki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/yamato-kanagawa/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/atsugi/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -935,17 +626,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/kasugai/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/yao/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/neyagawa/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -983,27 +664,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/ota-gunma/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/isesaki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/kiryu/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/area/oyama/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ashikaga/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1034,17 +700,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/fuji-shizuoka/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/iwata/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/yaizu/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1064,32 +720,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/kusatsu-shiga/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/hikone/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/area/kashihara/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ikoma/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/ogaki/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kakamigahara/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1156,11 +792,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aircon-maintenance-navi.com/area/hachinohe/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aircon-maintenance-navi.com/area/hirosaki/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1201,10 +832,6 @@
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/area/chiyoda/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/chuo-ku/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>  <url>
@@ -1264,10 +891,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/kita-ku/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>  <url>
     <loc>https://aircon-maintenance-navi.com/area/arakawa/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1284,16 +907,7 @@
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/katsushika/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>  <url>
-    <loc>https://aircon-maintenance-navi.com/area/edogawa/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
+  </url>    <url>
     <loc>https://aircon-maintenance-navi.com/guide/diy-cleaning/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
