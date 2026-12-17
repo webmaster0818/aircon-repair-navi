@@ -48,7 +48,6 @@ const footerLinks: { category: string; links: { href: string; label: string }[] 
       { href: "/company/aircon-trouble-center", label: "エアコントラブルセンター" },
       { href: "/company/take-service", label: "テイクサービス" },
       { href: "/company/denki-koujiya", label: "電気の工事屋さん" },
-      { href: "/company/life-kyukyusha", label: "ライフ救急車" },
       { href: "/company/seikatsu110", label: "生活110番" },
     ],
   },

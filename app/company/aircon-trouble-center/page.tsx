@@ -8,7 +8,7 @@ import FelmatBanner from "@/app/components/FelmatBanner";
 
 export const metadata: Metadata = {
   title:
-    "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年11月】",
+    "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年12月】",
   description:
     "エアコントラブルセンター（運営: 株式会社Composure）の口コミ傾向・料金の仕組みを公式ページで確認しました（2026年12月13日）。出張費・見積もり・施工前キャンセルは無料で、料金は修理8,800円〜などの最低料金が公式に掲載され、最終金額は現地見積もりで決まります。加盟店を手配する紹介型です。",
   alternates: { canonical: "/company/aircon-trouble-center" },
@@ -94,7 +94,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年11月】",
+    "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年12月】",
   datePublished: "2026-06-10",
   dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -132,7 +132,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             エアコントラブルセンターの評判
             <br className="hidden md:block" />
-            口コミ・料金の調査結果【2026年11月】
+            口コミ・料金の調査結果【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

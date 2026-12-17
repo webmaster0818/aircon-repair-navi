@@ -9,7 +9,7 @@ import { getAffiliate } from "@/lib/affiliates";
 import { getFelmat } from "@/lib/felmat";
 
 export const metadata: Metadata = {
-  title: "エアコン修理業者ランキング【2026年10月】おすすめ26社の比較",
+  title: "エアコン修理業者ランキング【2026年10月】おすすめ25社の比較",
   description: "エアコン修理業者の総合ランキングです。対応スピード・料金・口コミ・実績を比較し、最短即日対応の業者から料金の安い業者まで掲載しています。",
   alternates: { canonical: "/ranking/" },
 };
@@ -24,7 +24,7 @@ export default function RankingPage() {
           <span className="inline-block border border-white/50 text-white text-xs font-bold px-3 py-1 rounded-full mb-4 tracking-widest">PR</span>
           <h1 className="text-3xl md:text-4xl font-bold mb-4">エアコン修理業者の総合ランキング</h1>
           <p className="text-[var(--color-brand-wash)] text-sm md:text-base">
-            編集部が各社の公式サイトを確認し、26社を比較しています（費用・対応速度・エリア・特徴は2026年10月15日に公式サイトで再確認）。公式サイトの画面は、当サイトで撮影したものです。
+            編集部が各社の公式サイトを確認し、25社を比較しています（費用・対応速度・エリア・特徴は2026年10月15日に公式サイトで再確認）。公式サイトの画面は、当サイトで撮影したものです。
           </p>
           <div className="flex flex-wrap justify-center gap-3 mt-6">
             <Link href="/ranking/fast" className="ac-btn bg-white text-[var(--color-brand)] border-white hover:bg-[var(--color-brand-wash)] text-sm">
@@ -115,11 +115,11 @@ export default function RankingPage() {
           <Link href="/cost/price-index/" className="font-bold text-sky-700 hover:underline">各社の料金調査データ（出張費・見積もり無料の有無・公式掲載額の一覧）→</Link>
         </div>
 
-        {/* 26社の比較に含まれないクリーニング事業者への導線（2026-12-16） */}
+        {/* 25社の比較に含まれないクリーニング事業者への導線（2026-12-16） */}
         <section className="mt-6 bg-white border border-gray-100 rounded-xl p-5 text-sm">
-          <h2 className="text-base font-bold text-slate-900 mb-2">26社のほかに料金を確認しているクリーニング事業者</h2>
+          <h2 className="text-base font-bold text-slate-900 mb-2">25社のほかに料金を確認しているクリーニング事業者</h2>
           <p className="text-slate-700 leading-7 mb-3">
-            次の3つは、ランキングの26社には含めていませんが、公式サイトの料金と運営会社を個別のページで確認しています。
+            次の3つは、ランキングの25社には含めていませんが、公式サイトの料金と運営会社を個別のページで確認しています。
           </p>
           <ul className="space-y-1 text-slate-700">
               <li>

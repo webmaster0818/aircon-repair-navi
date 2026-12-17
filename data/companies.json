@@ -84,34 +84,6 @@
     "rating": 4.6
   },
   {
-    "name": "ライフ救急車",
-    "slug": "life-kyukyusha",
-    "tagline": "365日年中無休で生活トラブルに対応するサービス",
-    "description": "「生活の救急隊」として365日年中無休で営業しています。エアコンを含む電気まわりのトラブルに対応し、深夜・早朝の訪問も可能です（夜間料金あり）。",
-    "features": [
-      "365日年中無休",
-      "9都府県対応（公式の対応エリア欄）",
-      "電気まわりのトラブル対応",
-      "深夜・早朝対応可(夜間料金あり)"
-    ],
-    "pros": [
-      "年中無休で安心",
-      "生活トラブル全般に対応",
-      "緊急時の対応が早い",
-      "親切なスタッフ"
-    ],
-    "cons": [
-      "専門業者に比べると技術的な深みが劣る場合も",
-      "料金が不明確なことがある"
-    ],
-    "avgCost": "5,500円〜＋部材費",
-    "responseTime": "要問い合わせ",
-    "coverage": "9都府県",
-    "officialUrl": "https://lifeqq.info/denki/aircon/",
-    "rank": 4,
-    "rating": 4.5
-  },
-  {
     "name": "生活110番",
     "slug": "seikatsu110",
     "tagline": "提携業者7,600社以上の生活トラブル解決サービス",
@@ -136,7 +108,7 @@
     "responseTime": "加盟業者により変動",
     "coverage": "全国",
     "officialUrl": "https://www.seikatsu110.jp/",
-    "rank": 5,
+    "rank": 4,
     "rating": 4.4
   },
   {
@@ -164,7 +136,7 @@
     "responseTime": "業者により変動",
     "coverage": "出品者の対応地域に準拠",
     "officialUrl": "https://curama.jp/",
-    "rank": 6,
+    "rank": 5,
     "rating": 4.3
   },
   {
@@ -192,7 +164,7 @@
     "responseTime": "業者により変動",
     "coverage": "プロの対応地域に準拠",
     "officialUrl": "https://meetsmore.com/",
-    "rank": 7,
+    "rank": 6,
     "rating": 4.2
   },
   {
@@ -221,7 +193,7 @@
     "responseTime": "出店者により変動",
     "coverage": "全国",
     "officialUrl": "https://hotlines.shop/",
-    "rank": 8,
+    "rank": 7,
     "rating": 4.1
   },
   {
@@ -249,7 +221,7 @@
     "responseTime": "事業者により変動",
     "coverage": "全国",
     "officialUrl": "https://rescue.epark.jp/category/kaden/aircon",
-    "rank": 9,
+    "rank": 8,
     "rating": 4.0
   },
   {
@@ -275,7 +247,7 @@
     "responseTime": "即日対応(状況により別日)",
     "coverage": "全国",
     "officialUrl": "https://denki110.net/",
-    "rank": 10,
+    "rank": 9,
     "rating": 3.9
   },
   {
@@ -301,7 +273,7 @@
     "responseTime": "プロにより変動",
     "coverage": "修理は12道県・クリーニングは全国",
     "officialUrl": "https://yourmystar.jp/",
-    "rank": 11,
+    "rank": 10,
     "rating": 4.0
   },
   {
@@ -327,7 +299,7 @@
     "responseTime": "プロにより変動",
     "coverage": "全国",
     "officialUrl": "https://www.zehitomo.com/",
-    "rank": 12,
+    "rank": 11,
     "rating": 3.9
   },
   {
@@ -354,7 +326,7 @@
     "responseTime": "要予約",
     "coverage": "対応地域は要問い合わせ",
     "officialUrl": "https://panasonic.jp/membership/repair/search/",
-    "rank": 13,
+    "rank": 12,
     "rating": 4.1
   },
   {
@@ -382,7 +354,7 @@
     "responseTime": "要予約",
     "coverage": "全国",
     "officialUrl": "https://www.daikincc.com/",
-    "rank": 14,
+    "rank": 13,
     "rating": 4.1
   },
   {
@@ -408,7 +380,7 @@
     "responseTime": "業者により変動",
     "coverage": "掲載事業者により異なる",
     "officialUrl": "https://safely.co.jp/ec/air/",
-    "rank": 15,
+    "rank": 14,
     "rating": 3.8
   },
   {
@@ -435,7 +407,7 @@
     "responseTime": "業者により変動",
     "coverage": "全国",
     "officialUrl": "https://www.ienakama.com/aircon/",
-    "rank": 16,
+    "rank": 15,
     "rating": 3.8
   },
   {
@@ -461,7 +433,7 @@
     "responseTime": "要予約",
     "coverage": "全国(一部地域対象外)",
     "officialUrl": "https://yamada-ts.co.jp/",
-    "rank": 17,
+    "rank": 16,
     "rating": 3.9
   },
   {
@@ -487,7 +459,7 @@
     "responseTime": "要予約",
     "coverage": "全国",
     "officialUrl": "https://www.ksdenki.co.jp/store/service/support_repair/",
-    "rank": 18,
+    "rank": 17,
     "rating": 3.8
   },
   {
@@ -515,7 +487,7 @@
     "responseTime": "最短10分(公称・24時間受付)",
     "coverage": "東京・神奈川・千葉・埼玉・愛知・岐阜・大阪・兵庫",
     "officialUrl": "https://airhomesupport.com/",
-    "rank": 19,
+    "rank": 18,
     "rating": 3.6
   },
   {
@@ -543,7 +515,7 @@
     "responseTime": "最短当日連絡",
     "coverage": "大阪府・兵庫県の一部",
     "officialUrl": "https://osojilabo.com/",
-    "rank": 20,
+    "rank": 19,
     "rating": 4.0
   },
   {
@@ -571,7 +543,7 @@
     "responseTime": "要予約(平日9-18時)",
     "coverage": "関東・関西・東海の主要都市圏",
     "officialUrl": "https://seifu-ac.jp/",
-    "rank": 21,
+    "rank": 20,
     "rating": 4.0
   },
   {
@@ -599,7 +571,7 @@
     "responseTime": "要予約(毎日9-18時)",
     "coverage": "東京・埼玉・神奈川・千葉",
     "officialUrl": "https://r-cleaning.com/",
-    "rank": 22,
+    "rank": 21,
     "rating": 4.0
   },
   {
@@ -627,7 +599,7 @@
     "responseTime": "要予約(土日祝も営業)",
     "coverage": "全国（一部を除く）",
     "officialUrl": "https://www.osoujikakumei.jp/aircon-cleaning/",
-    "rank": 23,
+    "rank": 22,
     "rating": 4.0
   },
   {
@@ -655,7 +627,7 @@
     "responseTime": "要予約(Web申込)",
     "coverage": "44都道府県の対象市区町村",
     "officialUrl": "https://www.kajitaku.com/house-cleaning/airconditioner/",
-    "rank": 24,
+    "rank": 23,
     "rating": 4.0
   },
   {
@@ -683,7 +655,7 @@
     "responseTime": "要予約(9-18時・年中無休)",
     "coverage": "39都道府県の一部地域",
     "officialUrl": "https://www.happy-bears.com/houseclean/aircon/",
-    "rank": 25,
+    "rank": 24,
     "rating": 3.9
   },
   {
@@ -711,7 +683,7 @@
     "responseTime": "要予約(店舗による)",
     "coverage": "全国(約1,200店舗)",
     "officialUrl": "https://www.duskin.jp/servicemaster/spot/sm000010/",
-    "rank": 26,
+    "rank": 25,
     "rating": 4.0
   }
 ]

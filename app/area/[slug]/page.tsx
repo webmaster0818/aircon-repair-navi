@@ -283,15 +283,26 @@ function buildVendors(area: AreaDef) {
   return { repair, cleaning };
 }
 
+// 地域ページに並べるのは、その地域を公式の対応エリアで確かめられた業者だけ（2026-12-17 okina 承認・推奨案A）。
+// どの地域でも同じ内容になる全国対応の窓口・マッチングサイト・量販店・全国チェーンは並べず、全国版ランキングへのリンク1つにまとめる。
+const LOCAL_VENDORS = new Set(["osoji-labo", "seifu-ac", "r-cleaning"]);
+function localVendors(area: AreaDef) {
+  return buildVendors(area).cleaning.filter((v) => LOCAL_VENDORS.has(v.slug));
+}
+function areaTitle(area: AreaDef, n: number) {
+  return n > 0
+    ? `${area.name}のエアコン修理・クリーニング｜対応エリアを公式で確認した${n}社と${area.name}の公式情報`
+    : `${area.name}のエアコン修理の相談先｜${area.name}の公式情報と業者の探し方`;
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const area = getArea(slug);
   if (!area) return {};
-  const { repair, cleaning } = buildVendors(area);
-  const n = repair.length + cleaning.length;
+  const n = localVendors(area).length;
   return {
-    title: `【2026年最新】${area.name}のエアコン修理業者おすすめ${n}選｜料金相場・口コミの比較`,
-    description: `${area.name}でエアコン修理・クリーニングを依頼できる業者${n}社を比較しています。各社公式サイトの確認結果にもとづき、料金・受付時間・${area.prefName}の対応状況を確認日とともに掲載しています。${area.prefName}の登録業者数・料金相場のデータや、悪質業者によるトラブルの防止方法もご説明します。`,
+    title: areaTitle(area, n),
+    description: `${area.name}でエアコンの修理・クリーニングを考えている方向けに、${area.name}の公式サイトで確認した情報（出典・確認日つき）${n > 0 ? `と、公式の対応エリアに${area.name}が含まれることを確認した業者${n}社` : ""}を掲載しています。${area.prefName}の登録事業者数・料金相場のデータや、悪質業者によるトラブルの防止方法もご説明します。`,
     alternates: { canonical: `/area/${area.slug}/` },
     // その地域だけの公式情報（city-facts.json）が無いページは検索に出さない（2026-12-16 okina 指示・案A）。
     // 事実を足すと自動で index に戻る。sitemap は research/verify-2026-12-17/noindex-areas.py で同期する。
@@ -372,8 +383,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const area = getArea(slug);
   if (!area) return null;
-  const { repair, cleaning } = buildVendors(area);
-  const all = [...repair, ...cleaning];
+  const all = localVendors(area);
   const n = all.length;
   const stats = D.prefStats[area.prefSlug];
   const center = D.shohiCenters[area.prefName];
@@ -397,7 +407,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
     },
     {
       q: `${area.name}で即日対応が可能なエアコン修理業者はありますか？`,
-      a: "エアコントラブルセンターは24時間365日受付で、公式サイトに「30分以内に駆け付けます」との案内があります（地域・混雑状況により変動）。7〜8月の繁忙期はどの業者も混み合うため、早い時間帯のご連絡をおすすめします。",
+      a: "24時間受付・即日対応を案内している全国対応の窓口は、地域ごとに内容が変わらないため、全国版のランキングにまとめて掲載しています。国民生活センターは2026年6月に、ネット広告の「即日対応」をうたう業者による高額請求の相談が増えていると注意喚起しています。急ぎの場合も、作業前に総額の見積もりを書面（メール可）で受け取ってください。7〜8月の繁忙期はどの業者も混み合うため、早い時間帯のご連絡をおすすめします。",
     },
     {
       q: "修理とクリーニングのどちらを依頼すべきか判断できません。",
@@ -425,13 +435,11 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
       <section className="bg-gradient-to-br from-sky-50 via-white to-cyan-50 py-12 px-4">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-2xl md:text-4xl font-bold leading-snug tracking-wide mb-4">
-            【2026年最新】{area.name}のエアコン修理業者おすすめ{n}選
-            <br className="hidden md:block" />
-            料金相場・口コミの比較
+            {areaTitle(area, n)}
           </h1>
           <p className="text-[14px] md:text-[15px] leading-[1.9] text-slate-600">
-            {area.name}でエアコンの修理・クリーニングを依頼できる{n}社を、各社公式サイトの確認結果にもとづいて比較しています。
-            料金・受付時間・{area.prefName}の対応状況は、いずれも公式情報にもとづき、確認日を記載しています。
+            {area.name}でエアコンの修理・クリーニングを考えている方向けに、{area.name}の公式サイトで確認した情報{n > 0 ? <>と、公式の対応エリアに{area.name}が含まれることを確認した{n}社</> : null}を、出典と確認日つきで掲載しています。
+            どの地域でも同じ内容になる全国対応の窓口・マッチングサイトは、このページには並べず、全国版のランキングにまとめています。
             国民生活センターが2026年6月に注意喚起した「ネット広告型の修理トラブル」の防止方法もあわせてご説明します。
           </p>
           {leadPrefNote && prefPage && (
@@ -446,7 +454,9 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
       </section>
 
       <div className="max-w-4xl mx-auto px-4 pb-16">
-        <SectionHeading>{area.name}で依頼できる{n}社の比較一覧</SectionHeading>
+        {n > 0 && (
+          <>
+        <SectionHeading>{area.name}が公式の対応エリアに入っている{n}社</SectionHeading>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[720px] md:min-w-0 border-collapse text-[12px] md:text-[13px]">
             <thead>
@@ -472,6 +482,9 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
         <p className="mt-2 text-[11px] text-slate-400">
           ※各社公式サイト・掲載ページの確認値（確認日は各表に記載）。最新の料金・対応可否は各公式サイトでご確認ください。
         </p>
+
+          </>
+        )}
 
         {cityFacts.length > 0 && (
           <>
@@ -501,15 +514,20 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
           </>
         )}
 
-        <SectionHeading>{area.name}でエアコン修理を依頼できる業者{repair.length}選</SectionHeading>
-        <p className="text-[13px] md:text-[14px] leading-[1.8] text-slate-600">
-          「電源が入らない」「エラーコードが出る」「異音がする」など故障が疑われる場合は、修理に対応する業者・窓口へご依頼ください。
-        </p>
-        {repair.map((v, i) => (
-          <VendorBlock key={v.slug} v={v} rank={i + 1} />
-        ))}
+        <SectionHeading>全国対応の修理窓口・マッチングサイト</SectionHeading>
+        <div className="rounded-lg border border-sky-100 bg-sky-50/60 px-5 md:px-6 py-4 text-[13px] md:text-[14px] leading-[1.9] text-[#333333]">
+          <p>
+            24時間受付の修理窓口、くらしのマーケット・ミツモアなどのマッチングサイト、家電量販店の出張修理、全国チェーンのクリーニングは、どの地域でも案内できる内容が同じため、地域ページには並べていません。
+            「電源が入らない」「エラーコードが出る」「異音がする」など故障が疑われる場合は、全国版のランキングで料金・受付時間・対応エリアを比べてからご依頼ください。
+          </p>
+          <p className="mt-3">
+            <Link href="/ranking/" className="text-sky-600 font-semibold hover:underline">→ エアコン修理業者ランキング【全国版】で比べる</Link>
+          </p>
+        </div>
 
-        <SectionHeading>{area.name}のクリーニング業者{cleaning.length}選（クリーニングで改善する症状）</SectionHeading>
+        {n > 0 && (
+          <>
+        <SectionHeading>{area.name}に対応しているクリーニング業者{n}社（クリーニングで改善する症状）</SectionHeading>
         <div className="mt-4 rounded-lg border-2 border-orange-200 bg-orange-50/60 px-5 py-4 text-[13px] md:text-[14px] leading-[1.8]">
           <p className="font-bold text-orange-600 mb-1">修理を依頼する前の確認事項</p>
           <p>
@@ -518,9 +536,12 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             見分け方は<Link href="/symptom/not-cooling/" className="text-sky-600 font-semibold hover:underline">症状別ページ</Link>でご説明しています。
           </p>
         </div>
-        {cleaning.map((v, i) => (
+        {all.map((v, i) => (
           <VendorBlock key={v.slug} v={v} rank={i + 1} />
         ))}
+
+          </>
+        )}
 
         {(stats?.curama?.priceGas || stats?.mitsumoa?.gasSouba) && (
           <>
@@ -547,6 +568,18 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <tr>
                       <td className="border border-[#D9D9D9] px-3 py-2 font-semibold whitespace-nowrap">水漏れ修理（くらしのマーケット・全国・2023年8月時点）</td>
                       <td className="border border-[#D9D9D9] px-3 py-2">{stats.curama.priceWater}</td>
+                    </tr>
+                  )}
+                  {stats?.curama?.count && (
+                    <tr>
+                      <td className="border border-[#D9D9D9] px-3 py-2 font-semibold whitespace-nowrap">くらしのマーケットの{area.prefName}のエアコン修理の登録事業者</td>
+                      <td className="border border-[#D9D9D9] px-3 py-2">{stats.curama.count}件（{D.curamaConfirmedAt}）</td>
+                    </tr>
+                  )}
+                  {stats?.mitsumoa?.pros && (
+                    <tr>
+                      <td className="border border-[#D9D9D9] px-3 py-2 font-semibold whitespace-nowrap">ミツモアで{area.prefName}のエアコン修理に紹介できるプロ</td>
+                      <td className="border border-[#D9D9D9] px-3 py-2">{stats.mitsumoa.pros}人（{D.mitsumoaConfirmedAt}）</td>
                     </tr>
                   )}
                   {stats?.mitsumoa?.gasSouba && (
@@ -579,7 +612,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             </p>
           </div>
           <p>
-            本ページに掲載している各社の料金・条件には、確認日を記載しています。トラブルの際は
+            本ページに掲載している情報には、確認日を記載しています。トラブルの際は
             <strong>消費者ホットライン188</strong>
             {center ? <>（{area.prefName}の窓口: {center.name} {center.tel}）</> : null}
             に相談できます。
@@ -612,7 +645,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             {siblingCities.map((c) => (
               <li key={c.slug}>
                 <Link href={`/area/${c.slug}/`} className="text-sky-600 font-semibold hover:underline">
-                  {c.name}のエアコン修理業者おすすめ
+                  {c.name}のエアコン修理・クリーニングの情報
                 </Link>
               </li>
             ))}

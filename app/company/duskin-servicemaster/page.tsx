@@ -8,7 +8,7 @@ import AffiliateBanner from "@/app/components/AffiliateBanner";
 
 export const metadata: Metadata = {
   title:
-    "ダスキンのエアコンクリーニングの口コミ・評判｜悪い口コミ・料金・満足の保証の調査結果【2026年11月】",
+    "ダスキンのエアコンクリーニングの口コミ・評判｜悪い口コミ・料金・満足の保証の調査結果【2026年12月】",
   description:
     "ダスキンのエアコンクリーニング（サービスマスター）の口コミ・評判をまとめました。オリコン顧客満足度・みん評・セレクトラで公開されている利用者の評価、料金の目安、対応エリア、注意点、メリットを中立的な立場で解説します。",
   alternates: { canonical: "/company/duskin-servicemaster" },
@@ -94,7 +94,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "ダスキンのエアコンクリーニングの口コミ・評判｜悪い口コミ・料金・満足の保証の調査結果【2026年11月】",
+    "ダスキンのエアコンクリーニングの口コミ・評判｜悪い口コミ・料金・満足の保証の調査結果【2026年12月】",
   datePublished: "2026-06-28",
   dateModified: "2026-12-01",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -132,7 +132,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             ダスキンのエアコンクリーニングの口コミ・評判
             <br className="hidden md:block" />
-            悪い口コミ・料金・満足の保証の調査結果【2026年11月】
+            悪い口コミ・料金・満足の保証の調査結果【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

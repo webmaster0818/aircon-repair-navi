@@ -8,7 +8,7 @@ import FelmatBanner from "@/app/components/FelmatBanner";
 
 export const metadata: Metadata = {
   title:
-    "おそうじLabo（おそうじラボ）の口コミ・評判｜セーフリー31件の内訳と大阪・兵庫の料金【2026年11月】",
+    "おそうじLabo（おそうじラボ）の口コミ・評判｜セーフリー31件の内訳と大阪・兵庫の料金【2026年12月】",
   description:
     "大阪・兵庫のエアコンクリーニング「おそうじLabo」の口コミを、セーフリーの31件（総合4.38）と公式掲載の声15件の内訳で整理しました（2026年11月16日確認）。料金、対応エリア、受付時間、利用前の注意点もご説明します。",
   alternates: { canonical: "/company/osoji-labo" },
@@ -87,7 +87,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "おそうじLabo（おそうじラボ）の口コミ・評判｜セーフリー31件の内訳と大阪・兵庫の料金【2026年11月】",
+    "おそうじLabo（おそうじラボ）の口コミ・評判｜セーフリー31件の内訳と大阪・兵庫の料金【2026年12月】",
   datePublished: "2026-06-28",
   dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -125,7 +125,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             おそうじLabo（おそうじラボ）の口コミ・評判
             <br className="hidden md:block" />
-            セーフリー31件の内訳と大阪・兵庫の料金【2026年11月】
+            セーフリー31件の内訳と大阪・兵庫の料金【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

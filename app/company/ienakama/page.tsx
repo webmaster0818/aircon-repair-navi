@@ -6,7 +6,7 @@ import SiteShot from "@/app/components/SiteShot";
 
 export const metadata: Metadata = {
   title:
-    "家仲間コムの評判｜手数料・口コミの仕組みと業者ログイン・退会の方法【2026年11月】",
+    "家仲間コムの評判｜手数料・口コミの仕組みと業者ログイン・退会の方法【2026年12月】",
   description:
     "家仲間コム（運営：株式会社マッチングジャパン）のエアコン工事・修理について、公式ページで確認した内容を掲載しています（2026年12月16日確認）。利用者の手数料は無料で、業者側が月額5,000円（成約手数料0円）を負担します。公式の価格相場、賠償責任保険の条件、登録業者による品質の差をご説明します。",
   alternates: { canonical: "/company/ienakama" },
@@ -70,7 +70,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "家仲間コムの評判｜手数料・口コミの仕組みと業者ログイン・退会の方法【2026年11月】",
+    "家仲間コムの評判｜手数料・口コミの仕組みと業者ログイン・退会の方法【2026年12月】",
   datePublished: "2026-06-10",
   dateModified: "2026-12-16",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -108,7 +108,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             家仲間コムの評判｜手数料・口コミの仕組み
             <br className="hidden md:block" />
-            業者ログイン・退会の方法【2026年11月】
+            業者ログイン・退会の方法【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

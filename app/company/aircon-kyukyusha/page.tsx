@@ -390,7 +390,6 @@ export default function Page() {
                 { href: "/ranking", label: "エアコン修理業者ランキング" },
                 { href: "/ranking/fast", label: "対応が早い修理業者" },
                 { href: "/cost/repair-price", label: "エアコン修理の料金相場" },
-                { href: "/company/life-kyukyusha", label: "ライフ救急車の口コミ・評判(別サービス)" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}

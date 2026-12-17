@@ -10,6 +10,8 @@ export const metadata: Metadata = {
   description:
     "エアコン修理の窓口「ライフ救急車」の料金・対応エリア・口コミの傾向を、公式ページで確認しています（2026年10月24日再確認）。運営は株式会社イエノナカカンパニー、料金は作業費5,500円〜＋部材費、対応エリアは9都府県です。登録電気工事業者の表示や1年保証の内容もご説明します。",
   alternates: { canonical: "/company/life-kyukyusha" },
+  // 2026-12-17 okina 承認：公式サイトに接続できず料金を確かめられないため、確認できるまで掲載を外す（一覧・sitemap から除外・noindex）。
+  robots: { index: false, follow: true },
 };
 
 const UPDATED = "2026年10月24日";

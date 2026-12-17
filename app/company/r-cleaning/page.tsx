@@ -8,7 +8,7 @@ import AffiliateBanner from "@/app/components/AffiliateBanner";
 
 export const metadata: Metadata = {
   title:
-    "アールクリーニングの口コミ・評判｜悪い口コミ・料金・追加料金・電話番号【2026年11月】",
+    "アールクリーニングの口コミ・評判｜悪い口コミ・料金・追加料金・電話番号【2026年12月】",
   description:
     "エアコンクリーニング「アールクリーニング」(電話0120-007-601)の口コミ・評判・レビューをまとめました。くらしのマーケット・みん評で公開されている口コミの件数と内訳、料金の目安、対応エリア、受付時間、メリットと利用前の注意点を中立的な立場で解説します。",
   alternates: { canonical: "/company/r-cleaning" },
@@ -117,7 +117,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "アールクリーニングの口コミ・評判｜悪い口コミ・料金・追加料金・他社比較【2026年11月】",
+    "アールクリーニングの口コミ・評判｜悪い口コミ・料金・追加料金・他社比較【2026年12月】",
   datePublished: "2026-06-28",
   dateModified: "2026-12-11",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -155,7 +155,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             アールクリーニングの口コミ・評判
             <br className="hidden md:block" />
-            悪い口コミ・料金・他社比較の調査結果【2026年11月】
+            悪い口コミ・料金・他社比較の調査結果【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

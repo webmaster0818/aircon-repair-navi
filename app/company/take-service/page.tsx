@@ -7,7 +7,7 @@ import AffiliateBanner from "@/app/components/AffiliateBanner";
 
 export const metadata: Metadata = {
   title:
-    "テイクサービス（テイクサービス・エアコン）の口コミ・評判｜完全見積制の料金と注意点【2026年11月】",
+    "テイクサービス（テイクサービス・エアコン）の口コミ・評判｜症状別の最低料金と注意点【2026年12月】",
   description:
     "テイクサービス（運営: 株式会社アシスト）の口コミ傾向・料金の仕組みを公式ページで調査（2026年12月13日再確認）。出張費・見積もり・依頼前キャンセルは無料で、料金は修理8,800円〜などの最低料金が公式に掲載され、最終金額は現地見積もりで決まります。調査費用が有料になる条件と依頼前の確認点も解説します。",
   alternates: { canonical: "/company/take-service" },
@@ -89,7 +89,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "テイクサービス（テイクサービス・エアコン）の口コミ・評判｜完全見積制の料金と注意点【2026年11月】",
+    "テイクサービス（テイクサービス・エアコン）の口コミ・評判｜症状別の最低料金と注意点【2026年12月】",
   datePublished: "2026-06-10",
   dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -127,7 +127,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             テイクサービス（テイクサービス・エアコン）の口コミ・評判
             <br className="hidden md:block" />
-            完全見積制の料金と注意点【2026年11月】
+            症状別の最低料金と注意点【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>

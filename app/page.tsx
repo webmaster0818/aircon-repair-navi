@@ -107,7 +107,7 @@ export default function HomePage() {
                 症状と費用の目安から支援します
               </h1>
               <p className="mt-6 text-sm lg:text-base text-[var(--color-ink-2)] leading-[2.1]">
-                当サイトでは、エアコンの症状ごとの原因と対処法、修理費用の目安、全国26社の修理業者の情報を掲載しています。
+                当サイトでは、エアコンの症状ごとの原因と対処法、修理費用の目安、全国25社の修理業者の情報を掲載しています。
                 料金は、各社が公表している金額のみを掲載しています。
               </p>
 
@@ -125,7 +125,7 @@ export default function HomePage() {
 
             <dl className="grid grid-cols-3 border border-[var(--color-line)] rounded-lg overflow-hidden lg:mt-2">
               {[
-                ["掲載業者", "26社"],
+                ["掲載業者", "25社"],
                 ["対応エリア", "214"],
                 ["症状別ガイド", "8種"],
               ].map(([k, v], i) => (
@@ -234,7 +234,7 @@ export default function HomePage() {
 
           <div className="text-center mt-8">
             <Link href="/ranking" className="ac-btn ac-btn-outline">
-              全26社の比較を見る
+              全25社の比較を見る
               <Chevron />
             </Link>
           </div>
@@ -293,9 +293,9 @@ export default function HomePage() {
             </Link>
           </div>
 
-          {/* 26社の比較表に含まれないクリーニング事業者への導線（2026-12-16） */}
+          {/* 25社の比較表に含まれないクリーニング事業者への導線（2026-12-16） */}
           <div className="mt-6 text-sm">
-            <p className="font-bold mb-2">比較表の26社とは別に、料金を公式サイトで確認しているクリーニング事業者</p>
+            <p className="font-bold mb-2">比較表の25社とは別に、料金を公式サイトで確認しているクリーニング事業者</p>
             <ul className="space-y-1 text-[var(--color-ink-2)]">
               <li>
                 <Link href="/company/osouji-honpo/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">おそうじ本舗の口コミ・評判</Link>（壁掛け14,300円）
@@ -312,12 +312,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============ 26社一括比較 ============ */}
+      {/* ============ 25社一括比較 ============ */}
       <section className="py-16">
         <div className="max-w-6xl mx-auto px-4">
           <div className="text-center mb-10">
             <span className="ac-eyebrow">COMPARISON</span>
-            <h2 className="text-2xl md:text-3xl font-bold mt-4 mb-3">26社の一括比較</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mt-4 mb-3">25社の一括比較</h2>
             <p className="text-[var(--color-ink-2)] text-sm">各社の公式サイトの画面は、当サイトで撮影したものを掲載しています</p>
           </div>
 
@@ -442,7 +442,7 @@ export default function HomePage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/ranking" className="ac-btn ac-btn-cta">
-              全26社の比較を見る
+              全25社の比較を見る
               <Chevron />
             </Link>
             <Link

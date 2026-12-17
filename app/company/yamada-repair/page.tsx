@@ -6,7 +6,7 @@ import SiteShot from "@/app/components/SiteShot";
 
 export const metadata: Metadata = {
   title:
-    "ヤマダ電機の出張修理・修理受付｜電話番号・Web申込・持ち込み修理との違い・料金【2026年11月】",
+    "ヤマダ電機の出張修理・修理受付｜電話番号・Web申込・持ち込み修理との違い・料金【2026年12月】",
   description:
     "ヤマダ電機の修理受付の電話番号（家電保 0120-506-858・長期無料保証 0570-666-533）とWeb出張修理受付フォーム、出張修理の対象商品と店頭への持ち込み修理の区別、料金の掲載状況を、2026年11月18日に公式サイトで確認してご説明します。",
   alternates: { canonical: "/company/yamada-repair" },
@@ -69,7 +69,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "ヤマダ電機の出張修理・修理受付｜電話番号・Web申込・持ち込み修理との違い・料金【2026年11月】",
+    "ヤマダ電機の出張修理・修理受付｜電話番号・Web申込・持ち込み修理との違い・料金【2026年12月】",
   datePublished: "2026-06-10",
   dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
@@ -107,7 +107,7 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             ヤマダ電機の出張修理・修理受付
             <br className="hidden md:block" />
-            電話番号・Web申込・持ち込み修理との違い・料金【2026年11月】
+            電話番号・Web申込・持ち込み修理との違い・料金【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
