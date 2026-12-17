@@ -1,5 +1,5 @@
 #!/bin/bash
-# 12/16 中野区を追加・船橋は12/15受付終了のため監視から外す / 12/15 奈良市・大田区・練馬区を追加 / 12/14 P2 監視：期限つき補助の行の市ページ＋カジタクを取得し、終了・締切系の語を抜き出す
+# 12/17 町田市を追加 / 12/16 中野区を追加・船橋は12/15受付終了のため監視から外す / 12/15 奈良市・大田区・練馬区を追加 / 12/14 P2 監視：期限つき補助の行の市ページ＋カジタクを取得し、終了・締切系の語を抜き出す
 O=$(dirname "$0")
 UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 while read n u; do
@@ -29,6 +29,7 @@ nara https://www.city.nara.lg.jp/site/zerocarbon/268658.html
 ota https://www.city.ota.tokyo.jp/seikatsu/fukushi/shien/eaconjosei.html
 nakano https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/hogo/teishotokueakonnjoseiR8.html
 nerima https://www.city.nerima.tokyo.jp/kurashi/jinken/komatta/airconjosei.html
+machida https://www.city.machida.tokyo.jp/kurashi/kurashisoudan/engo/eakonnzyosei.html
 L
 # 12/14 追加: カジタクは静的HTMLに終了済みキャンペーンの文言・価格が残る（JS で非表示）。表示どおりの価格は headless の DOM で見る
 H=$(ls -d ~/.cache/puppeteer/chrome-headless-shell/*/*/chrome-headless-shell | tail -1)
