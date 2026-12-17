@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/denki110" },
 };
 
-const UPDATED = "2026年11月14日";
+const UPDATED = "2026年12月18日";
 
 const toc = [
   { id: "summary", label: "DENKI110とは（電気工事110番との違い）" },
@@ -28,6 +28,14 @@ const toc = [
 ];
 
 const faqs = [
+  {
+    q: "「電気工事110番」の第三者サイトの口コミはどうですか？",
+    a: "評価は分かれています。EPARKくらしのレスキューの「お客さまの声」は8件・平均4.75で、すぐに来てくれた点や説明の丁寧さが評価されています（2026年12月18日確認）。一方、同サイトの口コミ欄には、担当からの連絡が2週間後と案内された、深夜早朝に対応する業者がいなかったという低評価が2件ありました（2026年12月13日確認）。Yahoo!知恵袋と個人ブログには、最初に見た金額より支払額が高くなったという体験も投稿されています。",
+  },
+  {
+    q: "「電気工事110番」にエアコンの修理を頼めますか？",
+    a: "公式サイトのエアコン工事の欄に「エアコンを修理したい」と記載があり、相談の対象に含まれています。ただし、エアコン修理工事とガスチャージ工事の料金は「別途ご相談承ります」とされ、金額は掲載されていません。金額が掲載されているのは、エアコンクリーニング7,700円〜と取付工事8,800円〜（いずれも税込）です（2026年12月18日・公式確認）。",
+  },
   {
     q: "DENKI110は「電気工事110番」や生活110番と同じサービスですか？",
     a: "いいえ。DENKI110は株式会社イエノナカカンパニーが運営するサービスです。「電気工事110番」は、生活110番を運営するシェアリングテクノロジー株式会社（東証上場・証券コード3989）のサービスで、運営会社が異なります（2026年10月20日・各社の公式サイトで確認）。",
@@ -64,7 +72,7 @@ const articleJsonLd = {
   headline:
     "電気工事110番とDENKI110の評判・料金｜公式の口コミ9件と運営会社の違い・トラブル時の注意【2026年11月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-18",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -109,7 +117,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-14">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-18">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -144,7 +152,7 @@ export default function Page() {
               <li>・保証期間の記載は、電気工事110番の公式トップページ（sharing-tech.co.jp/denki/）では確認できませんでした（2026年10月30日）。作業後の不具合への対応は、見積もり時に加盟店へご確認ください</li>
               <li>・受付：0120-949-684（24時間365日）</li>
             </ul>
-            <p className="mt-2 text-xs text-slate-400">出典：シェアリングテクノロジー「電気工事110番」公式（sharing-tech.co.jp/denki/ ・ /denki/price/、2026年10月27日確認。注意書き・受付番号は2026年10月30日に再確認）。満足度の数値は、公式の画像表示のみで本文に記載がないため掲載していません。公式に掲載された口コミの内訳は「評判・口コミの確認結果」の節に記載しています（2026年11月14日確認）。</p>
+            <p className="mt-2 text-xs text-slate-400">出典：シェアリングテクノロジー「電気工事110番」公式（sharing-tech.co.jp/denki/ ・ /denki/price/、2026年10月27日確認。注意書き・受付番号は2026年10月30日に再確認）。料金・注意書き・受付番号は2026年12月18日にも確認し、変更はありませんでした。満足度の数値は、公式の画像表示のみで本文に記載がないため掲載していません。口コミの内訳は「評判・口コミの確認結果」の節に記載しています。</p>
             <div className="mt-4 border-t border-slate-200 pt-4 text-center">
               <p className="text-sm font-semibold text-slate-900 mb-2">「電気工事110番」（シェアリングテクノロジー）の公式サイト</p>
               <div
@@ -218,7 +226,7 @@ export default function Page() {
           <section id="good" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">評判・口コミの確認結果</h2>
             <p className="leading-8 text-slate-700">
-              当サイトでは、口コミ本文の転載・創作を行わず、出典を確認できた評価だけを掲載する方針としています。2026年11月14日に、第三者の口コミサイト（みん評）とWeb検索で「DENKI110」「電気工事110番」の口コミを探しましたが、どちらのサービスについても、第三者の口コミの掲載先は見つかりませんでした。そのため、以下は運営会社が自社サイトに掲載している声に限って、内容の内訳をまとめたものです。
+              当サイトでは、口コミ本文の転載・創作を行わず、出典を確認できた評価だけを掲載する方針としています。「電気工事110番」は、第三者のサイト（EPARKくらしのレスキュー・Yahoo!知恵袋・個人ブログ）に評価や体験の投稿があり、<strong className="font-semibold">対応の速さを評価する声と、料金・連絡の遅さへの不満に分かれています</strong>。「DENKI110」は、2026年11月14日の調査で第三者の口コミの掲載先が見つかりませんでした。
             </p>
             <div className="mt-5 rounded-2xl border border-slate-200 bg-white p-6">
               <h3 className="font-bold text-slate-800 mb-3">DENKI110（イエノナカカンパニー）</h3>
@@ -227,11 +235,36 @@ export default function Page() {
             <div className="mt-4 rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
               <h3 className="font-bold text-sky-800 mb-3">電気工事110番（シェアリングテクノロジー）：公式掲載の9件</h3>
               <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                <li>公式トップの「最新の口コミ」は5件で、5件とも★5です（2026年10月5日〜10月31日の投稿）。作業の内訳は、アンテナ工事3件・漏電修理2件です。<strong className="font-semibold">エアコンに関する口コミは含まれていません</strong>。</li>
-                <li>5件の内容は、連絡したその日や空いている一番近い日に対応してもらえたこと、説明の丁寧さ、深夜の電話で解決して料金がかからなかったこと（漏電）への評価です。1件は「見積りはけっこうな金額」としつつ、妥当な金額だったと書いています。</li>
+                <li>公式トップの「最新の口コミ」は5件で、5件とも★5です（2026年11月24日〜11月30日の投稿）。作業の内訳は、アンテナ工事2件・スイッチ工事1件・照明工事1件・漏電修理1件です。<strong className="font-semibold">エアコンに関する口コミは含まれていません</strong>。</li>
+                <li>5件の内容は、時間どおりの訪問、連絡後の対応の早さ、説明のわかりやすさ、原因を最後まで調べてもらえたことへの評価です。料金の高い・安いに触れた声はありませんでした。</li>
                 <li>同じページの「お客様の声」4件（30〜50代の男女）も、電話の折り返し・挨拶・説明・言葉づかいの丁寧さを評価する内容で、不満の声は掲載されていません。</li>
               </ul>
-              <p className="mt-3 text-xs text-slate-500">出典：<a href="https://sharing-tech.co.jp/denki/" target="_blank" rel="noopener noreferrer" className="underline">シェアリングテクノロジー「電気工事110番」公式</a>（2026年11月14日確認）。運営会社が選んで掲載している声のため、不満の声は含まれていない点にご留意ください。同じ運営会社の「生活110番」については、第三者のみん評に口コミがあり、<Link href="/company/seikatsu110" className="underline">生活110番のページ</Link>で内訳を掲載しています。</p>
+              <p className="mt-3 text-xs text-slate-500">出典：<a href="https://sharing-tech.co.jp/denki/" target="_blank" rel="noopener noreferrer" className="underline">シェアリングテクノロジー「電気工事110番」公式</a>（2026年12月18日確認）。運営会社が選んで掲載している声のため、不満の声は含まれていない点にご留意ください。同じ運営会社の「生活110番」については、第三者のみん評に口コミがあり、<Link href="/company/seikatsu110" className="underline">生活110番のページ</Link>で内訳を掲載しています。</p>
+            </div>
+            <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-6">
+              <h3 className="font-bold text-slate-800 mb-3">電気工事110番：第三者のサイトにある評価と体験</h3>
+              <ul className="divide-y divide-slate-200 border-y border-slate-200">
+                {[
+                  ["EPARKくらしのレスキュー「お客さまの声」", "8件・平均4.75（★5が6件、★4が2件）。投稿は2023年7月〜2026年1月", "すぐに来てくれた・対応が早かったという声が中心で、説明の丁寧さや夜間の対応に触れた声もあります（2026年12月18日確認）"],
+                  ["EPARKくらしのレスキュー 口コミ欄", "2件・総合1と1.4（2026年11月30日、2025年6月4日の投稿）", "受付はできたものの担当からの連絡は2週間後と案内された、地方では深夜早朝に対応する業者がいなかった、という内容です（2026年12月13日確認。12月18日の確認時は口コミ欄に表示されていませんでした）"],
+                  ["Yahoo!知恵袋", "体験の投稿1件（2019年12月18日）", "スイッチの不具合で、電話では基本料金6,000円と工事費3,000円位と案内されたが、点検代などが加わり、支払いは29,700円だったという内容です（2026年12月18日確認）"],
+                  ["個人ブログ（受験バカのまなびNAVI ちば！）", "体験記事1件（2020年7月18日公開）", "スイッチの修理で、ネットの表示は6,500円だったが、工事代8,000円・出張費5,000円に消費税を加えた14,300円だったという内容です。仕上がりと作業者の対応は評価しています（2026年12月18日確認）"],
+                ].map((r) => (
+                  <li key={r[0]} className="py-4 text-[0.95rem] leading-7 text-slate-700">
+                    <p className="font-semibold text-slate-900">{r[0]}</p>
+                    <p className="text-sm text-slate-500">{r[1]}</p>
+                    <p className="mt-1">{r[2]}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-slate-700 text-[0.95rem] leading-7">
+                金額の体験談は2019年と2020年のもので、いずれもエアコンではなくスイッチの工事です。投稿の内容を当サイトで検証したものではなく、現在の料金を示すものでもありません。ただし、公式サイトも「掲載価格で対応できない場合がある」「事前確認のうえ調査・見積もりに費用をいただく場合がある」と注記しています。依頼する際は、電話の段階で出張費・調査費の有無を、作業前に総額をご確認ください。
+              </p>
+              <p className="mt-3 text-xs text-slate-500">
+                出典：<a href="https://rescue.epark.jp/voice_list/1007" target="_blank" rel="noopener noreferrer nofollow" className="underline">EPARKくらしのレスキュー「電気工事110番のお客さまの声一覧」</a>・
+                <a href="https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11217647661" target="_blank" rel="noopener noreferrer nofollow" className="underline">Yahoo!知恵袋</a>・
+                <a href="https://shien-salon.sugawara-kokusai.net/2020/07/18/denkikouji110-review/" target="_blank" rel="noopener noreferrer nofollow" className="underline">受験バカのまなびNAVI ちば！</a>。いずれも当サイトで内容を要約しています。
+              </p>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
               「電気工事110番 評判」などで検索した場合、シェアリングテクノロジーの「電気工事110番」に関する情報が表示されることがあります。口コミを参考にする際は、どちらのサービスについての記載かをご確認ください。なお、DENKI110の公式サイトに掲載されている「累計46.3万件」は、運営会社のサイト全体の実績と注記されており、DENKI110単体の件数ではありません。
