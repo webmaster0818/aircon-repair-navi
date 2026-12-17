@@ -448,7 +448,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
       <div className="max-w-4xl mx-auto px-4 pb-16">
         <SectionHeading>{area.name}で依頼できる{n}社の比較一覧</SectionHeading>
         <div className="overflow-x-auto">
-          <table className="w-full border-collapse text-[12px] md:text-[13px]">
+          <table className="w-full min-w-[720px] md:min-w-0 border-collapse text-[12px] md:text-[13px]">
             <thead>
               <tr>
                 <th className="border border-[#D9D9D9] bg-[#EFEFEF] px-3 py-2 whitespace-nowrap">業者名</th>
@@ -479,13 +479,13 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             <p className="text-[13px] md:text-[14px] leading-[1.8] text-slate-600 mb-4">
               修理か買い替えかを決める前に、{area.name}の公式サイトの案内を確認しました。各項目に出典と確認日を記載しています。
             </p>
-            <div className="overflow-x-auto">
-              <table className="w-full border-collapse text-[13px] md:text-[14px]">
-                <tbody>
+            <div>
+              <table className="block md:table w-full border-collapse text-[13px] md:text-[14px]">
+                <tbody className="block md:table-row-group">
                   {cityFacts.map((f, i) => (
-                    <tr key={i}>
-                      <th className="border border-[#D9D9D9] whitespace-nowrap bg-[#EFEFEF] px-4 py-2 text-left font-bold text-[#333333] align-top">{f.label}</th>
-                      <td className="border border-[#D9D9D9] px-4 py-2 leading-[1.8] text-[#333333]">
+                    <tr key={i} className="block md:table-row mb-4 md:mb-0">
+                      <th className="block md:table-cell md:w-[200px] border border-[#D9D9D9] bg-[#EFEFEF] px-4 py-2 text-left font-bold text-[#333333] align-top">{f.label}</th>
+                      <td className="block md:table-cell border border-t-0 md:border-t border-[#D9D9D9] px-4 py-2 leading-[1.8] text-[#333333]">
                         {f.text}
                         <span className="block mt-1 text-[11px] text-slate-400">
                           出典:{" "}
