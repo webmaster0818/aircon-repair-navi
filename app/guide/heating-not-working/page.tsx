@@ -280,7 +280,8 @@ export default function HeatingNotWorkingPage() {
                 { href: "/cost/gas-refill/", label: "エアコンのガス補充費用" },
                 { href: "/cost/repair-price/", label: "エアコン修理費用の相場" },
                 { href: "/guide/lifespan/", label: "エアコンの寿命と買い替えの目安" },
-                { href: "/guide/busy-season/", label: "修理の繁忙期と依頼の時期" },
+                { href: "/guide/busy-season/", label: "年末年始の修理受付（メーカー8社）" },
+                { href: "/guide/where-to-repair/", label: "エアコン修理はどこに頼む？依頼先の比較" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-sky-700 transition-colors">
                   {l.label}

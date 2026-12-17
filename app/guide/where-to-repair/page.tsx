@@ -5,22 +5,23 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "エアコン修理はどこに頼む？メーカー・量販店・修理業者の使い分けフローチャート【2026年】",
+    "エアコン修理はどこに頼む？メーカー・量販店・修理業者の費用と保証を比較【2026年12月】",
   description:
-    "エアコンが故障した際に、メーカー・購入した量販店・修理業者のいずれに依頼すべきかを、3段階のフローチャートでご説明します。保証期間（本体1年・冷媒回路5年）、量販店の長期保証、部品保有期間10年について、メーカー公式の情報にもとづいて掲載しています。主要6社の修理受付窓口の一覧も掲載しています。",
+    "エアコン修理の依頼先は、保証期間内ならメーカー、長期保証の加入中なら購入店、保証切れや急ぎなら修理業者が目安です。費用・保証・受付時間の比較表と、主要8社の修理窓口の電話番号、年末年始の受付状況を公式サイトで確認して掲載しています。",
   alternates: { canonical: "/guide/where-to-repair/" },
 };
 
 const UPDATED = "2026年10月25日";
-const CONTACTS_CHECKED = "2026年11月2日";
+const CONTACTS_CHECKED = "2026年12月17日";
 
 const toc = [
   { id: "summary", label: "依頼先を決める3つの質問" },
+  { id: "compare", label: "依頼先別の費用・保証・受付時間の比較" },
   { id: "flow", label: "依頼先フローチャート" },
   { id: "maker", label: "①メーカーへの依頼が適している場合" },
   { id: "shop", label: "②購入店（量販店）への依頼が適している場合" },
   { id: "vendor", label: "③修理業者への依頼が適している場合" },
-  { id: "contacts", label: "主要メーカー修理窓口一覧" },
+  { id: "contacts", label: "主要メーカー8社の修理窓口と年末年始の受付" },
   { id: "faq", label: "よくある質問" },
   { id: "last", label: "まとめ・出典" },
 ];
@@ -28,37 +29,42 @@ const toc = [
 const makers = [
   {
     name: "ダイキン",
-    phone: "0120-88-1081（ダイキンコンタクトセンター）",
+    phone: "0120-88-1081",
     web: "Web修理申込あり",
-    note: "受付は24時間365日",
-    url: "https://www.daikin.co.jp/contact/consumer",
+    note: "24時間365日",
+    yearEnd: "受け付けています（24時間365日）",
+    url: "https://www.daikincc.com/inquiry.html",
   },
   {
     name: "パナソニック",
-    phone: "0120-878-554（フリーダイヤルに接続できない場合: 03-6633-6700・有料）",
+    phone: "0120-878-554（つながらない場合: 03-6633-6700・有料）",
     web: "Web出張修理申込あり",
     note: "9:00〜18:00・年中無休",
+    yearEnd: "受け付けています（年中無休）",
     url: "https://panasonic.jp/aircon/support.html",
   },
   {
     name: "三菱電機",
-    phone: "お客さま相談センター 0120-139-365",
-    web: "WEBフォーム受付あり（三菱電機システムサービス）",
-    note: "相談センターは平日9:00〜19:00",
-    url: "https://www.mitsubishielectric.co.jp/ldg/repair/",
+    phone: "三菱電機修理受付センター 0120-56-8634（携帯: 0570-01-8634・有料）",
+    web: "Web出張修理受付あり",
+    note: "8:00〜19:00・年中無休",
+    yearEnd: "受け付けています（年中無休）",
+    url: "https://www.melsc.co.jp/support/tel.html",
   },
   {
     name: "日立",
-    phone: "0120-3121-68（携帯: 0570-0031-68）",
+    phone: "0120-3121-68（携帯: 0570-0031-68・有料）",
     web: "Web修理申込あり",
     note: "月〜土9:00〜18:00・日祝9:00〜17:00（時間外は自動音声）",
-    url: "https://kadenfan.hitachi.co.jp/support/inquiry/repair/consultation.html",
+    yearEnd: "9:00〜17:00に受け付けています",
+    url: "https://www.kadenova.global/ja-jp/hitachi/support/inquiry/repair/consultation.html",
   },
   {
     name: "シャープ",
-    phone: "0120-02-4649（携帯: 0570-550-447）",
+    phone: "0120-02-4649（携帯: 0570-550-447・有料）",
     web: "Web修理申込は24時間受付",
     note: "月〜土9:00〜18:00・日祝9:00〜17:00",
+    yearEnd: "電話は休業（日付の掲載なし）。Web申込は24時間受付",
     url: "https://jp.sharp/support/rp_4649.html",
   },
   {
@@ -66,11 +72,32 @@ const makers = [
     phone: "0120-1048-76（有料回線: 0570-0570-33）",
     web: "Web受付あり（ルームエアコン対象）",
     note: "月〜土9:00〜18:00・日祝9:00〜17:00",
-    url: "https://www.toshiba-lifestyle.com/jp/support/contact-onsite/",
+    yearEnd: "「当社指定休業日を除く」との記載のみ（日付の掲載なし）",
+    url: "https://www.toshiba-lifestyle.com/jp/support/contact/",
+  },
+  {
+    name: "ゼネラル（富士通ゼネラル）",
+    phone: "0120-089-888（つながらない場合: 044-861-7700・有料）",
+    web: "修理受付フォームあり",
+    note: "平日9:00〜19:00・土日祝9:00〜18:00（年中無休）",
+    yearEnd: "9:00〜18:00に受け付けています",
+    url: "https://www.generalww.com/jp/support/repair/personal.html",
+  },
+  {
+    name: "三菱重工（ビーバーエアコン）",
+    phone: "0120-975-365",
+    web: "—",
+    note: "9:00〜18:00（12月25日・1月5日の掲載時間）",
+    yearEnd: "12月26日〜31日・1月3日〜4日は9:00〜17:00、1月1日〜2日は10:00〜14:00",
+    url: "https://www.mhi.com/jp/group/mth/news/20261209.html",
   },
 ];
 
 const faqs = [
+  {
+    q: "年末年始でもエアコン修理を受け付けているメーカーはありますか？",
+    a: "主要8社のうち、ダイキン・パナソニック・三菱電機・日立・ゼネラル（富士通ゼネラル）・三菱重工の6社は、年末年始も電話で修理を受け付けると公式サイトで案内しています（2026年12月17日確認）。シャープは電話受付が年末年始休業ですが、Web修理申込は24時間受け付けています。東芝は指定休業日があり、日付は掲載されていません。受付ができても訪問日が年明けになる場合があるため、申し込みの際にご確認ください。",
+  },
   {
     q: "エアコンが故障した場合、まずどこに連絡すればよいですか？",
     a: "連絡先の順番は、①賃貸の備え付けエアコンであれば管理会社・大家、②購入から1年以内（冷媒回路の故障は5年以内が目安）であればメーカー、③量販店の長期保証に加入していれば購入店、④いずれにも当てはまらない場合や急ぎの場合は修理業者、です。保証が適用されれば無料または低い費用で修理できる可能性があるため、有償の修理業者への依頼は保証を確認した後にご検討ください。",
@@ -114,7 +141,7 @@ export default function WhereToRepairPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-02">最終更新：{CONTACTS_CHECKED}</time>
+            <time dateTime="2026-12-17">最終更新：{CONTACTS_CHECKED}</time>
           </div>
         </header>
 
@@ -133,9 +160,10 @@ export default function WhereToRepairPage() {
 
         <div className="max-w-3xl mx-auto px-5 pt-8">
           <p className="text-[1.05rem] leading-8 text-slate-700">
-            エアコンが故障した際は、<strong className="font-semibold text-slate-900">メーカー・購入した量販店・修理業者のいずれに依頼するかによって、費用と日数が大きく異なります</strong>。
+            エアコン修理の依頼先は、<strong className="font-semibold text-slate-900">購入から1年以内（冷えない故障は5年以内）ならメーカー、量販店の長期保証に加入中なら購入店、保証が切れている場合や急ぐ場合は修理業者</strong>が目安です。
+            賃貸の備え付けエアコンは、管理会社・大家への連絡が先になります。
             確認の順番を誤ると、保証により無料で修理できた故障を有償で修理してしまう場合があります。
-            本記事では、適切な依頼先の決め方を3段階のフローチャートでご説明します（保証・窓口の情報は各社公式サイトで{UPDATED}に確認）。
+            本記事では、依頼先ごとの費用・保証・受付時間の違いと、主要8社の修理窓口を掲載しています（保証の情報は{UPDATED}、窓口は{CONTACTS_CHECKED}に各社公式サイトで確認）。
           </p>
         </div>
 
@@ -161,6 +189,51 @@ export default function WhereToRepairPage() {
               依頼先は、<strong className="font-semibold">「賃貸か」「保証が残っているか」「急ぎか」</strong>の3点で決まります。
               賃貸の備え付けエアコンの場合は、まず管理会社へご連絡ください（<Link href="/guide/rental-aircon-repair/" className="text-sky-600 underline underline-offset-2 font-semibold">費用負担の解説</Link>）。
               持ち家・自己所有の場合は、保証、購入店、修理業者の順に確認することをおすすめします。
+            </p>
+          </section>
+
+          {/* 比較 */}
+          <section id="compare" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">依頼先別の費用・保証・受付時間の比較</h2>
+            <p className="leading-8 text-slate-700 mb-4">
+              違いが大きいのは、<strong className="font-semibold">修理をしなかった場合の費用</strong>です。メーカーは点検のみでも費用がかかり、修理業者には出張料・見積もりを無料とする会社があります。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[44rem] border-collapse text-sm">
+                <thead>
+                  <tr>
+                    {["依頼先", "向いている場合", "点検・見積もりのみの費用", "保証", "受付"].map((h) => (
+                      <th key={h} className="border border-slate-300 bg-slate-100 px-3 py-2 text-left whitespace-nowrap">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="leading-7 align-top">
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">メーカー</td>
+                    <td className="border border-slate-300 px-3 py-2">購入から1年以内、冷えない故障で5年以内</td>
+                    <td className="border border-slate-300 px-3 py-2">保証外は有料。金額を公表している5社で4,950円〜25,300円（<Link href="/cost/maker-repair-fee/" className="text-sky-600 underline underline-offset-2">メーカー別の一覧</Link>）</td>
+                    <td className="border border-slate-300 px-3 py-2">本体1年・冷媒系統5年（ダイキン・パナソニック）</td>
+                    <td className="border border-slate-300 px-3 py-2">電話とWeb。年中無休の会社あり（<a href="#contacts" className="text-sky-600 underline underline-offset-2">窓口一覧</a>）</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">購入店（量販店）</td>
+                    <td className="border border-slate-300 px-3 py-2">長期保証に加入している</td>
+                    <td className="border border-slate-300 px-3 py-2">ヤマダデンキは、訪問後のキャンセルで実費や診断料等がかかる場合があると案内</td>
+                    <td className="border border-slate-300 px-3 py-2">ヤマダデンキは4年・6年・11年から選択、ケーズデンキは指定機種により10年・5年・3年（<Link href="/guide/warranty/" className="text-sky-600 underline underline-offset-2">保証の比較</Link>）</td>
+                    <td className="border border-slate-300 px-3 py-2">店舗・電話・Web（会社により異なります）</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">修理業者</td>
+                    <td className="border border-slate-300 px-3 py-2">保証切れ、急ぎ、購入店に頼めない</td>
+                    <td className="border border-slate-300 px-3 py-2">テイクサービスとエアコントラブルセンターは、出張料なし・依頼前のキャンセル料なしと公式に案内（調査作業は別料金の場合あり）</td>
+                    <td className="border border-slate-300 px-3 py-2">メーカー保証は使えません。作業後の保証は業者ごとに確認が必要です</td>
+                    <td className="border border-slate-300 px-3 py-2">即日対応を掲げる業者あり（<Link href="/ranking/fast/" className="text-sky-600 underline underline-offset-2">受付時間の比較</Link>）</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-500">
+              ※メーカーの費用は2026年10月25日（ダイキンは11月18日）、ヤマダデンキのキャンセル時の費用と修理業者2社の案内は{CONTACTS_CHECKED}に公式サイトで確認しました。ケーズデンキの保証年数は、公式ページの2026年11月9日時点の保存版で確認した内容です。金額は税込で、症状や機種により修理費が別途かかります。
             </p>
           </section>
 
@@ -245,8 +318,8 @@ export default function WhereToRepairPage() {
                 <strong className="font-semibold">4年間・6年間・11年間から選択</strong>する仕組みです（公式の保証規定では、3年目までは技術工料・部品代・出張料が保証され、4年目以降は技術工料のみが保証されるなどの条件があります。加入は商品の購入と同時に限られます）。
               </p>
               <p>
-                ケーズデンキ・ビックカメラ・ヨドバシカメラ・エディオンなど他の量販店にも長期保証制度がありますが、
-                年数・条件は各社異なります（各社公式サイトでご確認ください）。
+                ケーズデンキの長期無料保証は、エアコンの場合、指定機種により10年・5年・3年です。
+                他の量販店の保証年数・条件も各社異なるため、<Link href="/guide/warranty/" className="text-sky-600 underline underline-offset-2">エアコンの保証期間の比較</Link>をご覧ください。
                 まず<strong className="font-semibold">購入店を確認し、レシート・保証書・会員アプリで加入状況をご確認ください</strong>。
               </p>
               <p className="text-sm leading-7 text-slate-500">
@@ -287,15 +360,19 @@ export default function WhereToRepairPage() {
 
           {/* メーカー窓口 */}
           <section id="contacts" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">主要メーカー修理窓口一覧（{CONTACTS_CHECKED}確認）</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">主要メーカー8社の修理窓口と年末年始の受付（{CONTACTS_CHECKED}確認）</h2>
+            <p className="leading-8 text-slate-700 mb-4">
+              8社のうち6社は、年末年始も電話で修理を受け付けています。受付ができても、訪問日は年明けになる場合があります。年末年始に故障したときの進め方は、<Link href="/guide/busy-season/#year-end" className="text-sky-600 underline underline-offset-2 font-semibold">年末年始にエアコンが故障した場合の依頼先</Link>でご説明しています。
+            </p>
             <div className="overflow-x-auto">
-              <table className="w-full border-collapse text-sm">
+              <table className="w-full min-w-[52rem] border-collapse text-sm">
                 <thead>
                   <tr>
                     <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">メーカー</th>
                     <th className="border border-slate-300 bg-slate-100 px-3 py-2">電話窓口</th>
                     <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">Web受付</th>
-                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">受付時間</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">受付時間（電話）</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">年末年始の受付</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -307,13 +384,14 @@ export default function WhereToRepairPage() {
                       <td className="border border-slate-300 px-3 py-2">{m.phone}</td>
                       <td className="border border-slate-300 px-3 py-2 whitespace-nowrap">{m.web}</td>
                       <td className="border border-slate-300 px-3 py-2">{m.note}</td>
+                      <td className="border border-slate-300 px-3 py-2">{m.yearEnd}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
             <p className="mt-2 text-xs leading-6 text-slate-400">
-              ※6社の電話番号・受付時間は、{CONTACTS_CHECKED}に各社の公式ページ（ダイキンは daikincc.com の問い合わせページ、三菱電機はお客さま相談センターのページ）で確認した掲載情報です。シャープの修理窓口ページには、{CONTACTS_CHECKED}時点で「現在、電話がつながりにくくなっております。Web修理申し込みをご利用ください。」と掲載されています。三菱電機は修理専用番号の掲載が確認できなかったため、お客さま相談センターの番号を記載しています。電話番号のかけ間違いにご注意ください。
+              ※8社の電話番号・受付時間は、{CONTACTS_CHECKED}に各社の公式ページで確認した掲載情報です。{CONTACTS_CHECKED}時点で、ダイキンは「現在、電話が大変込み合っております」、シャープは「現在、電話がつながりにくくなっております」と案内し、いずれもWebでの修理申し込みを勧めています。三菱電機は、修理専用の「三菱電機修理受付センター」の番号を掲載しています（使い方などの相談は、お客さま相談センター 0120-139-365・平日9:00〜19:00）。電話番号のかけ間違いにご注意ください。
             </p>
           </section>
 
@@ -340,11 +418,11 @@ export default function WhereToRepairPage() {
               <li>修理業者へは、<strong>総額の見積もりを書面</strong>で確認してからご依頼ください。</li>
             </ul>
             <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-sm leading-7 text-slate-600">
-              <p className="font-bold text-slate-800 mb-2">主な出典（いずれも{UPDATED}確認）</p>
+              <p className="font-bold text-slate-800 mb-2">主な出典（日付の記載がないものは{UPDATED}確認）</p>
               <ul className="space-y-1">
                 <li>・ダイキン公式FAQ（保証期間・冷媒系統の定義・部品保有期間）</li>
                 <li>・パナソニック公式FAQ／修理サポート（保証期間・部品保有期間・修理窓口）</li>
-                <li>・三菱電機／日立／シャープ／東芝 各修理受付ページ</li>
+                <li>・三菱電機システムサービス／日立／シャープ／東芝／ゼネラル／三菱重工サーマルシステムズ 各修理受付ページ・休業案内（{CONTACTS_CHECKED}確認）</li>
                 <li>・ヤマダデンキ「無料長期保証」規定ページ</li>
                 <li>・国民生活センター「エアコン修理のトラブルに注意！」（2026年6月3日公表）</li>
               </ul>
@@ -356,6 +434,8 @@ export default function WhereToRepairPage() {
             <div className="grid sm:grid-cols-2 gap-3">
               {[
                 { href: "/guide/rental-aircon-repair/", label: "賃貸のエアコン修理費の負担区分" },
+                { href: "/cost/maker-repair-fee/", label: "メーカー別の出張費・診断料の比較" },
+                { href: "/guide/repair-days/", label: "エアコン修理にかかる日数" },
                 { href: "/cost/repair-price/", label: "エアコン修理の費用・料金相場" },
                 { href: "/cost/replace-vs-repair/", label: "修理と買い替えの判断基準" },
                 { href: "/guide/busy-season/", label: "エアコン修理の繁忙期カレンダー" },

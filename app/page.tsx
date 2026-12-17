@@ -280,7 +280,10 @@ export default function HomePage() {
               異音「ガガガ」の原因と対処ガイド
             </Link>
             <Link href="/guide/busy-season/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">
-              修理を依頼する時期と繁忙期カレンダー
+              年末年始の修理受付（メーカー8社）と繁忙期カレンダー
+            </Link>
+            <Link href="/guide/where-to-repair/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">
+              エアコン修理はどこに頼む？メーカー・購入店・修理業者の比較
             </Link>
             <Link href="/guide/heating-not-working/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">
               暖房が効かない・ランプ点滅（霜取り）の見分け方

@@ -5,15 +5,16 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "エアコン修理はいつ頼むべき？繁忙期カレンダー【2026年】混雑・待ち日数の目安",
+    "エアコン修理の年末年始の受付と繁忙期カレンダー【2026-2027年】メーカー8社を確認",
   description:
-    "エアコン修理を依頼するのに適した時期を、繁忙期（6〜8月）の混雑・待ち日数・予約の傾向とあわせて月別カレンダーでご説明します。ダイキン・パナソニックなど各社の公式告知にもとづき、早く・費用を抑えて依頼するための方法と、業者を待つ間の応急対処を掲載した2026年版のガイドです。",
+    "2026年末〜2027年始にエアコン修理を電話で受け付けるメーカーは、確認した8社のうち6社です。ダイキン・三菱重工など各社の受付時間を公式サイトで確認して掲載しています。月別の混雑の目安、早く依頼する方法、業者を待つ間の対処もご説明します。",
   alternates: { canonical: "/guide/busy-season/" },
 };
 
-const UPDATED = "2026年11月1日";
+const UPDATED = "2026年12月17日";
 
 const toc = [
+  { id: "year-end", label: "年末年始（2026-2027年）の修理受付" },
   { id: "summary", label: "依頼に適した時期" },
   { id: "calendar", label: "月別 繁忙期カレンダー" },
   { id: "reality", label: "繁忙期の実態（公式の告知）" },
@@ -47,7 +48,22 @@ const calendar: { month: string; level: Level; wait: string; note: string }[] = 
   { month: "12月", level: "中", wait: "年末年始は依頼先の営業日を確認", note: "寒波で暖房の不調に気づく時期です。ダイキンは、年末年始等の長期休暇期間は引取修理のお預かり期間が通常より長くなると案内しています。" },
 ];
 
+const yearEnd: { maker: string; open: "受付あり" | "Webのみ" | "要確認"; detail: string; tel: string; url: string }[] = [
+  { maker: "ダイキン", open: "受付あり", detail: "24時間365日", tel: "0120-88-1081", url: "https://www.daikincc.com/inquiry.html" },
+  { maker: "パナソニック", open: "受付あり", detail: "9:00〜18:00（年中無休）", tel: "0120-878-554", url: "https://panasonic.jp/aircon/support.html" },
+  { maker: "三菱電機", open: "受付あり", detail: "8:00〜19:00（年中無休）", tel: "0120-56-8634", url: "https://www.melsc.co.jp/support/tel.html" },
+  { maker: "日立", open: "受付あり", detail: "年末年始は9:00〜17:00。時間外は自動音声で受付", tel: "0120-3121-68", url: "https://www.kadenova.global/ja-jp/hitachi/support/inquiry/repair/consultation.html" },
+  { maker: "ゼネラル（富士通ゼネラル）", open: "受付あり", detail: "年末年始など同社の休業日は9:00〜18:00", tel: "0120-089-888", url: "https://www.generalww.com/jp/support/repair/personal.html" },
+  { maker: "三菱重工（ビーバーエアコン）", open: "受付あり", detail: "12月26日〜31日と1月3日〜4日は9:00〜17:00、1月1日〜2日は10:00〜14:00", tel: "0120-975-365", url: "https://www.mhi.com/jp/group/mth/news/20261209.html" },
+  { maker: "シャープ", open: "Webのみ", detail: "電話は「年末年始除く」（日付の掲載なし）。Web修理申込は24時間受付", tel: "0120-02-4649", url: "https://jp.sharp/support/rp_4649.html" },
+  { maker: "東芝", open: "要確認", detail: "「当社指定休業日を除く」との記載のみで、日付の掲載なし。ルームエアコンはWebからも申し込み可", tel: "0120-1048-76", url: "https://www.toshiba-lifestyle.com/jp/support/contact/" },
+];
+
 const faqs = [
+  {
+    q: "年末年始にエアコンが故障した場合、修理は受け付けてもらえますか？",
+    a: "当サイトが2026年12月17日に公式サイトを確認した8社のうち、ダイキン・パナソニック・三菱電機・日立・ゼネラル（富士通ゼネラル）・三菱重工の6社は、年末年始も電話で修理を受け付けています。シャープは電話が休業ですが、Web修理申込は24時間受け付けています。東芝は指定休業日の日付が掲載されていません。訪問日が年明けになる場合があるため、申し込みの際に最短の訪問日をご確認ください。",
+  },
   {
     q: "エアコン修理が最も混み合うのは何月ですか？",
     a: "一般に需要が集中するのは7〜8月の猛暑日が続く時期で、特に気温が急に上がった猛暑日の直後に問い合わせが集まりやすいとされています。メーカーや大手も夏の繁忙期は受付が混み合い、訪問までの日程調整に時間がかかる場合があると案内しています。急ぎでない場合は、梅雨明け前（6月ごろ）までに点検・修理を済ませておくことをおすすめします。",
@@ -74,9 +90,9 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "エアコン修理はいつ頼むべき？繁忙期カレンダー【2026年】混雑・待ち日数の目安",
+    "エアコン修理の年末年始の受付と繁忙期カレンダー【2026-2027年】メーカー8社を確認",
   datePublished: "2026-07-12",
-  dateModified: "2026-11-01",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -112,12 +128,12 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             エアコン修理はいつ頼むべき？
             <br className="hidden md:block" />
-            繁忙期カレンダー【2026年】
+            年末年始の受付と繁忙期カレンダー
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-01">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-17">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -136,18 +152,12 @@ export default function Page() {
 
         <div className="max-w-3xl mx-auto px-5 pt-8">
           <p className="text-[1.05rem] leading-8 text-slate-700">
-            エアコンが冷えない・止まった際に確認したいのが、
-            <strong className="font-semibold text-slate-900">早く修理するための依頼の時期</strong>
-            です。夏季は修理の依頼が集中し、訪問まで日数がかかる場合があります。本記事では、繁忙期（6〜8月）の混雑・待ち日数・予約の傾向を月別カレンダーで掲載し、早く・費用を抑えて依頼する方法と、業者を待つ間の応急対処をご説明します。
+            2026年末〜2027年始に、<strong className="font-semibold text-slate-900">電話で修理を受け付けているメーカーは、確認した8社のうち6社</strong>です（{UPDATED}に公式サイトで確認）。
+            一年で最も混み合うのは7〜8月で、夏季は訪問まで日数がかかる場合があります。
+            本記事では、年末年始の受付状況、月別の混雑の目安、早く・費用を抑えて依頼する方法と、業者を待つ間の応急対処をご説明します。
           </p>
-          <div className="mt-5 rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
-            <p className="font-bold text-sky-800 mb-1">2026年11月は予約を比較的取りやすい時期です</p>
-            <p className="text-sm leading-7 text-slate-700">
-              11月は暖房の使用開始にともない不調に気づく方が増えますが、真夏に比べると予約には比較的余裕があります。12月は寒波で暖房の不調に気づく方が増え、年末年始は依頼先によって営業日が異なります（ダイキンは、年末年始等の長期休暇期間は引取修理のお預かり期間が通常より長くなると案内しています）。暖房の試運転と、不調があった場合の点検・修理の相談は、11月中に済ませておくことをおすすめします。
-            </p>
-          </div>
           <p className="mt-4 text-sm leading-7 text-slate-500">
-            ※本記事の混雑度・待ち日数は、各社の公式告知や一般的な傾向にもとづく「目安」であり、その年の天候・地域・業者・症状によって大きく変わります（推定を含みます）。正確な状況は依頼先へ直接ご確認ください（各社の告知の確認日：2026年10月31日）。
+            ※本記事の混雑度・待ち日数は、各社の公式告知や一般的な傾向にもとづく「目安」であり、その年の天候・地域・業者・症状によって大きく変わります（推定を含みます）。正確な状況は依頼先へ直接ご確認ください（夏季の告知の確認日：2026年10月31日）。
           </p>
         </div>
 
@@ -166,6 +176,32 @@ export default function Page() {
         </nav>
 
         <div className="max-w-3xl mx-auto px-5 mt-12 space-y-14">
+          <section id="year-end" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">年末年始（2026-2027年）の修理受付：メーカー8社</h2>
+            <div className="space-y-3">
+              {yearEnd.map((y) => (
+                <div key={y.maker} className="rounded-xl border border-slate-200 px-4 py-3">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold ${y.open === "受付あり" ? levelStyle["低"] : levelStyle["中"]}`}>{y.open}</span>
+                    <a href={y.url} target="_blank" rel="noopener noreferrer" className="font-bold text-slate-900 underline underline-offset-4 decoration-slate-300">{y.maker}</a>
+                    <span className="text-sm tabular-nums text-slate-600">{y.tel}</span>
+                  </div>
+                  <p className="mt-1 text-sm leading-7 text-slate-700">{y.detail}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-3 text-xs leading-6 text-slate-500">
+              出典：各社公式サイトの修理窓口・休業案内（{UPDATED}確認。社名から各ページをご覧いただけます）。「受付あり」は電話での修理受付を指し、訪問日や年内の修理完了を示すものではありません。携帯電話・IP電話用の番号は、<Link href="/guide/where-to-repair/#contacts" className="text-sky-600 underline underline-offset-2">メーカー8社の修理窓口一覧</Link>に掲載しています。
+            </p>
+            <h3 className="mt-8 text-lg font-bold text-slate-900 mb-3">年末年始に故障した場合の進め方</h3>
+            <ol className="space-y-3 text-slate-700 leading-7 list-decimal pl-5">
+              <li><strong>故障かどうかを確認する</strong>：暖房中に風が止まる場合は、霜取り運転の可能性があります。<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かないときの見分け方</Link>をご確認ください。</li>
+              <li><strong>保証を確認する</strong>：販売店の長期保証に加入している場合は、購入店が窓口になります。店舗の年末年始の営業日もあわせてご確認ください。</li>
+              <li><strong>メーカーへ申し込む</strong>：電話がつながりにくいときは、Web受付をご利用ください。最短の訪問日と、訪問後にキャンセルした場合の費用も確認しておくと安心です。</li>
+              <li><strong>急ぐ場合は修理業者にも相談する</strong>：<Link href="/company/denki110/" className="text-sky-600 underline underline-offset-2">DENKI110</Link>は「年末年始やGWも対応」（電話は年中無休・9:00〜22:00）、<Link href="/company/denki-koujiya/" className="text-sky-600 underline underline-offset-2">電気の工事屋さん</Link>は年中無休（10:00〜19:00）と公式サイトに記載しています（{UPDATED}確認）。作業日は予約の状況により異なります。</li>
+            </ol>
+          </section>
+
           <section id="summary" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">依頼に適した時期</h2>
             <p className="leading-8 text-slate-700">
@@ -351,12 +387,13 @@ export default function Page() {
           <section id="last" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">まとめ・更新履歴</h2>
             <p className="leading-8 text-slate-700">
-              エアコン修理が最も混み合うのは7〜8月の猛暑日が続く時期であり、各社とも繁忙期は日程調整に時間がかかる傾向があります。早く修理するには、梅雨明け前の点検、電話がつながらない場合のWeb受付、複数社への同時相談が有効です。急ぎの場合は即日対応の業者を探すとともに、業者を待つ間は安全を最優先にし、可能な範囲で応急対処を行ってください。
+              年末年始は、確認したメーカー8社のうち6社が電話で修理を受け付けています。エアコン修理が最も混み合うのは7〜8月の猛暑日が続く時期であり、各社とも繁忙期は日程調整に時間がかかる傾向があります。早く修理するには、梅雨明け前の点検、電話がつながらない場合のWeb受付、複数社への同時相談が有効です。急ぎの場合は即日対応の業者を探すとともに、業者を待つ間は安全を最優先にし、可能な範囲で応急対処を行ってください。
             </p>
 
             <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
               <p className="text-sm font-bold text-slate-700 mb-3">更新履歴</p>
               <ul className="space-y-1 text-[0.9rem] text-slate-600">
+                <li className="flex gap-3"><span className="tabular-nums text-slate-400">2026-12-17</span><span>メーカー8社の年末年始の修理受付を公式サイトで確認し、一覧を追加しました。</span></li>
                 <li className="flex gap-3"><span className="tabular-nums text-slate-400">2026-11-01</span><span>11月版に更新しました（冒頭の「いま」欄を11月・12月の内容に変更）。</span></li>
                 <li className="flex gap-3"><span className="tabular-nums text-slate-400">2026-10-31</span><span>各社の告知を公式で再確認しました。ダイキンの告知を問い合わせページの記載に差し替え、出典の無い待ち日数（「数日以内」「1週間以上」）と電話がつながりやすい時間帯の記述を削除しました。</span></li>
                 <li className="flex gap-3"><span className="tabular-nums text-slate-400">2026-08-03</span><span>8月更新。最繁忙期の状況とお盆期間の注意事項を追記しました。</span></li>
@@ -380,6 +417,7 @@ export default function Page() {
             <h2 className="text-lg font-bold text-slate-900 mb-4">関連ページ</h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {[
+                { href: "/guide/where-to-repair/", label: "エアコン修理はどこに頼む？依頼先の比較" },
                 { href: "/ranking/fast", label: "即日対応の業者ランキング" },
                 { href: "/cost/repair-price/", label: "エアコン修理の費用・料金相場" },
                 { href: "/guide/noise", label: "エアコンの異音「ガガガ」の原因と対処" },

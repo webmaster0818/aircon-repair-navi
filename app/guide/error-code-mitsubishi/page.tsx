@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/error-code-mitsubishi/" },
 };
 
-const UPDATED = "2026年11月16日";
+const UPDATED = "2026年12月17日";
 
 const patterns = [
   {
@@ -109,7 +109,7 @@ export default function ErrorCodeMitsubishiPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-16">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-17">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -193,6 +193,9 @@ export default function ErrorCodeMitsubishiPage() {
             <p className="mt-2 text-xs leading-6 text-slate-400">
               ※出典: 三菱電機 よくあるご質問FAQ(faq01.mitsubishielectric.co.jp・各No.は表内・2026年10月30日確認)。機種により表示・ボタンの有無が異なるため、最終的にはお使いの機種の取扱説明書をご確認ください。
               公式の案内にしたがい、分解を伴う確認・修理は行わず、販売店・三菱電機修理窓口へご依頼ください。
+            </p>
+            <p className="mt-4 text-sm leading-7 text-slate-700">
+              メーカーへ修理を依頼する場合の窓口は、三菱電機修理受付センター（0120-56-8634、携帯電話からは0570-01-8634・有料）です。受付時間は8:00〜19:00（年中無休）と<a href="https://www.melsc.co.jp/support/tel.html" target="_blank" rel="noopener noreferrer" className="text-sky-600 underline underline-offset-2">三菱電機システムサービスの公式ページ</a>に掲載されています（2026年12月17日確認）。
             </p>
           </section>
 
