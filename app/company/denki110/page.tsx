@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const UPDATED = "2026年12月18日";
 
 const toc = [
-  { id: "summary", label: "DENKI110とは（電気工事110番との違い）" },
+  { id: "summary", label: "DENKI110とは（電気工事110番・OFFICE110との違い）" },
   { id: "company", label: "運営会社・基本情報" },
   { id: "good", label: "評判・口コミの確認結果" },
   { id: "bad", label: "トラブルを避けるために規約で確認したい点" },
@@ -39,6 +39,10 @@ const faqs = [
   {
     q: "DENKI110は「電気工事110番」や生活110番と同じサービスですか？",
     a: "いいえ。DENKI110は株式会社イエノナカカンパニーが運営するサービスです。「電気工事110番」は、生活110番を運営するシェアリングテクノロジー株式会社（東証上場・証券コード3989）のサービスで、運営会社が異なります（2026年10月20日・各社の公式サイトで確認）。",
+  },
+  {
+    q: "OFFICE110（0120-595-110）は「電気工事110番」と同じですか？",
+    a: "いいえ。OFFICE110は株式会社ベルテクノスが運営するサービスで、電気工事のページは「オフィス専門」とされ、ビジネスフォンや複合機などの法人向け販売が中心です。「電気工事110番」はシェアリングテクノロジー株式会社のサービスで、受付番号は0120-949-684です（2026年12月18日・各社の公式サイトで確認）。",
   },
   {
     q: "受付時間は何時から何時までですか？",
@@ -183,7 +187,7 @@ export default function Page() {
 
         <div className="max-w-3xl mx-auto px-5 mt-12 space-y-14">
           <section id="summary" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">DENKI110とは（電気工事110番との違い）</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">DENKI110とは（電気工事110番・OFFICE110との違い）</h2>
             <p className="leading-8 text-slate-700">
               DENKI110は、株式会社イエノナカカンパニーが運営する、電気のトラブルに対応する出張サービスです。同社の会社概要では、株主として東証プライム上場のセンコーグループホールディングス株式会社が掲載されています。照明・エアコン・電源まわりなど、家庭で起きやすい電気関連のトラブルに対応しています。
             </p>
@@ -192,6 +196,42 @@ export default function Page() {
               <strong className="font-semibold">DENKI110と「電気工事110番」は運営会社が異なる別のサービス</strong>
               です。「電気工事110番」はシェアリングテクノロジー株式会社（生活110番の運営会社）がエアコン工事・コンセント工事・漏電改修などの依頼先として案内しているサービスで、本ページの内容はあてはまりません。DENKI110は年中無休で受付（電話は9:00〜22:00、メールは24時間）しており、電話相談は無料とされています。
             </p>
+            <h3 className="mt-8 text-lg font-bold text-slate-900">名前の似た3つのサービスの見分け方</h3>
+            <p className="mt-3 leading-8 text-slate-700">
+              「電気工事110番」で検索すると、名前に「110」が付く別会社のサービスも表示されます。当サイトで2026年12月18日に検索した結果では、シェアリングテクノロジーの「電気工事110番」のほかに、株式会社ベルテクノスが運営する<strong className="font-semibold">OFFICE110</strong>（office110.jp）の電気工事ページも上位に表示されていました。電話をかける前に、運営会社と受付番号を次の表で照らし合わせてください。
+            </p>
+            <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+              <table className="w-full min-w-[560px] text-[0.9rem]">
+                <thead className="bg-slate-50 text-slate-600">
+                  <tr>
+                    <th className="text-left font-semibold px-3 py-2 border-b border-slate-200">項目</th>
+                    <th className="text-left font-semibold px-3 py-2 border-b border-slate-200">電気工事110番</th>
+                    <th className="text-left font-semibold px-3 py-2 border-b border-slate-200">DENKI110</th>
+                    <th className="text-left font-semibold px-3 py-2 border-b border-slate-200">OFFICE110（電気工事）</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-700">
+                  {[
+                    ["運営会社", "シェアリングテクノロジー株式会社", "株式会社イエノナカカンパニー", "株式会社ベルテクノス（本社 福岡市・2001年設立）"],
+                    ["公式サイト", "sharing-tech.co.jp/denki/", "denki110.net", "office110.jp/electric/"],
+                    ["受付番号", "0120-949-684（24時間365日）", "0120-905-832（9:00〜22:00・年中無休）", "0120-595-110（24時間・年中無休）"],
+                    ["主な対象", "家庭のエアコン工事・コンセント・漏電など（加盟店が作業）", "家庭の照明・エアコン・電気のトラブル（自社と提携業者）", "オフィスの電気工事（ページ名に「オフィス専門」）。ビジネスフォン・複合機などの法人向け販売が本業"],
+                    ["料金の注意", "エリア・加盟店によっては掲載価格で対応できない場合あり", "22時以降の深夜出張はキャンセル料がかかる場合あり", "夜間・土日祝は25％増（公式FAQ）"],
+                  ].map(([k, a, b, c], i) => (
+                    <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      <th className="text-left align-top font-semibold text-slate-600 px-3 py-2 border-b border-slate-100 whitespace-nowrap">{k}</th>
+                      <td className="align-top px-3 py-2 border-b border-slate-100">{a}</td>
+                      <td className="align-top px-3 py-2 border-b border-slate-100">{b}</td>
+                      <td className="align-top px-3 py-2 border-b border-slate-100">{c}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 leading-8 text-slate-700">
+              ご家庭のエアコンや電気のトラブルを相談する場合、OFFICE110は事業所向けのサービスである点にご注意ください。また、OFFICE110の公式FAQでは、工事完了後1か月以内であれば無料で再訪問するとされています（物品障害や依頼内容と異なる工事をした場合に限る）。
+            </p>
+            <p className="mt-2 text-xs text-slate-400">出典：OFFICE110 公式（トップ・会社概要・電気工事・電気工事のよくある質問、2026年12月18日確認）、DENKI110 公式トップ（2026年12月18日確認）、シェアリングテクノロジー「電気工事110番」公式（2026年12月18日確認）。検索結果の順位は時期や利用環境によって変わります。</p>
           </section>
 
           <section id="company" className="scroll-mt-24">
