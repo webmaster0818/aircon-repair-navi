@@ -6,7 +6,7 @@ import SiteShot from "@/app/components/SiteShot";
 
 export const metadata: Metadata = {
   title:
-    "電気工事110番とDENKI110の評判・料金｜公式の口コミ9件と運営会社の違い・トラブル時の注意【2026年11月】",
+    "電気工事110番とDENKI110の評判・料金｜公式の口コミ9件と運営会社の違い・トラブル時の注意【2026年12月】",
   description:
     "DENKI110の料金（電気トラブル全般6,600円〜）・キャンセル料・受付時間・対応エリアと、トラブル時に確認したい利用規約を公式で調査しました。シェアリングテクノロジーの「電気工事110番」とは運営会社が異なる点もご説明します（2026年10月20日確認）。",
   alternates: { canonical: "/company/denki110" },
@@ -74,7 +74,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "電気工事110番とDENKI110の評判・料金｜公式の口コミ9件と運営会社の違い・トラブル時の注意【2026年11月】",
+    "電気工事110番とDENKI110の評判・料金｜公式の口コミ9件と運営会社の違い・トラブル時の注意【2026年12月】",
   datePublished: "2026-06-10",
   dateModified: "2026-12-18",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
