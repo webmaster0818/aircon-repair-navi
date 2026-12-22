@@ -1101,7 +1101,7 @@
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/guide/subsidy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1496,6 +1496,26 @@
   </url>
   <url>
     <loc>https://aircon-maintenance-navi.com/area/toyohashi/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aircon-maintenance-navi.com/area/kurume/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aircon-maintenance-navi.com/area/takatsuki/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aircon-maintenance-navi.com/area/wakayama-city/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aircon-maintenance-navi.com/area/yokkaichi/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
