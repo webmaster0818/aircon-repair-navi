@@ -141,12 +141,17 @@ export default function RepairPricePage() {
             ※上記の費用は参考としての目安です。実際の費用は、機種・使用年数・地域・業者により大きく異なります。
             ご依頼前に無料見積もりを取得し、複数社を比較されることをおすすめします。
           </p>
+          <p className="mt-3 text-sm text-gray-700 leading-relaxed">
+            落雷や台風など外からの原因で故障した場合は、火災保険の補償を受けられることがあります。
+            <Link href="/guide/fire-insurance/" className="text-sky-700 underline">エアコン修理に火災保険は使えるか</Link>
+            で、原因別の補償と必要書類をご確認ください。
+          </p>
         </div>
 
         {/* CTA */}
         <div className="bg-[var(--color-brand)] rounded-2xl p-8 text-center text-white">
           <h2 className="text-xl font-bold mb-3">無料見積もりによる実際の費用の確認</h2>
-          <p className="text-sky-100 text-sm mb-6">複数社に見積もりを依頼することで、最大30〜50%費用を抑えられる場合があります。</p>
+          <p className="text-sky-100 text-sm mb-6">出張費・点検費・作業費は業者ごとに異なります。作業前に総額の見積もりを書面で受け取り、複数社で比較されることをおすすめします。</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/ranking"

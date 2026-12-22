@@ -344,6 +344,7 @@ export default function RentalAirconRepairPage() {
                 { href: "/ranking/", label: "エアコン修理業者ランキング" },
                 { href: "/guide/busy-season/", label: "エアコン修理の繁忙期カレンダー" },
                 { href: "/symptom/water-leak/", label: "エアコンの水漏れの原因と対処" },
+                { href: "/guide/fire-insurance/", label: "エアコン修理に火災保険は使えるか" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
                   {l.label}
