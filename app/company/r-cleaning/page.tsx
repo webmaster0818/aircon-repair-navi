@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/r-cleaning" },
 };
 
-const UPDATED = "2026年12月21日";
+const UPDATED = "2026年12月22日";
 
 const toc = [
   { id: "summary", label: "アールクリーニングとは" },
@@ -119,7 +119,7 @@ const articleJsonLd = {
   headline:
     "アールクリーニングの口コミ・評判｜悪い口コミ・料金・追加料金・他社比較【2026年12月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-12-21",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -160,7 +160,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-21">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-22">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -175,7 +175,7 @@ export default function Page() {
             です。本記事では、首都圏を中心に対応するアールクリーニングについて、くらしのマーケット・みん評で公開されている口コミの件数と内訳、料金の目安、対応エリア、受付時間、メリットと注意点を、中立的な立場でまとめています。
           </p>
           <p className="mt-4 text-sm leading-7 text-slate-500">
-            ※アールクリーニングは故障の「修理」ではなく、内部を分解洗浄する「エアコンクリーニング」のサービスです。本記事では、くらしのマーケット・みん評で公開されている口コミについて、本文の転載・創作は行わず、件数と出典を確認できた内容の要約のみを掲載しています。料金や対応内容は時期・地域により変わるため、最新の情報は申し込み時にご確認ください(初回調査：2026年6月／料金・キャンペーン：10月21日公式再確認／口コミの評点・件数：くらしのマーケット10月28日・みん評10月22日再確認)。
+            ※アールクリーニングは故障の「修理」ではなく、内部を分解洗浄する「エアコンクリーニング」のサービスです。本記事では、くらしのマーケット・みん評で公開されている口コミについて、本文の転載・創作は行わず、件数と出典を確認できた内容の要約のみを掲載しています。料金や対応内容は時期・地域により変わるため、最新の情報は申し込み時にご確認ください(初回調査：2026年6月／料金・キャンペーン：10月21日公式再確認／口コミの評点・件数：くらしのマーケット・みん評とも12月22日再確認)。
           </p>
         </div>
 
@@ -264,18 +264,18 @@ export default function Page() {
             <p className="mt-4 leading-8 text-slate-700">
               アールクリーニングは首都圏限定で、表の中ではもっとも安い表示です。11月までは期限つきのキャンペーン価格として表示され、12月1日の確認時点では期限の表示がなくなりましたが、12月5日の確認では「12月10日までの受付」の特別価格として再び表示され、12月11日の確認では受付期限が「12月20日まで」に延長され、12月20日の確認では同じ受付期限のまま壁掛けタイプの金額が下がり、12月21日の確認では受付期限が「12月31日まで」に延長されていました。料金は時期によって変わる場合があります。ダスキンは全国対応で価格は固定、清風はキャンペーンを行わず通常価格の定額としている点が異なります。各社の詳細は<Link href="/company/duskin-servicemaster/" className="text-sky-600 underline underline-offset-2">ダスキンの口コミ・評判</Link>・<Link href="/company/seifu-ac/" className="text-sky-600 underline underline-offset-2">清風の口コミ・評判</Link>、相場全体は<Link href="/cost/cleaning-fee/" className="text-sky-600 underline underline-offset-2">エアコンクリーニングの料金相場</Link>にまとめています。
             </p>
-            <p className="mt-3 text-xs text-slate-400">出典：各社公式サイトの掲載価格（2026年10月14日確認。アールクリーニングは2026年12月5日に再確認）。キャンペーン・料金は変わる場合があります。</p>
+            <p className="mt-3 text-xs text-slate-400">出典：各社公式サイトの掲載価格（2026年10月14日確認。アールクリーニングは2026年12月22日に再確認）。キャンペーン・料金は変わる場合があります。</p>
           </section>
 
           <section id="review-summary" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ総評</h2>
             <p className="leading-8 text-slate-700">
-              アールクリーニングは、くらしのマーケットの店舗ページで総合4.73/5.0・口コミ662件(2026年8月1日時点・10月28日の再確認でも同じ件数・評点)という高い評価を得ており、丁寧な作業や問い合わせ対応の早さ、繁忙期の対応を評価する声が中心です。明朗会計や事前説明、ビフォーアフター写真の提示など、作業プロセスの丁寧さを評価する内容も多く確認できます。
+              アールクリーニングは、くらしのマーケットの店舗ページで総合4.73/5.0・口コミ662件(2026年12月22日確認。8月1日・10月28日の確認時点から変わらず)という高い評価を得ており、丁寧な作業や問い合わせ対応の早さ、繁忙期の対応を評価する声が中心です。明朗会計や事前説明、ビフォーアフター写真の提示など、作業プロセスの丁寧さを評価する内容も多く確認できます。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
-              一方、みん評の口コミは11件(2026年8月1日時点)と少数ながら評価が1〜5点に二極化しており、水漏れで部屋が濡れたという報告や、洗浄範囲・トラブル後の対応への不満といった否定的な声も確認できます。担当者による品質のばらつきを指摘する声もあるため、高い評価が多数であっても担当者により差が生じる可能性を考慮し、作業範囲と万一の際の補償を申し込み時にご確認ください。
+              一方、みん評の口コミは15件(2026年12月22日確認)と少数ながら評価が二極化しており、水漏れで部屋が濡れたという報告や、洗浄範囲・トラブル後の対応への不満といった否定的な声も確認できます。2026年7月以降に投稿された5件は、星1以下が4件、星3が1件でした。担当者による品質のばらつきを指摘する声もあるため、高い評価が多数であっても担当者により差が生じる可能性を考慮し、作業範囲と万一の際の補償を申し込み時にご確認ください。
             </p>
-            <h3 className="mt-6 font-bold text-slate-900">口コミサイト別の評価（2026年10月22日確認）</h3>
+            <h3 className="mt-6 font-bold text-slate-900">口コミサイト別の評価（2026年12月22日確認）</h3>
             <p className="mt-2 leading-8 text-slate-700">
               評価はサイトによって大きく異なります。件数の多いくらしのマーケットでは星5が全体の約8割を占める一方、件数の少ないみん評では平均が3点を下回ります。どちらか一方だけで判断せず、件数と低評価の内容をあわせてご確認ください。
             </p>
@@ -291,7 +291,7 @@ export default function Page() {
                 <tbody>
                   {[
                     ["くらしのマーケット", "4.73／5.0", "662件（星5：545件・星4：83件・星3：18件・星2：7件・星1：9件。星1〜2は合計16件・約2.4%）"],
-                    ["みん評", "2.72", "11件（評価は1〜5点に二極化）"],
+                    ["みん評", "2.72", "15件（星5：4件・星4：1件・星3：1件・星1：8件・星なしの「論外」：1件。当サイト集計）"],
                     ["公式サイトの表示", "4.7", "件数の記載なし（2026年8月31日現在の表示）"],
                   ].map(([k, v, n], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
@@ -303,7 +303,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 text-xs text-slate-400">出典：<a href="https://curama.jp/600123749/review/" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">くらしのマーケット アールクリーニングの口コミ</a>（2026年10月22日確認）／<a href="https://minhyo.jp/r-cleaning" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">みん評 アールクリーニング</a>（2026年10月22日確認）／公式サイト。評価・件数は投稿により変動します。</p>
+            <p className="mt-3 text-xs text-slate-400">出典：<a href="https://curama.jp/600123749/review/" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">くらしのマーケット アールクリーニングの口コミ</a>（2026年12月22日確認）／<a href="https://minhyo.jp/r-cleaning" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">みん評 アールクリーニング</a>（2026年12月22日確認）／公式サイト。評価・件数は投稿により変動します。</p>
           </section>
 
           <section id="company" className="scroll-mt-24">
@@ -371,9 +371,20 @@ export default function Page() {
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>料金やオプションは条件・期間が変わる場合があるため、申し込み時に総額をご確認ください</li>
             </ul>
             <p className="mt-4 leading-8 text-slate-700">
-              なお、みん評では水漏れ事故や洗浄範囲への不満、トラブル後の対応に関する否定的な声も確認できます(件数は11件と少数で、評価は二極化しています)。万一に備え、補償の有無と連絡窓口を作業前にご確認ください。
+              なお、みん評では水漏れ事故や洗浄範囲への不満、トラブル後の対応に関する否定的な声も確認できます(件数は15件と少数で、評価は二極化しています)。万一に備え、補償の有無と連絡窓口を作業前にご確認ください。
             </p>
-            <p className="mt-3 text-xs text-slate-400">参照元: <a href="https://minhyo.jp/r-cleaning" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">みん評(アールクリーニングの口コミ・11件)</a> ／ <a href="https://selectra.jp/home/review/r-cleaning" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">セレクトラのレビュー記事</a>(いずれも2026年8月1日確認)</p>
+            <h3 className="mt-6 font-bold text-slate-900">2026年7月以降の投稿で挙がっている点と、依頼前の確認事項</h3>
+            <p className="mt-2 leading-8 text-slate-700">
+              みん評に2026年7月〜12月に投稿された5件の内容を、当サイトで要約しました。いずれも投稿者個人の体験で、当サイトが事実関係を確認したものではありません。
+            </p>
+            <ul className="mt-3 space-y-3 text-slate-700 leading-7">
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>作業当日に防カビなどの追加オプションをすすめられたという投稿が2件あります。必要なオプションと金額は、予約時に決めておくと比較しやすくなります</li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>当日の追加分の扱い（割引価格が適用されない、追加を受けてもらえない）が事前の説明と違ったという投稿が2件あります。当日の追加が可能か、料金はいくらかを申し込み時にご確認ください</li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>所要時間が案内より長かったという投稿が1件あります。作業後の予定には余裕を持たせることをおすすめします</li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>作業後にGoogleへ評価を投稿すると500円引きになると案内されたという投稿が1件あります。口コミサイトの評点は、投稿の経緯によって偏る場合がある点もあわせてご覧ください</li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>不用品回収を含む依頼で、受付と担当者の連絡が行き違ったという投稿が1件あります。クリーニング以外の依頼は、対応の可否を先にご確認ください</li>
+            </ul>
+            <p className="mt-3 text-xs text-slate-400">参照元: <a href="https://minhyo.jp/r-cleaning" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">みん評(アールクリーニングの口コミ・15件)</a>(2026年12月22日確認) ／ <a href="https://selectra.jp/home/review/r-cleaning" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">セレクトラのレビュー記事</a>(2026年8月1日確認)</p>
           </section>
 
           <MiniCta href="https://px.a8.net/svt/ejp?a8mat=4B66KG+8YP7WY+4X26+61C2Q" label="アールクリーニング公式サイトを見る" lead="口コミの傾向を踏まえてご検討ください。詳細は公式サイトでご確認いただけます" />

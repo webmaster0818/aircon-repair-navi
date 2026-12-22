@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "エアコンクリーニングに適した時期はいつですか？",
-    a: "パナソニックは「暖房の時期が終わった春や、冷房の時期が終わった秋」、日立は夏のシーズン前（4月・5月ごろ）の早めの相談、ゼネラルはエアコンを比較的使用しない時期の依頼をすすめています（2026年11月19日確認）。おそうじ本舗は繁忙期を5月中旬〜9月上旬頃と11月中旬〜12月下旬、閑散期を3月後半〜4月頃と9月後半〜11月前半としています。",
+    a: "パナソニックは「暖房の時期が終わった春や、冷房の時期が終わった秋」、日立は夏のシーズン前（4月・5月ごろ）の早めの相談、ゼネラルはエアコンを比較的使用しない時期の依頼をすすめています（2026年11月19日確認）。おそうじ本舗は繁忙期を5月中旬〜9月上旬頃と11月中旬〜12月中旬、閑散期を1月〜2月頃としています（2026年12月22日確認）。",
   },
   {
     q: "クリーニングの頻度を上げたほうがよい家庭はありますか？",
@@ -78,7 +78,7 @@ export default function CleaningFrequencyPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-19">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-22">最終更新：2026年12月22日</time>
           </div>
         </header>
 
@@ -198,7 +198,7 @@ export default function CleaningFrequencyPage() {
                   <tr><td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">パナソニック</td><td className="border border-slate-300 px-3 py-2 leading-7">暖房の時期が終わった春や、冷房の時期が終わった秋</td></tr>
                   <tr><td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">日立</td><td className="border border-slate-300 px-3 py-2 leading-7">夏季のシーズン前（4月、5月ごろ）など早めの相談</td></tr>
                   <tr><td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">ゼネラル</td><td className="border border-slate-300 px-3 py-2 leading-7">エアコンを比較的使用しない時期</td></tr>
-                  <tr><td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">おそうじ本舗</td><td className="border border-slate-300 px-3 py-2 leading-7">春と秋、特に秋。繁忙期は5月中旬〜9月上旬頃・11月中旬〜12月下旬、閑散期は3月後半〜4月頃・9月後半〜11月前半</td></tr>
+                  <tr><td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">おそうじ本舗</td><td className="border border-slate-300 px-3 py-2 leading-7">春と秋、特に秋。繁忙期は5月中旬〜9月上旬頃・11月中旬〜12月中旬、閑散期は1月〜2月頃（12月22日確認）</td></tr>
                   <tr><td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">ダスキン</td><td className="border border-slate-300 px-3 py-2 leading-7">春は3月〜5月、秋は9月〜11月</td></tr>
                 </tbody>
               </table>
