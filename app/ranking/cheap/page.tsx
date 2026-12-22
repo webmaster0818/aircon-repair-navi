@@ -114,7 +114,7 @@ export default function CheapRankingPage() {
         {/* CTA */}
         <div className="mt-10 bg-[var(--color-brand)] rounded-2xl p-8 text-center text-white">
           <h2 className="text-xl font-bold mb-3">複数社の比較による費用の削減</h2>
-          <p className="text-sky-100 text-sm mb-6">複数社から無料見積もりを取ることで、費用を最大50%節約できる場合があります。</p>
+          <p className="text-sky-100 text-sm mb-6">料金は業者ごとに異なります。作業前に総額の見積もりを受け取り、出張費・点検費を含めて比較されることをおすすめします。</p>
           <Link
             href="/ranking"
             className="ac-btn ac-btn-cta px-8 py-4 text-lg"
