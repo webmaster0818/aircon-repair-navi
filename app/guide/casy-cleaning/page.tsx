@@ -55,6 +55,13 @@ const compare = [
   { name: "ダスキン", normal: "15,400円", robot: "26,400円", note: "2台セット25,300円（お掃除機能なし）" },
 ];
 
+// もしもアフィリエイト CaSy p_id=934（2026-12-23設置・MediaXAI 依頼）。ASP支給コードをそのまま描画する（改変禁止。https: の付与・<a>内の文言・計測画像への alt="" 追加（site-precheck の alt 検査対応・12/07 おそうじニコッとと同じ扱い）のみ変更）
+const MOSHIMO_CASY_HTML =
+  '<a href="https://af.moshimo.com/af/c/click?a_id=5984671&p_id=934&pc_id=1193&pl_id=12461" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>CaSy（カジー）の公式サイトで無料会員登録する</a><img src="https://i.moshimo.com/af/i/impression?a_id=5984671&p_id=934&pc_id=1193&pl_id=12461" width="1" height="1" style="border:none;" loading="lazy" alt="">';
+
+const moshimoBtnCls =
+  "[&>a]:inline-flex [&>a]:items-center [&>a]:justify-center [&>a]:font-bold [&>a]:leading-[1.4] [&>a]:rounded-lg [&>a]:border [&>a]:border-[var(--color-cta)] [&>a]:bg-[var(--color-cta)] [&>a]:text-white [&>a]:px-8 [&>a]:py-3 [&>a:hover]:bg-[var(--color-cta-dark)] [&>a:hover]:border-[var(--color-cta-dark)] [&>img]:inline";
+
 const th = "border border-slate-300 bg-slate-100 px-3 py-2";
 const td = "border border-slate-300 px-3 py-2 leading-6 align-top";
 
@@ -221,6 +228,11 @@ export default function CasyCleaningPage() {
               支払いはクレジットカードのみです。よくある質問では、ハウスクリーニングのスタッフ（キャスト）は選べないと回答しています。女性スタッフを希望する場合の事業者ごとの対応は<Link href="/guide/female-staff-cleaning/" className="text-sky-700 underline">エアコンクリーニングで女性スタッフを希望する方法</Link>にまとめています。土日・祝日の作業にも対応しており、空きがあれば翌日の案内も可能と記載されています。
               キャンセルは前々日の18時までなら無料で、それ以降のキャンセル・日程変更は利用金額の全額負担です。
             </p>
+            <div className="mt-6 text-center">
+              <div className={moshimoBtnCls} dangerouslySetInnerHTML={{ __html: MOSHIMO_CASY_HTML }} />
+              <p className="mt-2 text-xs text-slate-500">申し込みは無料の会員登録から始まります。料金・提供エリアは公式サイトでご確認ください。</p>
+              <p className="mt-1 text-xs text-slate-400">※本リンクはプロモーション（PR）です。</p>
+            </div>
             <p className="mt-3 text-sm leading-7 text-slate-700">
               作業後の不具合は、作業日より7日以内に施工業者へ報告するよう案内されています。経年劣化による洗浄中の破損や洗浄後の作動不良は補償できない場合があるとされ、賠償はCaSyが加入する賠償責任保険の保険金額が限度です。保険会社名と補償の上限額は公式ページでは確認できませんでした。
               作業後の確認の進め方は<Link href="/guide/cleaning-failure/" className="text-sky-700 underline">エアコンクリーニングの失敗を防ぐには</Link>で、見積もり時の確認事項は<Link href="/guide/cleaning-estimate/" className="text-sky-700 underline">エアコンクリーニングの見積もりで確認すること</Link>でご説明しています。
