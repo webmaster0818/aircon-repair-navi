@@ -6,7 +6,6 @@ UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, l
 while read n u; do
   curl -sL -A "$UA" --max-time 40 "$u" -o "$O/mon-$n.html"; echo "$n rc=$? $(wc -c <"$O/mon-$n.html")"
 done <<L
-nagoya https://www.city.nagoya.jp/kurashi/kankyou/1012424/1012425/1047120.html
 hamamatsu https://www.city.hamamatsu.shizuoka.jp/shin-ene/hojokin/eirconhojo.html
 shinagawa https://www.city.shinagawa.tokyo.jp/kankyo/kankyo/1004110/1004154.html
 oyama https://www.city.oyama.tochigi.jp/kurashi/sumai-hikkoshi/sumai/page011886.html
