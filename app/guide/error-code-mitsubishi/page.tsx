@@ -84,7 +84,7 @@ const faqs = [
   },
   {
     q: "他メーカーのエラーコードも確認できますか？",
-    a: "ダイキンは家庭用の公式エラーコード検索を公開しており、当サイトでは主要16コードの早見表を掲載しています（ダイキンのエラーコード一覧ガイド）。パナソニックは、当サイトから公式FAQの内容を確認できないため、公式サポートページを直接ご確認ください。切り分けの一般的な手順は、症状別ページ（エラーコードが出る）でご説明しています。",
+    a: "ダイキンは家庭用の公式エラーコード検索を公開しており、当サイトではコードの早見表を掲載しています（ダイキンのエラーコード一覧ガイド）。パナソニックは、当サイトから公式FAQの内容を確認できないため、公式サポートページを直接ご確認ください。切り分けの一般的な手順は、症状別ページ（エラーコードが出る）でご説明しています。",
   },
 ];
 
@@ -98,7 +98,7 @@ export default function ErrorCodeMitsubishiPage() {
         ]}
       />
 
-      <article className="bg-white">
+      <article className="bg-white break-words">
         <header className="max-w-3xl mx-auto px-5 pt-10 pb-6">
           <p className="text-sm font-semibold tracking-widest text-sky-700 mb-3">症状別ガイド</p>
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">

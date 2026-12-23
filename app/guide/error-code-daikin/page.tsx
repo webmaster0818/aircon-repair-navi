@@ -4,13 +4,13 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "ダイキンエアコンのエラーコード一覧【家庭用】U4・E7・A3など主要コードの意味・対処・修理費用",
+    "ダイキンエアコンのエラーコード一覧【家庭用】表示方法・U4やA3など39コードの意味と修理費用",
   description:
-    "ダイキン家庭用ルームエアコンのエラーコードを公式データベースにもとづいてご説明します。U4・E7・A3・A5・U0など主要16コードの意味と対処、修理費用の目安、暖房中に温風が止まる霜取り運転との見分け方を掲載しています。",
+    "ダイキン家庭用ルームエアコンのエラーコード39種類を、公式データベースにもとづいてご説明します。リモコンでの表示方法、U4・A3・C7・U0などの意味と対処、修理費用の目安、表示されても運転できるコードを掲載しています。",
   alternates: { canonical: "/guide/error-code-daikin/" },
 };
 
-const UPDATED = "2026年12月3日";
+const UPDATED = "2026年12月23日";
 
 const codes = [
   { code: "U4", fee: "30,000〜105,000円", mean: "室内機と室外機間の通信不具合による停止", cause: "室内/室外プリント基板・室外ファンモータ・内外連絡線の接続部・ノイズ等の外的要因", self: "電源プラグ(ブレーカー)を入れ直し、再発するかを確認します" },
@@ -20,21 +20,52 @@ const codes = [
   { code: "A1", fee: "30,000〜55,000円", mean: "室内機プリント基板のマイコンが正常動作していない", cause: "プリント基板・コネクタ接続部・接続端子盤の不具合", self: "電源を入れ直しても再発する場合は点検をご依頼ください" },
   { code: "A6", fee: "30,000〜98,000円", mean: "(室内機)ファンモータの不具合による停止", cause: "ファンモータ配線・コネクタ接続部・ファンモータ・プリント基板", self: "ご自身での分解確認はできません。点検をご依頼ください" },
   { code: "AH", fee: "30,000〜79,000円", mean: "空気清浄ユニット等の付加機能の不具合(冷暖房運転は可能)", cause: "ストリーマ/マイナスイオン発生器のホコリ・水分付着・ユニット不具合等", self: "ユニット部を清掃(取扱説明書に記載の範囲)したうえで再確認します" },
+  { code: "C4", fee: "30,000〜56,000円", mean: "室内熱交換器の温度を検知するサーミスタの不具合による停止", cause: "サーミスタ・コネクタ接続部・プリント基板の不具合", self: "電源を入れ直しても再発する場合は点検をご依頼ください" },
+  { code: "C7", fee: "30,000〜76,000円", mean: "壁掛けタイプは前面パネルの開閉機構の不具合による停止(床置きタイプは下吹出口シャッター)", cause: "リミットスイッチ・プリント基板・ギアずれ・パネル駆動部", self: "電源を入れ直しても再発する場合は点検をご依頼ください" },
   { code: "C9", fee: "30,000〜56,000円", mean: "吸込空気サーミスタ(温度センサー)の不具合", cause: "サーミスタ・コネクタ接続部・プリント基板の不具合", self: "電源を入れ直しても再発する場合は点検をご依頼ください" },
   { code: "E5", fee: "30,000〜98,000円", mean: "圧縮機の吐出管温度の上がり過ぎによる停止", cause: "冷媒系統の不具合(冷媒不足・詰まり)・サーミスタ・電子膨張弁等", self: "冷媒系統はご自身で確認できません。点検をご依頼ください" },
   { code: "E6", fee: "30,000〜98,000円", mean: "圧縮機の過電流による停止", cause: "圧縮機・電子膨張弁・室外機基板等(冷房時は室外機まわりの環境も)", self: "室外機の吹き出し口を塞ぐ物がないかを確認します" },
   { code: "F3", fee: "30,000〜55,000円", mean: "圧縮機の吐出管温度の上昇し過ぎによる停止", cause: "冷媒系統の不具合(冷媒不足・詰まり)・吐出管サーミスタ等", self: "冷媒系統はご自身で確認できません。点検をご依頼ください" },
   { code: "H0", fee: "公式の目安の掲載なし", mean: "機内配線接続部の不具合による停止", cause: "ハーネス断線・接続部・プリント基板の不具合", self: "点検をご依頼ください" },
   { code: "H6", fee: "30,000〜55,000円", mean: "圧縮機の運転を検出するセンサの不具合", cause: "圧縮機・プリント基板・閉鎖弁閉による不具合", self: "点検をご依頼ください" },
+  { code: "H8", fee: "30,000〜55,000円", mean: "圧縮機の起動電流が上昇しないことによる停止", cause: "プリント基板・パワートランジスタ・リアクタ・圧縮機の不具合", self: "点検をご依頼ください" },
+  { code: "J3", fee: "30,000〜55,000円", mean: "圧縮機の吐出管温度を検知するサーミスタの不具合による停止", cause: "サーミスタ・コネクタ接続部・プリント基板の不具合", self: "点検をご依頼ください" },
   { code: "L5", fee: "30,000〜55,000円", mean: "インバータ圧縮機の過電流による停止", cause: "圧縮機・プリント基板・パワーユニット等", self: "点検をご依頼ください" },
   { code: "U0", fee: "30,000〜111,000円", mean: "冷媒循環量の不足による停止", cause: "冷媒不足・詰まり・電子膨張弁・圧縮機等", self: "ガス漏れの可能性があります。ガス補充/修理の費用ガイドをご参照ください" },
   { code: "U2", fee: "公式の目安の掲載なし", mean: "インバーター回路の不足電圧・過電圧による停止", cause: "電源電圧の異常(±10%外)・欠相・瞬時停電・パワーユニット等", self: "他の家電との同時使用による電圧低下や、停電の直後でないかを確認します" },
+  { code: "UA", fee: "30,000〜81,000円", mean: "室内機と室外機の組合せ・設定の不具合(加湿ホース長の未設定の場合は運転可能)", cause: "室内外機の組合せ・加湿ホース長の未設定(うるるとさらら)・プリント基板・ノイズ等", self: "運転できるかどうかを確認し、設置した販売店またはメーカーへご相談ください" },
+];
+
+const runnableCodes = [
+  { code: "AH", part: "マイナスイオン発生器・ストリーマ・フィルタ自動おそうじ機構", note: "冷暖房運転は可能" },
+  { code: "CC", part: "湿度センサ", note: "運転は可能" },
+  { code: "CA", part: "加湿吹出口の湿度センサ", note: "運転は可能" },
+  { code: "CH", part: "ガス（ニオイ）センサ", note: "運転は可能" },
+  { code: "P9", part: "加湿ユニットの加湿ファンモータ", note: "運転は可能" },
+  { code: "PA", part: "加湿ユニットのヒーター", note: "運転は可能" },
+  { code: "PH", part: "加湿ユニットの出口温度サーミスタ", note: "運転は可能" },
+  { code: "UA", part: "加湿ホース長の未設定", note: "ホース長の未設定が原因の場合のみ運転可能。室内機と室外機の組合せが異なる場合は停止" },
+];
+
+const otherCodes = [
+  { code: "E1", mean: "プリント基板のマイコンの動作不良" },
+  { code: "E8", mean: "圧縮機の過電流による停止" },
+  { code: "EA", mean: "四路切換弁の不具合による停止" },
+  { code: "F6", mean: "冷房時は高圧の上昇、暖房時は室外熱交換器の温度上昇による停止" },
+  { code: "H9", mean: "外気温度のサーミスタの不具合による停止" },
+  { code: "J6", mean: "室外熱交換器の温度を検知するサーミスタの不具合による停止" },
+  { code: "L3", mean: "圧縮機の停止時に、放熱フィンの温度が高すぎることを検知" },
+  { code: "L4", mean: "圧縮機の運転中に、放熱フィンの温度が高すぎることを検知して停止" },
+  { code: "P4", mean: "放熱フィンの温度を検知するサーミスタの不具合による停止" },
+  { code: "U3", mean: "チェック運転の未完了、または室内機と室外機の組合せ間違い" },
+  { code: "U5", mean: "室内機とワイヤードリモコンの通信不具合による停止" },
+  { code: "UH", mean: "室内機と室外機の組合せの相違、または連絡電線の不一致による停止" },
 ];
 
 const faqs = [
   {
     q: "ダイキンエアコンのエラーコードはどのように確認できますか？",
-    a: "機種によって、リモコンの表示部にコードが表示されるタイプと、リモコン操作で故障診断(コード確認)を行うタイプがあります。確認手順は機種ごとに異なるため、お使いの機種の取扱説明書をご確認ください。確認したコードは、ダイキン公式の「エラーコード検索」(daikincc.com/errorcode/)に入力すると、公式の内容説明と想定要因を調べられます。本記事の早見表は、この公式データベースにおける家庭用ルームエアコンの公表内容にもとづいています。",
+    a: "運転ランプが点滅しているときに、リモコンをエアコンに向けて［取消］または［終了/取消］ボタンを5秒長押しすると表示されるタイプがあります（ダイキン公式FAQ・2026年12月23日確認）。リモコンによって手順が異なるため、本ページの「エラーコードの表示方法」または取扱説明書をご確認ください。確認したコードは、ダイキン公式の「エラーコード検索」(daikincc.com/errorcode/)に入力すると、公式の内容説明と想定要因を調べられます。本記事の早見表は、この公式データベースにおける家庭用ルームエアコンの公表内容にもとづいています。",
   },
   {
     q: "U4エラーは自分で直すことができますか？",
@@ -68,7 +99,7 @@ export default function ErrorCodeDaikinPage() {
         ]}
       />
 
-      <article className="bg-white">
+      <article className="bg-white break-words">
         <header className="max-w-3xl mx-auto px-5 pt-10 pb-6">
           <p className="text-sm font-semibold tracking-widest text-sky-700 mb-3">症状別ガイド</p>
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
@@ -79,7 +110,7 @@ export default function ErrorCodeDaikinPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-03">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-23">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -87,7 +118,8 @@ export default function ErrorCodeDaikinPage() {
           <p className="text-[1.05rem] leading-8 text-slate-700">
             ダイキンのルームエアコンは、不具合時にリモコン表示や運転ランプの点滅で<strong className="font-semibold text-slate-900">エラーコード</strong>を知らせます。
             インターネット上の解説には業務用エアコン向けの情報が含まれる場合があるため、本記事では<strong className="font-semibold text-slate-900">ダイキン公式のエラーコード検索（家庭用ルームエアコン・2000年モデル以降対応）の公表データ</strong>にもとづき、
-            主要16コードの意味・想定要因・ご自身で安全に確認できる範囲をご説明します（2026年10月25日確認）。
+            主要21コードの意味・想定要因・ご自身で安全に確認できる範囲と、そのほかの18コードの意味をご説明します（2026年12月23日確認）。
+            コードを表示する手順は<a href="#how" className="text-sky-600 underline underline-offset-2">リモコンのタイプ別の表示方法</a>をご覧ください。
           </p>
           <div className="mt-5 rounded-2xl border border-rose-200 bg-rose-50/70 p-5">
             <p className="font-bold text-rose-800 mb-1">ブレーカーが落ちる場合の公式の注意事項</p>
@@ -126,9 +158,95 @@ export default function ErrorCodeDaikinPage() {
               </table>
             </div>
             <p className="mt-2 text-xs leading-6 text-slate-400">
-              ※出典: ダイキン公式「エラーコード検索」(daikincc.com/errorcode/・2026年10月25日確認)。対応機種は2000年モデル以降のルームエアコン(マルチタイプを除く)で、機種により内容が若干異なる場合があると公式に注記されています。
-              修理目安は、ダイキン公式FAQ「運転ランプが点滅する・エラーコードが表示される（修理金額）」の金額です（出張料・技術料（点検費含む）・部品代を含む、保証期間終了後の目安。2026年11月18日確認）。E5・E6・F3・H6・L5・U0で冷媒系統の部品交換が必要になる場合は、約15万〜20万円程度の高額な修理となることもあると公式に記載されています。H0・U2は公式FAQに目安の掲載がありません。分解を伴う確認・修理は公式が注意を促しているため、当サイトでも推奨しておりません。
+              ※出典: ダイキン公式「エラーコード検索」(daikincc.com/errorcode/・2026年12月23日確認)。対応機種は2000年モデル以降のルームエアコン(マルチタイプを除く)で、機種により内容が若干異なる場合があると公式に注記されています。
+              修理目安は、ダイキン公式FAQ「運転ランプが点滅する・エラーコードが表示される（修理金額）」の金額です（出張料・技術料（点検費含む）・部品代を含む、保証期間終了後の目安。2026年12月23日確認）。E5・E6・F3・H6・H8・L5・U0で冷媒系統の部品交換が必要になる場合は、約15万〜20万円程度の高額な修理となることもあると公式に記載されています。H0・U2は公式FAQに目安の掲載がありません。分解を伴う確認・修理は公式が注意を促しているため、当サイトでも推奨しておりません。
             </p>
+          </section>
+
+          <section id="how" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">エラーコードの表示方法（リモコンのタイプ別）</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-4">
+              操作の前に、<strong className="font-semibold text-slate-900">運転ランプが「点滅」していること</strong>を確認します。ダイキン公式は、点灯中はエラーが確定していないため正しく診断できないと案内しています。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[620px]">
+                <thead>
+                  <tr>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">リモコンのタイプ</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">操作</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">読み取るコード</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">［取消］または［終了/取消］の長押しで表示されるタイプ</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">リモコンをエアコンに向け、ボタンを5秒長押し</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">「ピー」と連続音がして表示されたコード</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">［取消］の長押しで「00」と表示されるタイプ</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">［取消］を5秒長押しした後、短く繰り返し押す</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">「ピー」と連続音がしたときのコード（「ピッ」「ピピッ」は未確定）</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">背面に［送信］ボタンがあるタイプ</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">背面カバーを外し、［送信］を5秒長押しした後、短く繰り返し押す</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">同上</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">買い替え用リモコン（BRC937A6で始まる型式）</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">［メニュー］を5秒長押しし、「故障診断」の表示で［決定］を押す</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-6">「ピー」と連続音がして表示されたコード</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-400">
+              ※出典: ダイキン公式FAQ「エラーコードの確認方法（ルームエアコン）」(2026年12月23日確認)をもとに当サイトが整理しました。ボタンの位置や表示はリモコンにより異なります。
+            </p>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              運転ランプが点滅しているのに「00」と表示される場合について、公式は「エアコンが検知できない不具合で停止しています」と説明し、運転を停止して電源プラグを抜き、約1分後に電源を入れて再運転する方法を案内しています。改善しない場合は、点検をご依頼ください。
+            </p>
+          </section>
+
+          <section id="runnable" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">表示されても運転できるコード</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-4">
+              公式データベースの家庭用47コード（正常を示す「00」を除く）を当サイトが確認したところ、「運転は可能」と記載されているのは次の8コードでした。加湿・センサーなどの付加機能に関するもので、冷暖房が使える場合も、症状が続くときは点検をご検討ください。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[560px]">
+                <thead>
+                  <tr>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">コード</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">不具合の箇所</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">公式の記載</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {runnableCodes.map((c) => (
+                    <tr key={c.code}>
+                      <td className="border border-slate-300 px-3 py-2 font-bold text-sky-700 whitespace-nowrap">{c.code}</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6">{c.part}</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6">{c.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="other" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">そのほかのエラーコードの意味</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-4">
+              次の12コードは、公式FAQに修理金額の目安の掲載がありません。公式は、原因が多岐にわたるため目安金額を案内できず、点検が必要と説明しています。
+            </p>
+            <ul className="space-y-2 text-sm leading-7 text-slate-700">
+              {otherCodes.map((c) => (
+                <li key={c.code}><strong className="font-bold text-sky-700">{c.code}</strong>：{c.mean}</li>
+              ))}
+            </ul>
+            <p className="mt-2 text-xs leading-6 text-slate-400">※出典: ダイキン公式「エラーコード検索」(2026年12月23日確認)。内容は当サイトが要約しました。</p>
           </section>
 
           <section id="often" className="scroll-mt-24">
@@ -225,8 +343,10 @@ export default function ErrorCodeDaikinPage() {
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">出典・注記</h2>
             <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-sm leading-7 text-slate-600">
               <ul className="space-y-1">
-                <li>・ダイキン公式「エラーコード検索」(daikincc.com/errorcode/)の家庭用ルームエアコン公表データ(2026年10月25日確認)</li>
-                <li>・ダイキン公式FAQ「運転ランプが点滅する・エラーコードが表示される（修理金額）」「出張(引取)点検費のご案内」(2026年11月18日確認)</li>
+                <li>・ダイキン公式「エラーコード検索」(daikincc.com/errorcode/)の家庭用ルームエアコン公表データ(2026年12月23日確認)</li>
+                <li>・ダイキン公式FAQ「運転ランプが点滅する・エラーコードが表示される（修理金額）」(daikincc.com/faq/customer/web/knowledge2732.html・2026年12月23日確認)</li>
+                <li>・ダイキン公式FAQ「エラーコードの確認方法（ルームエアコン）」(daikincc.com/faq/customer/web/knowledge2837.html・2026年12月23日確認)</li>
+                <li>・ダイキン公式FAQ「出張(引取)点検費のご案内」(2026年11月18日確認)</li>
                 <li>・ダイキン公式FAQ「霜取り運転とは」(daikincc.com/faq/customer/web/knowledge2841.html・2026年12月3日確認)</li>
                 <li>・修理費用の目安額：当サイトの各費用ガイドの調査値（確認日は各ページに明記）</li>
                 
