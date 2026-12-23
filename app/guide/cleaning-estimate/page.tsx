@@ -68,7 +68,7 @@ const companies = [
     name: "くらしのマーケット",
     estimate: "出店店舗ごとに料金・条件が異なる",
     extra: "店舗ごとに確認が必要",
-    cancel: "作業が原因の対人・対物事故を補償する制度あり（作業後に作業を加えた物そのものが壊れた場合は対象外）",
+    cancel: "損害賠償補償制度は2026年12月31日午後4時で終了（12月23日確認）。以降は店舗ごとの保険を確認",
   },
 ];
 
@@ -212,6 +212,7 @@ export default function CleaningEstimatePage() {
               <li>パナソニック「エアコンクリーニング」https://panasonic.jp/membership/cleaning/aircon.html</li>
               <li>パルシステム「エアコンクリーニング」https://www.pal-system.co.jp/house-and-life/aircon-cleaning/</li>
               <li>くらしのマーケット「損害賠償補償制度」https://curama.jp/guarantee/</li>
+              <li>くらしのマーケット「損害賠償補償制度」終了のお知らせ（2026年12月17日付・2026年12月23日確認）https://faq.curama.jp/docs/user/trouble-and-compensation/compensation-policy-end</li>
               <li>国民生活センター「ハウスクリーニングのトラブルにご注意」（2025年2月28日）https://www.kokusen.go.jp/news/data/n-20250228_1.html</li>
             </ul>
           </section>

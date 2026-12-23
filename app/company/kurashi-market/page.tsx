@@ -6,13 +6,13 @@ import SiteShot from "@/app/components/SiteShot";
 
 export const metadata: Metadata = {
   title:
-    "くらしのマーケットのエアコン修理の評判｜料金・口コミ・仕組みの調査結果【2026年10月】",
+    "くらしのマーケットのエアコン修理の口コミ・評判｜料金相場と、12月31日で終了する補償制度【2026年12月】",
   description:
-    "くらしのマーケット（運営：みんなのマーケット株式会社）のエアコン修理の評判・料金・仕組みを公式ページで確認しました（2026年10月24日）。出店者（個人事業主を含む）が施工し料金も設定するマーケットプレイス型で、利用者の手数料は無料です。損害賠償補償の条件や、許認可が出店者ごとに異なる点もご説明します。",
+    "くらしのマーケットのエアコン修理の口コミ・料金を公式ページで確認しました（2026年12月23日）。相場はガス漏れ15,000〜19,500円、水漏れ15,000〜20,000円です。12月31日午後4時で終了する損害賠償補償制度の注意点もご説明します。",
   alternates: { canonical: "/company/kurashi-market" },
 };
 
-const UPDATED = "2026年10月24日";
+const UPDATED = "2026年12月23日";
 
 const toc = [
   { id: "summary", label: "くらしのマーケットとは" },
@@ -21,6 +21,7 @@ const toc = [
   { id: "bad", label: "制限条件・利用前の注意点" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
+  { id: "guarantee-end", label: "損害賠償補償制度の終了" },
   { id: "price", label: "料金の仕組み" },
   { id: "flow", label: "依頼から作業完了までの流れ" },
   { id: "faq", label: "よくある質問" },
@@ -30,7 +31,7 @@ const toc = [
 const faqs = [
   {
     q: "くらしのマーケットはエアコン修理にも対応していますか？",
-    a: "はい。公式サイトにエアコン修理カテゴリがあり、料金と口コミで出店者を比較して予約できます（2026年10月24日確認）。ただし実際に施工するのは各出店者で、修理対応の可否や範囲は出店者ごとに異なります。冷えない・効かないなどはメーカー修理が適する場合もあるため、依頼前に各店舗のサービス内容をご確認ください。",
+    a: "はい。公式サイトにエアコン修理カテゴリがあり、料金と口コミで出店者を比較して予約できます（2026年12月23日確認）。ただし実際に施工するのは各出店者で、修理対応の可否や範囲は出店者ごとに異なります。冷えない・効かないなどはメーカー修理が適する場合もあるため、依頼前に各店舗のサービス内容をご確認ください。",
   },
   {
     q: "利用に手数料はかかりますか？",
@@ -38,7 +39,7 @@ const faqs = [
   },
   {
     q: "エアコン修理の料金の目安を教えてください。",
-    a: "くらしのマーケットとしての料金の目安や平均の掲載はなく、料金は出店者ごとに異なります。2026年10月24日に公式のエアコン修理カテゴリを確認した時点では411件が掲載され、標準の並び順の1ページ目（50件）には10,000〜24,200円の出品が掲載されていました（追加料金が発生する場合あり）。実額は出店者が設定するため、複数の出店者を比較し、追加料金の条件を予約前にメッセージでご確認ください。",
+    a: "公式ページには、全国の相場としてガス漏れが1台15,000〜19,500円、水漏れが1台15,000〜20,000円（税込・2026年12月23日時点）と掲載されています。当サイトが同日に一覧の1ページ目50件を集計したところ、掲載価格は11,000〜24,000円で、中央値は18,000円でした（全398件中・追加料金が発生する場合あり）。実額は出店者が設定するため、複数の出店者を比較し、追加料金の条件を予約前にメッセージでご確認ください。",
   },
   {
     q: "施工する人の資格や品質は保証されますか？",
@@ -46,7 +47,7 @@ const faqs = [
   },
   {
     q: "作業でトラブルが発生した場合の補償はありますか？",
-    a: "「損害賠償補償制度」があり、くらしのマーケット経由の予約で出店者が起こした対人・対物事故（作業中・作業後・預け物の保管中）を最高1億円まで補償します（火災は1事故500万円限度・引受は三井住友海上火災保険）。保険料は不要で全予約が対象です。ただし作業自体の不出来（直らない・きれいにならない等）や、出店者と連絡がつかない場合は対象外です（2026年10月24日確認）。",
+    a: "くらしのマーケットの「損害賠償補償制度」は、2026年12月31日午後4時で終了すると公式に告知されています（2026年12月17日付のお知らせ・12月23日確認）。対象になり得るのは、終了時刻までに起き、同じ時刻までに店舗から運営会社へ事故の届出があった事故だけです。12月中に予約しても、1月以降に受ける作業は対象外です。店舗が独自に保険へ加入している場合もあるため、予約前にメッセージで加入の有無と補償の内容をご確認ください。",
   },
   {
     q: "予約は取りやすいですか？",
@@ -58,9 +59,9 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "くらしのマーケットのエアコン修理の評判｜料金・口コミ・仕組みの調査結果【2026年10月】",
+    "くらしのマーケットのエアコン修理の口コミ・評判｜料金相場と、12月31日で終了する補償制度【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-24",
+  dateModified: "2026-12-23",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -117,14 +118,14 @@ export default function Page() {
             エアコン修理業者レビュー
           </p>
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
-            くらしのマーケットのエアコン修理の評判
+            くらしのマーケットのエアコン修理の口コミ・評判
             <br className="hidden md:block" />
-            料金・口コミ・仕組みの調査結果【2026年10月】
+            料金相場と補償制度の終了【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-10-24">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-23">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -137,17 +138,18 @@ export default function Page() {
             エアコンの不調で業者を探す際、料金や評判がわからず判断に迷われる方は少なくありません。
             本記事では、口コミと料金で業者を比較して予約できるマーケットプレイス型サービス
             <strong className="font-semibold text-slate-900">くらしのマーケット</strong>
-            のエアコン修理について、当サイトが公式ページを直接確認した内容（2026年10月24日確認）をもとに、料金の仕組み・口コミの傾向・依頼前に確認すべき点を、良い点と注意すべき点の両面から中立的な立場でまとめています。
+            のエアコン修理について、当サイトが公式ページを直接確認した内容（2026年12月23日確認）をもとに、料金の仕組み・口コミの傾向・依頼前に確認すべき点を、良い点と注意すべき点の両面から中立的な立場でまとめています。
           </p>
 
           <div className="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-6">
             <p className="font-bold text-slate-900 mb-3">本記事の要点</p>
             <ul className="space-y-2 text-[0.95rem] leading-7 text-slate-700">
               <li>・運営は<strong>みんなのマーケット株式会社</strong>。自社で施工せず、<strong>出店者（個人事業主を含む）が直接サービスを提供し、料金も出店者が設定する</strong>マーケットプレイス型です</li>
-              <li>・<strong>利用者がくらしのマーケットに支払う手数料は無料です</strong>。エアコン修理の料金は出店者ごとに異なり、プラットフォームとしての目安の掲載はありません（2026年10月24日・公式確認）</li>
+              <li>・<strong>利用者がくらしのマーケットに支払う手数料は無料です</strong>。公式に掲載されている全国の相場は、<strong>ガス漏れ15,000〜19,500円、水漏れ15,000〜20,000円</strong>（1台・税込。2026年12月23日時点）です</li>
+              <li>・<strong>損害賠償補償制度は2026年12月31日午後4時で終了します</strong>。12月中の予約でも、1月以降に受ける作業は対象外です（<a href="#guarantee-end" className="text-sky-700 underline underline-offset-2">詳細</a>）</li>
               <li>・<strong>技術・品質・許認可は出店者ごとに異なり、プラットフォームが一律保証するものではありません</strong>。口コミ件数・資格表示を確認し、追加料金の条件は予約前にメッセージでご確認ください</li>
             </ul>
-            <p className="mt-3 text-xs text-slate-400">※2026年10月24日にくらしのマーケット公式ページ・運営会社サイトで確認した内容です（出店者側の手数料は2026年7月12日の確認）。</p>
+            <p className="mt-3 text-xs text-slate-400">※2026年12月23日にくらしのマーケット公式ページで確認した内容です（運営会社の情報は2026年10月24日、出店者側の手数料は2026年7月12日の確認）。</p>
           </div>
         </div>
 
@@ -196,7 +198,7 @@ export default function Page() {
                     ["許認可の扱い", "運営会社はプラットフォーム事業者で、公式会社概要に建設業許可・電気工事業登録等の記載はなし。実際に施工する各出店者の許認可・資格は出店者ごとに異なり、プラットフォーム側では一律に保証されません（2026年7月12日確認）"],
                     ["エアコン関連", "修理・クリーニング・取り付け・取り外し等（修理対応の可否は出店者により異なる）"],
                     ["利用者の手数料", "無料（くらしのマーケットへの手数料はなく、出店者提示の料金のみ支払う）"],
-                    ["補償", "損害賠償補償制度（最高1億円・保険料無料・全予約対象／作業自体の不出来等は対象外。詳細は料金の仕組み欄）"],
+                    ["補償", "損害賠償補償制度は2026年12月31日午後4時で終了（公式告知）。以降は店舗ごとの保険・補償を確認"],
                   ].map(([k, v], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <th className="text-left align-top font-semibold text-slate-600 w-1/3 px-4 py-3 border-b border-slate-100">{k}</th>
@@ -206,36 +208,38 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 text-xs text-slate-400">出典：みんなのマーケット株式会社 公式会社概要（minma.jp）、くらしのマーケット 公式サイト（curama.jp）。2026年10月24日確認。出店者数や対応内容は変更される場合があります。</p>
+            <p className="mt-3 text-xs text-slate-400">出典：みんなのマーケット株式会社 公式会社概要（minma.jp・2026年10月24日確認）、くらしのマーケット 公式サイト（curama.jp・補償は2026年12月23日確認）。出店者数や対応内容は変更される場合があります。</p>
           </section>
 
           <section id="good" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判の傾向</h2>
             <p className="leading-8 text-slate-700 mb-6">
-              当サイトの方針として、口コミ本文の転載・創作は行わず、公式サイトのレビューやレビュー紹介サイト等で確認できた<strong className="font-semibold">傾向の要約</strong>のみを掲載しています（2026年7月調査）。くらしのマーケットの口コミは、実際に作業を完了した利用者だけが投稿できる仕組みです。
+              公式のエアコン修理カテゴリでは、口コミの平均点が4.84、累計口コミ数が19,866件と表示されています（公式の「2026年12月時点」の表示・12月23日確認）。当サイトでは口コミ本文の転載・創作は行わず、公式の一覧1ページ目（50件の出品）に表示されていた口コミのうち、エアコン修理に関する69件の内容を集計しました。
             </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
-                <h3 className="font-bold text-sky-800 mb-3">好意的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・事前に費用を提示してくれた、追加料金なしで対応してくれたという評価</li>
-                  <li>・症状を丁寧に診てくれた、説明・養生が丁寧だったという声</li>
-                  <li>・料金と口コミを比較して自分で選べる点への評価</li>
-                </ul>
-              </div>
-              <div className="rounded-2xl border border-orange-100 bg-orange-50/50 p-6">
-                <h3 className="font-bold text-orange-800 mb-3">否定的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・出店者によって技術・品質・対応にばらつきがあるという指摘</li>
-                  <li>・繁忙期は人気の出店者ほど予約が取りにくいという声</li>
-                  <li>・修理ではなくクリーニング・設置が中心の出店者もいるという指摘</li>
-                </ul>
-              </div>
+            <div className="overflow-hidden rounded-2xl border border-slate-200">
+              <table className="w-full text-[0.95rem]">
+                <tbody>
+                  {[
+                    ["対応の丁寧さに触れた口コミ", "45件（69件中）"],
+                    ["原因や作業の説明に触れた口コミ", "36件"],
+                    ["当日対応や早さに触れた口コミ", "22件"],
+                    ["ガス漏れ・ガス補充に触れた口コミ", "22件"],
+                    ["水漏れに触れた口コミ", "12件"],
+                    ["料金・費用に触れた口コミ", "10件"],
+                  ].map(([k, v], i) => (
+                    <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      <th className="text-left align-top font-semibold text-slate-600 w-2/3 px-4 py-3 border-b border-slate-100">{k}</th>
+                      <td className="text-slate-700 px-4 py-3 border-b border-slate-100">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
-            <p className="mt-4 text-xs text-slate-400">※出典：<a href="https://curama.jp/aircon-repair/" target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2">くらしのマーケット公式エアコン修理カテゴリ</a>（2026年11月4日取得・「2026年11月時点」の表示で累計口コミ19,320件・平均点4.84）、<a href="https://minhyo.jp/curama" target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2">みん評「くらしのマーケットの口コミ・評判」</a>（平均3.34・621件（カテゴリ平均2.88）・2026年11月4日取得。エアコン以外の依頼を含むサービス全体の件数です）、およびその他の口コミ紹介サイト等で公開されている内容の傾向を当サイトで整理したものです。個別の体験を保証するものではありません。作業を行うのは各出店者のため、品質は担当出店者により差が出る点は構造的な特徴です。</p>
-            <p className="mt-4 leading-8 text-slate-700">
-              否定的な傾向は、いずれも出店者ごとの品質の差に関するものです。マーケットプレイス型のサービスのため、<strong className="font-semibold">口コミ件数・内容・資格表示を確認し、作業範囲や追加料金の条件を予約前にメッセージで確認する</strong>ことで、トラブルの多くは防ぐことができます。
+            <p className="mt-3 text-sm leading-7 text-slate-600">集計方法：「丁寧」「説明・教えて」などの語を含む口コミの件数です（1件を複数の項目に数えています）。一覧に表示される口コミは各店舗の口コミの一部で、69件はいずれも★5つでした。利用者全体の評価の傾向を示すものではありません。</p>
+            <p className="mt-5 leading-8 text-slate-700">
+              第三者の口コミサイト「みん評」では、平均3.34・621件です（カテゴリ平均2.88。2026年11月4日取得。エアコン以外の依頼を含むサービス全体の件数です）。公式の平均点とは差があるため、点数だけで判断せず、<strong className="font-semibold">依頼したい店舗の「エアコン修理」の口コミ件数と内容</strong>をご確認ください。一覧1ページ目の50件でも、エアコン修理の口コミは1件から1,204件まで差がありました（中央値80.5件）。
             </p>
+            <p className="mt-4 text-xs text-slate-500">出典：<a href="https://curama.jp/aircon-repair/" target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2">くらしのマーケット公式エアコン修理カテゴリ</a>（2026年12月23日確認・当サイト集計）／<a href="https://minhyo.jp/curama" target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2">みん評「くらしのマーケットの口コミ・評判」</a>（2026年11月4日取得。12月23日は確認できていません）</p>
           </section>
 
           <div className="relative w-full aspect-[16/9] overflow-hidden rounded-2xl ring-1 ring-slate-200">
@@ -247,7 +251,7 @@ export default function Page() {
             <ul className="space-y-3 text-slate-700 leading-7">
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>実際に施工するのは各出店者（個人事業主を含む）です。</strong>技術・品質・対応はプラットフォームが一律に保証するものではなく、出店者ごとに差が出ます。口コミ件数・内容をご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span><strong>許認可・資格の扱いも出店者ごとに異なります。</strong>電気工事は電気工事士の資格が必要な場合があり、冷媒（フロン）を扱う作業には専用の工具と技術が要りますが、これらはプラットフォーム側で一律に担保されるわけではありません。出店者ページや事前のメッセージで有資格者かどうかをご確認ください</span></li>
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>損害賠償補償制度には対象外があります。</strong>補償されるのは出店者が起こした対人・対物事故で、作業自体の不出来（直らない・きれいにならない等）や、出店者と連絡がつかない場合は対象外です（2026年10月24日確認）</span></li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>損害賠償補償制度は2026年12月31日午後4時で終了します。</strong>1月以降に受ける作業は対象外のため、店舗が独自に加入している保険の有無を予約前にご確認ください（2026年12月23日確認）</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>修理対応の可否・範囲は出店者により異なります。</strong>くらしのマーケットはクリーニング・取り付けの出店者も多く、冷えない等の症状はメーカー修理が適する場合もあります</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑤</span><span><strong>繁忙期（真夏・真冬）は予約が取りにくくなります。</strong>予約の多い出店者ほど希望日時が埋まりやすく、早急な訪問が必要な緊急・即日対応には適さない場合があります</span></li>
             </ul>
@@ -263,14 +267,13 @@ export default function Page() {
                   <li>料金が出店者ごとに明示されており、比較できます（利用者の手数料は無料）</li>
                   <li>予約前にメッセージで直接相談できます</li>
                   <li>予約・支払い・やり取りがプラットフォーム上で完結し、記録が残ります</li>
-                  <li>損害賠償補償制度が全予約に適用されます（保険料は無料）</li>
                 </ul>
               </div>
               <div className="rounded-2xl border border-slate-200 bg-white p-6">
                 <h3 className="font-bold text-slate-700 mb-3">デメリット・注意点</h3>
                 <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
                   <li>出店者によって技術・品質・許認可に差が出ることがあります</li>
-                  <li>補償は、作業自体の不出来や連絡不能には及びません</li>
+                  <li>運営会社の損害賠償補償制度は2026年12月31日で終了し、以降の補償は店舗ごとに異なります</li>
                   <li>繁忙期は希望日時の予約が取りにくく、緊急対応に適さない場合があります</li>
                   <li>修理対応の可否は出店者により異なります（クリーニング・設置中心の店も多い）</li>
                 </ul>
@@ -300,17 +303,46 @@ export default function Page() {
             </div>
           </section>
 
+          <section id="guarantee-end" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">損害賠償補償制度の終了（2026年12月31日）</h2>
+            <p className="leading-8 text-slate-700">
+              くらしのマーケットは2026年12月17日付のお知らせで、作業中の事故などを補償する「損害賠償補償制度」を<strong className="font-semibold">2026年12月31日（木）午後4時で終了する</strong>と告知しています。公式の案内をもとに、対象になるかどうかを整理しました。
+            </p>
+            <div className="mt-5 overflow-hidden rounded-2xl border border-slate-200">
+              <table className="w-full text-[0.95rem]">
+                <tbody>
+                  {[
+                    ["終了時刻までに事故が起き、店舗からの届出も済んでいる", "対象になり得る（保険会社の審査で決定）"],
+                    ["終了時刻までに事故が起きたが、店舗からの届出がない", "対象にならない場合がある"],
+                    ["12月の作業による破損に、1月になって気づいた", "対象外"],
+                    ["12月に予約し、1月に作業を受ける", "対象外"],
+                  ].map(([k, v], i) => (
+                    <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      <th className="text-left align-top font-semibold text-slate-600 w-3/5 px-4 py-3 border-b border-slate-100">{k}</th>
+                      <td className="text-slate-700 px-4 py-3 border-b border-slate-100">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-5 leading-8 text-slate-700">
+              年内の作業で破損などに気づいた場合は、すぐに店舗へ連絡し、事故の届出を行うかどうかをご確認ください。届出を行うかは店舗が判断します。これから予約する場合は、<strong className="font-semibold">店舗が独自に加入している保険の有無と補償の内容</strong>をメッセージで確認しておくことをおすすめします。水濡れなどの損害は、ご自身の火災保険・家財保険の対象となる場合があると公式に案内されています。
+            </p>
+            <p className="mt-3 text-xs text-slate-500">出典：<a href="https://faq.curama.jp/docs/user/trouble-and-compensation/compensation-policy-end" target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2">くらしのマーケット「損害賠償補償制度」終了のお知らせ</a>（2026年12月17日付・12月23日確認）</p>
+          </section>
+
           <section id="price" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">料金の仕組み（2026年10月24日 公式確認）</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">料金の仕組み（2026年12月23日 公式確認）</h2>
             <div className="overflow-hidden rounded-2xl border border-slate-200 mb-4">
               <table className="w-full text-[0.95rem]">
                 <tbody>
                   {[
                     ["利用者の手数料", "無料（くらしのマーケットへの手数料はなく、出店者提示の料金のみ）"],
                     ["料金の決まり方", "各出店者が作業料金・出張費を含めて自ら設定（ページ上で事前確認・メッセージ相談可）"],
-                    ["エアコン修理の目安", "プラットフォームとしての目安・平均の掲載なし。公式カテゴリ（411件）の標準の並び順1ページ目（50件）は10,000〜24,200円（2026年10月24日確認）"],
+                    ["公式の全国相場（税込）", "ガス漏れ 1台15,000〜19,500円／水漏れ 1台15,000〜20,000円（2026年12月23日時点の公式表示）"],
+                    ["掲載価格の集計（当サイト）", "一覧1ページ目50件は11,000〜24,000円・中央値18,000円。15,000円未満2件／15,000〜17,999円18件／18,000〜19,999円25件／20,000円以上5件（全398件中・2026年12月23日）"],
                     ["追加料金", "発生する場合あり（症状・出店者により異なる）"],
-                    ["補償", "損害賠償補償制度（最高1億円／火災は1事故500万円・保険料無料・全予約対象。作業自体の不出来や連絡不能は対象外）"],
+                    ["補償", "損害賠償補償制度は2026年12月31日午後4時で終了。以降は店舗ごとの保険・補償を確認"],
                   ].map(([k, v], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <th className="text-left align-top font-semibold text-slate-600 w-1/3 px-4 py-3 border-b border-slate-100">{k}</th>
@@ -321,9 +353,9 @@ export default function Page() {
               </table>
             </div>
             <p className="leading-8 text-slate-700">
-              エアコン修理の料金は<strong className="font-semibold">出店者が設定する方式</strong>で、上記の金額は掲載されている出品の一部を確認したものです（各出店者により異なり、追加料金が発生する場合があります）。複数の出店者を比較し、<strong className="font-semibold">追加料金が発生する条件を予約前にメッセージで確認する</strong>ことをおすすめします。費用の相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>でもご確認いただけます。冷えない・効かないなどの故障の修理は、メーカー修理が適している場合もあるため、症状に応じてお選びください。
+              エアコン修理の料金は<strong className="font-semibold">出店者が設定する方式</strong>で、当サイトの集計は一覧1ページ目の出品だけを対象にしたものです（各出店者により異なり、追加料金が発生する場合があります）。複数の出店者を比較し、<strong className="font-semibold">追加料金が発生する条件を予約前にメッセージで確認する</strong>ことをおすすめします。費用の相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>でもご確認いただけます。冷えない・効かないなどの故障の修理は、メーカー修理が適している場合もあるため、症状に応じてお選びください。
             </p>
-            <p className="mt-3 text-xs text-slate-400">※出典：くらしのマーケット公式エアコン修理カテゴリ（curama.jp）、損害賠償補償制度ページ（curama.jp/guarantee/）。2026年10月24日確認。料金は目安であり、正確な金額は各出店者のページ・見積もりでご確認ください。</p>
+            <p className="mt-3 text-xs text-slate-400">※出典：くらしのマーケット公式エアコン修理カテゴリ（curama.jp）、損害賠償補償制度ページ（curama.jp/guarantee/）。2026年12月23日確認。料金は目安であり、正確な金額は各出店者のページ・見積もりでご確認ください。</p>
           </section>
 
           <CtaBox
@@ -370,7 +402,7 @@ export default function Page() {
           <section id="last" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">まとめ</h2>
             <p className="leading-8 text-slate-700">
-              くらしのマーケットは、みんなのマーケット株式会社が運営する、口コミと料金を比較して出店者を選べるマーケットプレイス型サービスです。利用者の手数料は無料で、実際に利用した人のみが投稿できる口コミを参考に選べる点が強みです。一方で、施工するのは各出店者（個人事業主を含む）のため、技術・品質・許認可は出店者ごとに異なり、プラットフォームが一律に保証するものではありません。損害賠償補償制度も作業自体の不出来や連絡不能には及びません。依頼時は「口コミ件数・資格表示の確認」「追加料金の条件を事前メッセージで確認」「補償の対象範囲の理解」の3点を確認することで、この種のサービスの注意点の多くは事前に解消できます。
+              くらしのマーケットは、みんなのマーケット株式会社が運営する、口コミと料金を比較して出店者を選べるマーケットプレイス型サービスです。利用者の手数料は無料で、実際に利用した人のみが投稿できる口コミを参考に選べる点が強みです。一方で、施工するのは各出店者（個人事業主を含む）のため、技術・品質・許認可は出店者ごとに異なり、プラットフォームが一律に保証するものではありません。損害賠償補償制度も2026年12月31日で終了します。依頼時は「口コミ件数・資格表示の確認」「追加料金の条件を事前メッセージで確認」「店舗が加入している保険の有無の確認」の3点を確認することで、この種のサービスの注意点の多くは事前に解消できます。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               エアコンクリーニングや取り付け、事前に費用を確認してから依頼したい修理には適していますが、急な故障で早急な訪問が必要な場合は、緊急対応に強い業者と比較して選ぶことをおすすめします。

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title:
     "くらしのマーケットでエアコン取り付けを頼む場合｜相場表示・標準工事の範囲・キャンセル料・補償を公式で確認【2026年12月確認】",
   description:
-    "くらしのマーケットのエアコン取り付けについて、公式ページを確認しました。相場の表示は1台13,500円〜17,000円で、配管4m・真空引き・アース接続などが標準工事に含まれます。キャンセル料（5日前まで無料・当日100%）と損害賠償補償の条件、家電量販店の標準工事費との比較も掲載しています。",
+    "くらしのマーケットのエアコン取り付けについて、公式ページを確認しました。相場の表示は1台13,500円〜17,000円で、配管4m・真空引き・アース接続などが標準工事に含まれます。キャンセル料（5日前まで無料・当日100%）と12月31日で終了する損害賠償補償制度、家電量販店の標準工事費との比較も掲載しています。",
   alternates: { canonical: "/guide/kurashi-market-installation/" },
 };
 
@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "工事でトラブルがあった場合の補償はありますか？",
-    a: "くらしのマーケット経由で予約した作業で問題が発生した場合、店舗に対して最高1億円まで補償する損害賠償補償制度があります。ただし年間の補償限度額であり必ず1億円が補償されるものではないこと、作業後に店舗が作業を加えた物そのものが損壊した場合は対象外であること、補償の可否は保険会社の審査で決まることが記載されています（2026年12月1日確認）。",
+    a: "くらしのマーケットの損害賠償補償制度は、2026年12月31日午後4時で終了すると告知されています（2026年12月23日確認）。対象になり得るのは、終了時刻までに起き、同じ時刻までに店舗から運営会社へ届出があった事故だけです。12月に予約した場合でも、1月以降に受ける作業は対象外です。店舗が独自に保険へ加入している場合もあるため、予約前にメッセージで加入の有無と補償の内容をご確認ください。",
   },
   {
     q: "当日や翌日の取り付けを予約できますか？",
@@ -183,8 +183,10 @@ export default function KurashiMarketInstallationPage() {
           </section>
 
           <section id="guarantee" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">損害賠償補償制度の条件</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">損害賠償補償制度の終了と条件</h2>
             <ul className="list-disc pl-6 space-y-2 text-sm leading-7 text-slate-700">
+              <li><strong>この制度は2026年12月31日午後4時で終了します</strong>（2026年12月17日付の公式のお知らせ・12月23日確認）。終了時刻までに起き、同じ時刻までに店舗から届出があった事故だけが対象になり得ます</li>
+              <li><strong>12月に予約しても、1月以降に受ける作業は対象外です</strong>。店舗が独自に加入している保険の有無を、予約前にメッセージでご確認ください</li>
               <li>くらしのマーケット経由で予約した作業で問題が発生した場合、修理費用などを<strong>店舗に対して最高1億円</strong>まで補償する制度です。年間の補償限度額であり、必ず1億円が補償されるものではないと記載されています</li>
               <li>対象は<strong>2025年1月1日以降に発生した事故</strong>で、補償の可否は保険会社（三井住友海上火災保険株式会社）の審査で決まります</li>
               <li>エアコンの配線ミスで作業後に出火した例では、<strong>支払限度額500万円（1事故）</strong>が適用されると例示されています</li>
@@ -225,6 +227,7 @@ export default function KurashiMarketInstallationPage() {
               <li>くらしのマーケット エアコン取り付け https://curama.jp/aircon-install/</li>
               <li>くらしのマーケット キャンセルポリシー https://curama.jp/cancel-policy/announce/</li>
               <li>くらしのマーケット 損害賠償補償制度 https://curama.jp/guarantee/</li>
+              <li>くらしのマーケット「損害賠償補償制度」終了のお知らせ（2026年12月17日付・2026年12月23日確認）https://faq.curama.jp/docs/user/trouble-and-compensation/compensation-policy-end</li>
               <li>くらしのマーケット よくある質問（予約）https://faq.curama.jp/docs/user/reservation/</li>
               <li>くらしのマーケット よくある質問（支払いについて）https://faq.curama.jp/docs/user/payment/</li>
               <li>くらしのマーケット よくある質問（店舗の探し方）https://faq.curama.jp/docs/user/finding-service-providers/</li>
