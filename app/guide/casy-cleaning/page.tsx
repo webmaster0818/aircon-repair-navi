@@ -4,18 +4,28 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "CaSy（カジー）のエアコンクリーニング料金｜標準13,200円・お掃除ロボ付き21,780円と2台目割引・キャンセル料を公式で確認【2026年12月確認】",
+    "CaSy（カジー）のエアコンクリーニングの口コミ・評判｜みん評156件の内訳と料金13,200円〜・補償の条件【2026年12月確認】",
   description:
-    "CaSy（カジー）のエアコンクリーニング料金（標準13,200円・お掃除ロボ付き21,780円・天井埋め込み29,700円）、2台目以降の割引、オプション、対象外の機種、キャンセル料、補償の条件を公式ページで確認して整理しました。",
+    "CaSy（カジー）の口コミ・評判を、公式の声10件・みん評156件・オリコン9件で確認しました。エアコンクリーニングの料金（標準13,200円・お掃除ロボ付き21,780円）、対象外の機種、キャンセル料、補償の条件も掲載しています。",
   alternates: { canonical: "/guide/casy-cleaning/" },
 };
 
-const UPDATED = "2026年12月5日";
+const UPDATED = "2026年12月24日";
+
+const reviewSources = [
+  { name: "CaSy公式（エアコンクリーニングのページ）", count: "10件（星5が8件・星4が2件）", aircon: "10件すべて。ニオイ・風量の改善、作業の丁寧さ" },
+  { name: "みん評", count: "156件・総合評価3.16（カテゴリ平均2.85）", aircon: "2件。作業後の不具合の相談に関する投稿が1件" },
+  { name: "オリコン（ハウスクリーニング）", count: "コメント9件（良い点5件・気になる点4件）", aircon: "エアコンに限った内容の記載なし" },
+];
 
 const faqs = [
   {
+    q: "CaSyのエアコンクリーニングの評判はどうですか？",
+    a: "CaSy公式のエアコンクリーニングのページには10件の声があり、ニオイや風量の改善、作業の丁寧さに触れたものが中心です。みん評は156件で総合評価3.16ですが、大半は家事代行に関する投稿で、エアコンに触れた投稿は2件でした（2026年12月24日に当サイトが全件を確認）。",
+  },
+  {
     q: "CaSyのエアコンクリーニングはいくらですか？",
-    a: "CaSy公式の料金（税込・2026年12月5日確認）は、標準タイプ13,200円、お掃除ロボ付きタイプ21,780円、天井埋め込みタイプ29,700円です。いずれも2台目以降は1台あたり2,200円引きと案内されています。",
+    a: "CaSy公式の料金（税込・2026年12月24日確認）は、標準タイプ13,200円、お掃除ロボ付きタイプ21,780円、天井埋め込みタイプ29,700円です。いずれも2台目以降は1台あたり2,200円引きと案内されています。",
   },
   {
     q: "汚れがひどいと料金が上がりますか？",
@@ -23,7 +33,7 @@ const faqs = [
   },
   {
     q: "キャンセル料はいつからかかりますか？",
-    a: "サービス前々日の18時までのキャンセルは無料です。前々日の18時以降のキャンセルおよび日程変更は、利用金額の全額負担になります。開始予定時刻から30分連絡が取れない場合も全額負担のキャンセル扱いと記載されています（2026年12月5日確認）。",
+    a: "サービス前々日の18時までのキャンセルは無料です。前々日の18時以降のキャンセルおよび日程変更は、利用金額の全額負担になります。開始予定時刻から30分連絡が取れない場合も全額負担のキャンセル扱いと記載されています（2026年12月24日確認）。",
   },
   {
     q: "依頼できないエアコンはありますか？",
@@ -71,7 +81,7 @@ export default function CasyCleaningPage() {
       <Breadcrumb
         items={[
           { name: "ガイド", href: "/guide/casy-cleaning/" },
-          { name: "CaSy（カジー）のエアコンクリーニング料金", href: "/guide/casy-cleaning/" },
+          { name: "CaSy（カジー）の口コミ・評判と料金", href: "/guide/casy-cleaning/" },
         ]}
       />
 
@@ -79,36 +89,121 @@ export default function CasyCleaningPage() {
         <header className="max-w-3xl mx-auto px-5 pt-10 pb-6">
           <p className="text-sm font-semibold tracking-widest text-sky-700 mb-3">クリーニングガイド</p>
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
-            CaSy（カジー）のエアコンクリーニング料金
+            CaSy（カジー）のエアコンクリーニングの口コミ・評判
             <br className="hidden md:block" />
-            2台目割引・対象外の機種・キャンセル料の確認事項
+            料金・対象外の機種・補償の条件
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-05">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-24">最終更新：{UPDATED}</time>
           </div>
         </header>
 
         <div className="max-w-3xl mx-auto px-5 pt-4">
           <p className="text-[1.05rem] leading-8 text-slate-700">
             CaSy（カジー）は家事代行サービスの事業者で、ハウスクリーニングのメニューとしてエアコンクリーニングを案内しています。料金は<strong className="font-semibold text-slate-900">標準タイプ13,200円、お掃除ロボ付きタイプ21,780円（税込）</strong>で、2台目以降は1台あたり2,200円引きです。
-            当サイトでは{UPDATED}にCaSyの公式ページ（サービス案内・よくある質問・利用規約）を確認し、料金・オプション・対象外の機種・キャンセル料・補償の条件を整理しました。あわせて、同じ日に確認したパルシステム・パナソニック・ダスキンの公式料金と比較しています。
+            口コミは掲載先で傾向が分かれます。公式サイトの10件はニオイや風量の改善に触れた声が中心で、みん評の156件（総合評価3.16）は大半が家事代行に関する投稿です。
+            当サイトでは{UPDATED}に口コミの掲載先3か所とCaSyの公式ページ（サービス案内・よくある質問・利用規約）を確認し、評判の傾向・料金・対象外の機種・キャンセル料・補償の条件を整理しました。
           </p>
           <div className="mt-5 rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
             <p className="font-bold text-sky-900 mb-2">要点（{UPDATED}確認）</p>
             <ul className="text-sm leading-7 text-slate-700 list-disc pl-5 space-y-1">
+              <li>エアコンの口コミ：公式10件はニオイ・風量の改善と丁寧さ。みん評では156件中2件のみ</li>
               <li>標準13,200円・お掃除ロボ付き21,780円・天井埋め込み29,700円</li>
               <li>2台目以降は1台あたり2,200円引き</li>
               <li>汚れ具合による料金の変動はなし（公式FAQ）</li>
               <li>床置き・窓用・業務用・シャープAirestシリーズは対象外</li>
               <li>前々日18時以降のキャンセル・日程変更は全額負担</li>
+              <li>故障や傷の報告は作業日より7日以内</li>
               <li>支払いはクレジットカードのみ。提供エリアは離島・一部地域を除く全国</li>
             </ul>
           </div>
         </div>
 
         <div className="max-w-3xl mx-auto px-5 mt-12 space-y-14">
+          <section id="reviews" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">CaSyの口コミ・評判（掲載先ごとの件数と傾向）</h2>
+            <p className="text-sm leading-7 text-slate-700">
+              当サイトでは{UPDATED}に、CaSy公式のエアコンクリーニングのページ、みん評、オリコン顧客満足度ランキングの3か所を確認しました。<strong className="font-semibold text-slate-900">掲載先によって評価は大きく異なり、みん評の156件は大半が家事代行（掃除代行など）に関する投稿</strong>です。エアコンクリーニングの評判として読む場合は、対象のサービスを分けてご確認ください。
+            </p>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[640px]">
+                <thead>
+                  <tr>
+                    <th className={th}>掲載先</th>
+                    <th className={th}>件数・評価の表示</th>
+                    <th className={th}>エアコンクリーニングに関する声</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {reviewSources.map((r) => (
+                    <tr key={r.name}>
+                      <td className={`${td} font-semibold`}>{r.name}</td>
+                      <td className={td}>{r.count}</td>
+                      <td className={td}>{r.aircon}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-400">出典：各掲載ページ（{UPDATED}確認）。件数と内訳は、当サイトが掲載ページを全件確認して数えたものです。口コミの本文は転載せず、傾向のみを記載しています。</p>
+
+            <h3 className="mt-8 text-lg font-bold text-slate-900">公式サイトの声：ニオイと風量の改善に触れたものが中心</h3>
+            <p className="mt-2 text-sm leading-7 text-slate-700">
+              CaSy公式のエアコンクリーニングのページには、2023年11月から2025年6月までの利用者の声が10件掲載されています。ニオイが気にならなくなったという声が4件、作業や対応の丁寧さに触れた声が5件、効きや風量の変化に触れた声が3件でした（重複あり）。
+              事業者が自社サイトに掲載している声のため、低い評価は含まれていません。
+            </p>
+
+            <h3 className="mt-8 text-lg font-bold text-slate-900">みん評156件の内訳：エアコンに触れた投稿は2件</h3>
+            <div className="mt-3 overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[420px]">
+                <thead>
+                  <tr>
+                    <th className={th}>評価</th>
+                    <th className={th}>星5</th>
+                    <th className={th}>星4</th>
+                    <th className={th}>星3</th>
+                    <th className={th}>星2</th>
+                    <th className={th}>星1</th>
+                    <th className={th}>評価なし</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className={`${td} font-semibold`}>件数</td>
+                    <td className={td}>10件</td>
+                    <td className={td}>5件</td>
+                    <td className={td}>7件</td>
+                    <td className={td}>12件</td>
+                    <td className={td}>118件</td>
+                    <td className={td}>4件</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-400">出典：みん評「CaSy/カジー」の全16ページを当サイトが集計（{UPDATED}確認）。みん評が表示している総合評価は3.16で、上の件数の単純平均とは一致しません。</p>
+            <ul className="mt-4 text-sm leading-7 text-slate-700 list-disc pl-5 space-y-2">
+              <li><strong>投稿の対象</strong>：掃除代行に関する投稿が中心で、CaSyで働いた方の投稿も含まれています。みん評は、サイトの性質上、厳しい声が多くなると説明しています。</li>
+              <li><strong>エアコンに触れた投稿（2件）</strong>：1件は2026年7月の投稿で、5月末のクリーニング後、7月に初めて運転したところ異音がしたため相談したものの、契約上対応できないと回答があったという内容です。もう1件は2025年10月の投稿で、エアコンのクリーニングも依頼していたと書かれていますが、主な内容は掃除代行の運営対応です。</li>
+              <li><strong>予約の取り消し</strong>：前日または当日に、CaSy側の都合で訪問が取り消されたという投稿が8件ありました。いずれも家事代行に関する投稿です。公式ページでは、キャストの急な体調不良などで実施できなかった場合は利用金額の全額を返金すると案内しています。</li>
+            </ul>
+
+            <h3 className="mt-8 text-lg font-bold text-slate-900">オリコンの利用者の声：丁寧さを評価、料金と作業範囲に要望</h3>
+            <p className="mt-2 text-sm leading-7 text-slate-700">
+              オリコン顧客満足度ランキングのハウスクリーニング部門には、CaSyを選んだ利用者の声が9件掲載されています。良い点は5件で、仕上がりの丁寧さや予約の取りやすさが挙げられています。気になる点は4件で、割引への要望、つまりの除去が対応外だったこと、汚れが完全には落ちなかったことなどです。エアコンに限った内容ではありません。
+            </p>
+
+            <div className="mt-8 rounded-2xl border border-amber-200 bg-amber-50/70 p-5">
+              <h3 className="font-bold text-slate-900 mb-2">口コミと公式の規定からわかる、依頼後の確認事項</h3>
+              <ul className="text-sm leading-7 text-slate-700 list-disc pl-5 space-y-1">
+                <li><strong>作業が終わったら、その場で運転を確認する</strong>：公式のよくある質問では、故障や傷は作業日より7日以内に施工業者へ報告するよう案内しています。春や秋に依頼した場合も、使う季節を待たずに冷房・暖房・運転の切り替えをお試しください</li>
+                <li><strong>作業前の状態を記録しておく</strong>：作業前に運転音や表示ランプの様子を動画で残しておくと、作業後の変化を説明しやすくなります（当サイトからのご提案です）</li>
+                <li><strong>製造年を確認する</strong>：製造から9年以上経過したエアコンは、不具合の補償の対象外です</li>
+              </ul>
+            </div>
+          </section>
+
           <section id="price" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">料金と作業時間の目安（1台・税込）</h2>
             <div className="overflow-x-auto">
@@ -197,6 +292,9 @@ export default function CasyCleaningPage() {
             </div>
             <p className="mt-2 text-xs leading-6 text-slate-400">出典：各社公式ページ（{UPDATED}確認）。比較は当サイトが同じ日に確認した標準料金によるもので、キャンペーン価格は含みません。</p>
             <p className="mt-4 text-sm leading-7 text-slate-700">
+              お掃除機能なしの壁掛けを2台同時に依頼した場合の総額は、CaSyが24,200円、パルシステムが24,400円、ダスキンが25,300円です（当サイトの計算。ダスキンは公式の2台セット料金）。お掃除機能付き2台では、CaSyが41,360円、パルシステムが44,200円、ダスキンが47,300円です。
+            </p>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
               お掃除機能付きの壁掛けでは、4社のうちCaSyの21,780円が最も低い料金です。お掃除機能なしでは、CaSyとパルシステムが同じ13,200円です。2台以上を同じ日に依頼する場合は、2台目から1台2,200円引きになるCaSyの割引額が比較的大きくなります。
               ほかの事業者の料金は<Link href="/cost/cleaning-fee/" className="text-sky-700 underline">エアコンクリーニングの料金相場</Link>と<Link href="/guide/palsystem-cleaning/" className="text-sky-700 underline">パルシステムのエアコンクリーニング料金</Link>に掲載しています。
             </p>
@@ -226,7 +324,7 @@ export default function CasyCleaningPage() {
             </ol>
             <p className="mt-3 text-sm leading-7 text-slate-700">
               支払いはクレジットカードのみです。よくある質問では、ハウスクリーニングのスタッフ（キャスト）は選べないと回答しています。女性スタッフを希望する場合の事業者ごとの対応は<Link href="/guide/female-staff-cleaning/" className="text-sky-700 underline">エアコンクリーニングで女性スタッフを希望する方法</Link>にまとめています。土日・祝日の作業にも対応しており、空きがあれば翌日の案内も可能と記載されています。
-              キャンセルは前々日の18時までなら無料で、それ以降のキャンセル・日程変更は利用金額の全額負担です。
+              キャンセルは前々日の18時までなら無料で、それ以降のキャンセル・日程変更は利用金額の全額負担です。キャストの急な体調不良などでCaSyがサービスを実施できなかった場合は、利用金額の全額が返金されます。作業の前後には確認があるため、在宅が必要です（作業中の立ち会いは不要）。
             </p>
             <div className="mt-6 text-center">
               <div className={moshimoBtnCls} dangerouslySetInnerHTML={{ __html: MOSHIMO_CASY_HTML }} />
@@ -234,7 +332,7 @@ export default function CasyCleaningPage() {
               <p className="mt-1 text-xs text-slate-400">※本リンクはプロモーション（PR）です。</p>
             </div>
             <p className="mt-3 text-sm leading-7 text-slate-700">
-              作業後の不具合は、作業日より7日以内に施工業者へ報告するよう案内されています。経年劣化による洗浄中の破損や洗浄後の作動不良は補償できない場合があるとされ、賠償はCaSyが加入する賠償責任保険の保険金額が限度です。保険会社名と補償の上限額は公式ページでは確認できませんでした。
+              作業後の不具合は、作業日より7日以内に施工業者へ報告するよう案内されています。経年劣化による洗浄中の破損や洗浄後の作動不良は補償できない場合があるとされ、利用規約では、軽い過失による損害の賠償は、CaSyが加入する賠償責任保険から支払われた保険金額が限度とされています。物の損害の場合は、代替品の購入や修理の費用を示す領収書の提出が条件です。保険会社名と補償の上限額は公式ページでは確認できませんでした。
               作業後の確認の進め方は<Link href="/guide/cleaning-failure/" className="text-sky-700 underline">エアコンクリーニングの失敗を防ぐには</Link>で、見積もり時の確認事項は<Link href="/guide/cleaning-estimate/" className="text-sky-700 underline">エアコンクリーニングの見積もりで確認すること</Link>でご説明しています。
             </p>
           </section>
@@ -254,6 +352,8 @@ export default function CasyCleaningPage() {
           <section id="sources" className="scroll-mt-24">
             <h2 className="text-xl font-bold text-slate-900 mb-3">出典（{UPDATED}確認）</h2>
             <ul className="list-disc pl-6 space-y-1 text-xs leading-6 text-slate-500 break-all">
+              <li>みん評「CaSy/カジーの口コミ・評判」https://minhyo.jp/casy</li>
+              <li>オリコン顧客満足度ランキング「カジー（CaSy） ハウスクリーニングの評判・口コミ」https://life.oricon.co.jp/rank-house-cleaning/company/casy/</li>
               <li>CaSy「エアコンクリーニング」https://casy.co.jp/service/housecleaning/air-conditioner</li>
               <li>CaSy「料金」https://casy.co.jp/price</li>
               <li>CaSy「よくある質問」https://casy.co.jp/faq</li>
@@ -270,6 +370,8 @@ export default function CasyCleaningPage() {
             <h2 className="text-xl font-bold text-slate-900 mb-4">関連ガイド</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
+                { href: "/company/osouji-honpo/", label: "おそうじ本舗の口コミ・評判" },
+                { href: "/company/duskin-servicemaster/", label: "ダスキンの口コミ・評判" },
                 { href: "/cost/cleaning-fee/", label: "エアコンクリーニングの料金相場" },
                 { href: "/guide/cheap-cleaning/", label: "エアコンクリーニングを安く頼む方法" },
                 { href: "/guide/palsystem-cleaning/", label: "パルシステムのエアコンクリーニング料金" },

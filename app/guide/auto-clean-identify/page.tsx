@@ -241,7 +241,7 @@ export default function AutoCleanIdentifyPage() {
                 { href: "/guide/internal-clean/", label: "内部クリーン機能の効果と使い方" },
                 { href: "/cost/cleaning-fee/", label: "エアコンクリーニングの料金相場" },
                 { href: "/guide/disassembly-cleaning/", label: "エアコンの分解クリーニング" },
-                { href: "/guide/casy-cleaning/", label: "CaSy（カジー）のエアコンクリーニング料金" },
+                { href: "/guide/casy-cleaning/", label: "CaSy（カジー）の口コミ・評判と料金" },
                 { href: "/guide/cleaning-frequency/", label: "エアコンクリーニングの頻度" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-sky-700 transition-colors">

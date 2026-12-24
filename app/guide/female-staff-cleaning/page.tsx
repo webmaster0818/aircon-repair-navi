@@ -182,7 +182,7 @@ export default function FemaleStaffCleaningPage() {
                 { href: "/guide/kurashi-market-cleaning/", label: "くらしのマーケットのエアコンクリーニング" },
                 { href: "/guide/cleaning-estimate/", label: "エアコンクリーニングの見積もりで確認すること" },
                 { href: "/guide/cleaning-failure/", label: "エアコンクリーニングの失敗を防ぐには" },
-                { href: "/guide/casy-cleaning/", label: "CaSy（カジー）のエアコンクリーニング料金" },
+                { href: "/guide/casy-cleaning/", label: "CaSy（カジー）の口コミ・評判と料金" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-sky-700 transition-colors">
                   {l.label}

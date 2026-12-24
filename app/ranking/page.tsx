@@ -119,7 +119,7 @@ export default function RankingPage() {
         <section className="mt-6 bg-white border border-gray-100 rounded-xl p-5 text-sm">
           <h2 className="text-base font-bold text-slate-900 mb-2">25社のほかに料金を確認しているクリーニング事業者</h2>
           <p className="text-slate-700 leading-7 mb-3">
-            次の3つは、ランキングの25社には含めていませんが、公式サイトの料金と運営会社を個別のページで確認しています。
+            次の4つは、ランキングの25社には含めていませんが、公式サイトの料金と運営会社を個別のページで確認しています。
           </p>
           <ul className="space-y-1 text-slate-700">
               <li>
@@ -130,6 +130,9 @@ export default function RankingPage() {
             </li>
             <li>
               <Link href="/company/osouji-nikotto/" className="font-bold text-sky-700 hover:underline">おそうじニコッとの料金・運営会社</Link>（壁掛け11,000円〜）
+            </li>
+            <li>
+              <Link href="/guide/casy-cleaning/" className="font-bold text-sky-700 hover:underline">CaSy（カジー）の口コミ・評判と料金</Link>（標準タイプ13,200円・12月24日確認）
             </li>
           </ul>
           <p className="text-xs text-gray-500 mt-2">※料金はお掃除機能なしの壁掛けエアコン1台・税込の公式掲載額です（2026年12月16日確認）。</p>

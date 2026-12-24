@@ -306,6 +306,9 @@ export default function HomePage() {
               <li>
                 <Link href="/company/osouji-nikotto/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">おそうじニコッとの料金・運営会社</Link>（壁掛け11,000円〜）
               </li>
+              <li>
+                <Link href="/guide/casy-cleaning/" className="text-[var(--color-brand)] font-bold hover:underline underline-offset-4">CaSy（カジー）の口コミ・評判と料金</Link>（標準タイプ13,200円・12月24日確認）
+              </li>
             </ul>
             <p className="text-xs text-[var(--color-ink-3)] mt-2">※料金はお掃除機能なしの壁掛けエアコン1台・税込の公式掲載額です（2026年12月16日確認）。</p>
           </div>
