@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/aircon-trouble-center" },
 };
 
-const UPDATED = "2026年12月19日";
+const UPDATED = "2026年12月25日";
 
 const toc = [
   { id: "summary", label: "エアコントラブルセンターとは" },
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "修理以外（取り付け・クリーニング）も依頼できますか？",
-    a: "はい。公式サイトの対応メニューには、エアコン修理（水漏れ・ガスチャージ・故障修理・室外機の故障対応）のほか、エアコン取り付け・エアコン新規購入・エアコンクリーニングが掲載されています（2026年8月2日確認）。ただしいずれも料金・作業範囲の詳細は公式に記載がないため、内容と金額は見積もり時に確認してください。",
+    a: "はい。公式サイトの対応メニューには、エアコン修理（水漏れ・ガスチャージ・故障修理・室外機の故障対応）のほか、エアコン取り付け・エアコン新規購入・エアコンクリーニングが掲載されています（2026年12月25日確認）。公式のサービス一覧の最低料金は、クリーニング16,200円〜（お掃除機能付き21,600円〜・分解清掃費は要見積もり）、新規取付65,000円〜です。新規購入は提携先の紹介と案内されています。作業範囲の詳細は記載がないため、内容と総額は見積もり時に確認してください。",
   },
   {
     q: "法人でも利用できますか？後日請求払いは可能ですか？",
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-19">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-25">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -473,7 +473,7 @@ export default function Page() {
           </section>
 
           <section id="menu-scope" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">症状・メニュー別の対応範囲（2026年8月2日 公式確認）</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">症状・メニュー別の対応範囲（2026年12月25日 公式確認）</h2>
             <p className="leading-8 text-slate-700">
               公式受付ページに掲載されている対応メニューは、次の4系統です。
             </p>
@@ -482,9 +482,9 @@ export default function Page() {
                 <tbody>
                   {[
                     ["エアコン修理", "水漏れ／ガスチャージ／故障修理／室外機の故障対応が例示されています"],
-                    ["エアコンクリーニング", "対応メニューとして掲載（作業範囲・料金の詳細は記載なし）"],
-                    ["エアコン取り付け", "対応メニューとして掲載（料金の詳細は記載なし）"],
-                    ["エアコン新規購入", "対応メニューとして掲載（取り扱い機種の詳細は記載なし）"],
+                    ["エアコンクリーニング", "16,200円〜、お掃除機能付き21,600円〜、分解清掃費は要見積もり、高所作業費3,300円〜（いずれも最低料金。作業範囲の詳細は記載なし）"],
+                    ["エアコン取り付け", "新規取付65,000円〜（最低料金）。穴埋め作業のみの依頼は不可と記載されています"],
+                    ["エアコン新規購入", "提携先の紹介と案内されています（取り扱い機種の詳細は記載なし）"],
                   ].map(([k, v], i) => (
                     <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <th className="text-left align-top font-semibold text-slate-600 w-1/3 px-4 py-3 border-b border-slate-100">{k}</th>
