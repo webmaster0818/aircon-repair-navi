@@ -4,18 +4,18 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "エアコンを10年掃除していない場合｜業者5社の受付条件とクリーニングか買い替えかの判断【2026年11月確認】",
+    "エアコンを10年掃除していない場合｜業者12社の受付条件と故障時の補償【2026年12月確認】",
   description:
-    "10年間掃除していないエアコンをクリーニングに出せるかを、おそうじ本舗・パナソニック・カジタク・ダスキン・ヤマダデンキの公式ページで確認しました。年数で断る場合があると明記していたのは5社中3社です。資源エネルギー庁のフィルター清掃の省エネ効果と、クリーニングか買い替えかの判断の目安も掲載しています。",
+    "10年間掃除していないエアコンも、正常に動いていればクリーニングを受ける業者はあります。ただし12社の公式サイトを確認すると、10社が製造や購入からの年数を条件にし、6社は8〜10年を過ぎた機種の故障を補償しないとしています。各社の条件と、買い替えとの判断の目安を掲載しています。",
   alternates: { canonical: "/guide/ten-years-no-cleaning/" },
 };
 
-const UPDATED = "2026年11月21日";
+const UPDATED = "2026年12月24日";
 
 const faqs = [
   {
     q: "10年掃除していないエアコンでもクリーニングを頼めますか？",
-    a: "頼める場合と断られる場合があります。おそうじ本舗は「古いエアコンでも不具合なく稼働しているものであれば、ほとんどの場合クリーニングいたします」としつつ、製造から9年以上の機種は断る場合や保証できない場合があると記載しています。カジタクは10年以上の機種を当日断る場合がある（施工しなかった場合は全額返金）、パナソニックは購入から10年以上の機種は対応できない場合がある、としています（いずれも2026年11月21日確認）。",
+    a: "頼める場合と断られる場合があります。おそうじ本舗は「古いエアコンでも不具合なく稼働しているものであれば、ほとんどの場合クリーニングいたします」としつつ、製造から9年以上の機種は断る場合や保証できない場合があると記載しています。カジタクは10年以上の機種を当日断る場合がある（施工しなかった場合は全額返金）、パナソニックは購入から10年以上の機種は対応できない場合がある、としています。ダスキンとヤマダデンキは年数を示していません（いずれも2026年12月24日確認）。",
   },
   {
     q: "10年掃除していないと電気代はどれくらい変わりますか？",
@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "古いエアコンのクリーニングで壊れた場合は補償されますか？",
-    a: "古い機種は補償の対象外とする業者があります。おそうじ本舗は、補修用性能部品の最低保有期間を一般的に製造から9年とし、清掃が原因の故障でも本体交換等の補償の対象にはならないと公式FAQに記載しています（2026年11月21日確認）。依頼前に、製造年と補償の範囲を業者に確認してください。",
+    a: "補償されない業者が多くあります。当サイトが確認した12社のうち6社が、一定の年数を過ぎた機種を補償の対象外としています。基準は清風が製造から約8年、おそうじ本舗・CaSy・ユアマイスターが9年、おそうじ革命が10年、おそうじLaboが製造終了から約10年です（2026年12月23〜24日確認）。依頼前に、室内機の製造年と補償の範囲を業者に確認してください。",
   },
   {
     q: "クリーニングと買い替えのどちらがよいですか？",
@@ -35,34 +35,21 @@ const faqs = [
   },
 ];
 
-type Row = { name: string; rule: string; quote: string };
+type Row = { name: string; rule: string; accept: string; cover: string };
 
 const rows: Row[] = [
-  {
-    name: "おそうじ本舗",
-    rule: "製造から9年以上",
-    quote: "「製造から9年以上経過しているエアコンは…サービスをお断りさせていただく場合、もしくはサービスを保証できない可能性がございます」。FAQでは「不具合なく稼働しているものであれば、ほとんどの場合クリーニングいたします」",
-  },
-  {
-    name: "パナソニック",
-    rule: "購入から10年以上",
-    quote: "「お買い上げから10年以上経過しているエアコンや、一部機種によっては対応できない場合がございます」",
-  },
-  {
-    name: "カジタク（イオングループ）",
-    rule: "10年以上",
-    quote: "【当日お断りする可能性があるケース】として「10年以上のエアコンの場合」。「施工しなかった場合全額返金」",
-  },
-  {
-    name: "ダスキン",
-    rule: "年数の記載なし",
-    quote: "「製造後、長期間経過している機種や、正常動作しないもの、設置環境等によってはお断りさせていただく場合がございます」",
-  },
-  {
-    name: "ヤマダデンキ",
-    rule: "年数の記載なし",
-    quote: "年数による受付制限の記載は確認できず。「設置場所、設置状況により施工対応ができない場合がございます」",
-  },
+  {"name": "清風", "rule": "製造から約8年", "accept": "洗浄は可能。「古いタイプのエアコンでも洗浄は可能です」", "cover": "補償なし（約8年経過した機種）"},
+  {"name": "ベアーズ", "rule": "製造後8年以上", "accept": "「経年劣化の具合により、清掃をお断りさせていただく場合もございます」", "cover": "純正部品ではなく、代替品での対応になる場合あり"},
+  {"name": "おそうじ本舗", "rule": "製造から9年以上", "accept": "断る場合あり。FAQでは「不具合なく稼働しているものであれば、ほとんどの場合クリーニングいたします」", "cover": "本体交換などの補償の対象外"},
+  {"name": "CaSy", "rule": "製造から9年以上", "accept": "年数で断る旨の記載は確認できず", "cover": "補償なし"},
+  {"name": "ユアマイスター", "rule": "製造後9年以上", "accept": "「作業をお断りする場合もございます」", "cover": "補償なし（9年未満が条件）"},
+  {"name": "おそうじ革命", "rule": "製造から10年以上", "accept": "「対応可能な場合が多い」が、年式により事前の確認が必要", "cover": "補償なし"},
+  {"name": "アールクリーニング", "rule": "10年以上", "accept": "年数で断る旨の記載は確認できず", "cover": "「保障できない場合があります」。製造から10年未満は、洗浄が原因の故障を保証"},
+  {"name": "カジタク", "rule": "10年以上", "accept": "当日断る場合あり。施工しなかった場合は全額返金", "cover": "エアコンの年数による補償の記載は確認できず"},
+  {"name": "パナソニック", "rule": "購入から10年以上", "accept": "対応できない場合あり", "cover": "年数による補償の記載は確認できず"},
+  {"name": "おそうじLabo", "rule": "製造終了から約10年", "accept": "年数で断る旨の記載は確認できず", "cover": "補償なし（故意・重大な過失を除く）"},
+  {"name": "ダスキン", "rule": "年数の記載なし", "accept": "「製造後、長期間経過している機種」は断る場合あり", "cover": "年数による補償の記載は確認できず"},
+  {"name": "ヤマダデンキ", "rule": "年数の記載なし", "accept": "設置場所や状況により対応できない場合あり", "cover": "年数による補償の記載は確認できず"},
 ];
 
 export default function TenYearsNoCleaningPage() {
@@ -86,15 +73,15 @@ export default function TenYearsNoCleaningPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-21">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-24">最終更新：{UPDATED}</time>
           </div>
         </header>
 
         <div className="max-w-3xl mx-auto px-5 pt-4">
           <p className="text-[1.05rem] leading-8 text-slate-700">
             10年間掃除していないエアコンでも、<strong className="font-semibold text-slate-900">正常に動いていればクリーニングを受け付ける業者はあります</strong>。
-            ただし、製造からの年数で断る場合や、故障時の補償の対象外とする場合があります。
-            当サイトでは主要5社の公式ページを{UPDATED}に確認し、年数で断る場合があると明記していたのは<strong className="font-semibold text-slate-900">5社中3社（おそうじ本舗・パナソニック・カジタク）</strong>でした。
+            ただし、主要12社の公式サイトを確認したところ、<strong className="font-semibold text-slate-900">10社が製造や購入からの年数を条件にし、うち6社は8〜10年を過ぎた機種の故障を補償しない</strong>としています（2026年12月23〜24日確認）。
+            10年たったエアコンでは、「受けてもらえるか」と「壊れたときに補償されるか」を分けて確認することが大切です。
           </p>
           <div className="mt-5 rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
             <p className="font-bold text-sky-900 mb-2">先に確認していただきたい3点</p>
@@ -108,17 +95,18 @@ export default function TenYearsNoCleaningPage() {
 
         <div className="max-w-3xl mx-auto px-5 mt-12 space-y-14">
           <section id="accept" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">古いエアコンの受付条件：主要5社の公式の記載</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">古いエアコンの受付条件と補償：主要12社の公式の記載</h2>
             <p className="text-sm leading-7 text-slate-700 mb-4">
-              各社の公式ページにある、製造年・購入年による受付条件の記載を、表記どおりに抜き出しています。
+              各社の公式ページにある、製造年・購入年による条件を、基準の年数が短い順に並べました。
             </p>
             <div className="overflow-x-auto">
-              <table className="w-full border-collapse text-sm min-w-[640px]">
+              <table className="w-full border-collapse text-sm min-w-[720px]">
                 <thead>
                   <tr>
                     <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">事業者</th>
                     <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">年数の条件</th>
-                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">公式の記載</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">作業の受付</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">作業で故障した場合の補償</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -126,19 +114,20 @@ export default function TenYearsNoCleaningPage() {
                     <tr key={r.name}>
                       <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap align-top">{r.name}</td>
                       <td className="border border-slate-300 px-3 py-2 whitespace-nowrap align-top">{r.rule}</td>
-                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top">{r.quote}</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top">{r.accept}</td>
+                      <td className="border border-slate-300 px-3 py-2 leading-6 align-top">{r.cover}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
             <p className="mt-2 text-xs leading-6 text-slate-400">
-              ※{UPDATED}に各社の公式ページで確認。条件は変更されることがあります。
+              ※{UPDATED}に各社の公式ページで確認（おそうじLabo・ユアマイスターは12月23日）。条件は変更されることがあります。スマートフォンでは表を横に動かしてご覧ください。
             </p>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               年数の記載がない業者でも、訪問時の状態確認で断られる場合があります。
               おそうじ本舗は年数で断る理由を「メーカーが部品の製造を終了しておりますので」と説明しています。
-              10年前後の機種は、作業中に部品が破損した場合に交換部品が手に入らない可能性があるためです。
+              10年前後の機種は、作業中に部品が破損した場合に交換部品が手に入らない可能性があるためです。清風やユアマイスターも、補償しない理由としてメーカーの部品がなくなることを挙げています。
               各社の料金は<Link href="/cost/cleaning-fee/" className="text-sky-700 underline">エアコンクリーニングの料金相場</Link>に掲載しています。
             </p>
           </section>
@@ -146,7 +135,7 @@ export default function TenYearsNoCleaningPage() {
           <section id="effect" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">掃除をしないことによる電気代の差（公的な試算）</h2>
             <p className="text-sm leading-7 text-slate-700 mb-4">
-              資源エネルギー庁の省エネポータルサイトは、フィルターを月に1〜2回清掃した場合の省エネ効果を次のように示しています（目詰まりによる風量低下率を20％と想定）。
+              （2026年11月21日確認）資源エネルギー庁の省エネポータルサイトは、フィルターを月に1〜2回清掃した場合の省エネ効果を次のように示しています（目詰まりによる風量低下率を20％と想定）。
             </p>
             <div className="overflow-x-auto">
               <table className="w-full border-collapse text-sm">
@@ -216,15 +205,20 @@ export default function TenYearsNoCleaningPage() {
           </section>
 
           <section id="sources" className="scroll-mt-24">
-            <h2 className="text-xl font-bold text-slate-900 mb-3">出典（{UPDATED}確認）</h2>
+            <h2 className="text-xl font-bold text-slate-900 mb-3">出典（確認日を記したもの以外は{UPDATED}確認）</h2>
             <ul className="list-disc pl-6 space-y-1 text-xs leading-6 text-slate-500 break-all">
               <li>おそうじ本舗「壁掛けタイプエアコンクリーニング」https://www.osoujihonpo.com/house-cleaning/aircon/wall/</li>
               <li>おそうじ本舗 よくあるご質問（古いエアコン）https://www.osoujihonpo.com/house-cleaning/faq/53/</li>
               <li>パナソニック「Panasonic エアコンクリーニング」https://panasonic.jp/membership/cleaning/aircon.html</li>
               <li>カジタク エアコンクリーニング https://www.kajitaku.com/lp/lp-00056</li>
+              <li>清風 よくあるご質問 https://seifu-ac.jp/guide/faq.html</li>
+              <li>ベアーズ「エアコンクリーニング」https://www.happy-bears.com/houseclean/aircon/</li>
+              <li>CaSy「エアコンクリーニング」・ユアマイスター「ご満足保証」「エアコンクリーニング」（12月23日確認）・おそうじLabo 特定商取引法に基づく表記（12月23日確認）</li>
+              <li>おそうじ革命 よくあるご質問 https://www.osoujikakumei.jp/support/faq/</li>
+              <li>アールクリーニング よくある質問 https://r-cleaning.com/qa/ ・エアコンクリーニング https://r-cleaning.com/air-conditioner/</li>
               <li>ダスキン「エアコンクリーニング（壁掛けタイプ）」https://www.duskin.jp/servicemaster/spot/sm000010/</li>
               <li>ヤマダデンキ「ヤマダデンキのエアコンクリーニング」https://www.yamada-denki.jp/service/house_cleaning/aircon.html</li>
-              <li>資源エネルギー庁 省エネポータルサイト「空調｜無理のない省エネ節約」https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/howto/airconditioning/index.html</li>
+              <li>資源エネルギー庁 省エネポータルサイト「空調｜無理のない省エネ節約」https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/howto/airconditioning/index.html（2026年11月21日確認）</li>
               <li>NITE「エアコンの内部洗浄による事故に注意」（2020年6月25日）https://www.nite.go.jp/jiko/chuikanki/press/2020fy/prs200625.html</li>
             </ul>
           </section>

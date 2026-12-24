@@ -108,6 +108,15 @@ const urgencyLabel: Record<string, { label: string; color: string }> = {
   high: { label: "高（早急に対処）", color: "text-red-600" },
 };
 
+interface InfoTable {
+  heading: string;
+  intro: string;
+  head: string[];
+  rows: string[][];
+  note: string;
+  links: { href: string; label: string }[];
+}
+
 interface CostRow {
   item: string;
   range: string;
@@ -127,6 +136,8 @@ export default async function SymptomPage({
   const seoDescription = (s.seoDescription as string) ?? symptom.description;
   const quickCheck = (s.quickCheck as string[] | undefined) ?? [];
   const costBreakdown = (s.costBreakdown as CostRow[] | undefined) ?? [];
+  const infoTable = s.infoTable as InfoTable | undefined;
+  const updated = (s.updated as string | undefined) ?? UPDATED;
   const costNote = (s.costNote as string | undefined) ?? "";
   const relatedGuides = (s.relatedGuides as string[] | undefined) ?? [];
   const relatedSymptomSlugs = (s.relatedSymptoms as string[] | undefined) ?? [];
@@ -162,7 +173,7 @@ export default async function SymptomPage({
     headline: seoTitle,
     description: seoDescription,
     datePublished: "2026-06-29",
-    dateModified: "2026-11-18",
+    dateModified: (s.updatedIso as string | undefined) ?? "2026-11-18",
     author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
     publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
   };
@@ -193,7 +204,7 @@ export default async function SymptomPage({
             <span className={`text-sm font-bold px-3 py-1 rounded-full bg-white/20 ${urgency.color} !text-white`}>
               緊急度: {urgency.label}
             </span>
-            <span className="text-xs text-sky-100">最終更新: {UPDATED}</span>
+            <span className="text-xs text-sky-100">最終更新: {updated}</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-bold mb-4">{symptom.title}</h1>
           <p className="text-sky-100 text-lg max-w-2xl">{symptom.description}</p>
@@ -227,6 +238,39 @@ export default async function SymptomPage({
                 上記を試しても改善しない場合や、専門資格が必要な作業が原因の場合は、無理をせず専門業者への相談をおすすめします。
               </p>
             </div>
+          </section>
+        )}
+
+        {infoTable && (
+          <section>
+            <h2 className="text-xl font-bold text-slate-900 mb-4 pb-2 border-b-2 border-sky-500">{infoTable.heading}</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-4">{infoTable.intro}</p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[600px]">
+                <thead>
+                  <tr>
+                    {infoTable.head.map((h) => (
+                      <th key={h} className="border border-slate-300 bg-slate-100 px-3 py-2 text-left">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {infoTable.rows.map((r) => (
+                    <tr key={r[0]}>
+                      {r.map((v, i) => (
+                        <td key={i} className={`border border-slate-300 px-3 py-2 leading-6 align-top ${i === 0 ? "font-semibold whitespace-nowrap" : ""}`}>{v}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs leading-6 text-gray-600 mt-3">出典：{infoTable.note}</p>
+            <ul className="mt-3 space-y-1">
+              {infoTable.links.map((l) => (
+                <li key={l.href}><Link href={l.href} className="text-sm text-sky-700 underline">{l.label}</Link></li>
+              ))}
+            </ul>
           </section>
         )}
 
