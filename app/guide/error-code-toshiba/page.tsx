@@ -4,14 +4,102 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "東芝エアコン(大清快)のエラーコード・ランプ点滅の意味｜公式が公表している表示と故障ではない点滅、修理料金【2026年11月確認】",
+    "東芝エアコンのエラーコード一覧【家庭用58コード】ランプ点滅の意味と消し方・修理料金【公式・2026年12月確認】",
   description:
-    "東芝のエアコン「大清快」のランプ点滅・エラー表示のうち、公式FAQ・取扱説明書で意味が公表されているものと、故障ではない点滅をまとめました。東芝は対応表を公開していないため、相談時のメモの取り方、公式の修理料金の目安、受付窓口もご案内しています。",
+    "東芝の家庭用エアコンのエラーコード58個の意味を、日本キヤリア（旧東芝キヤリア）の公式検索にもとづいて一覧にしました。運転ランプ・クリーニングランプの点滅の意味と消し方、公式の修理料金の目安、受付窓口も掲載しています。",
   alternates: { canonical: "/guide/error-code-toshiba/" },
 };
 
-const UPDATED = "2026年12月5日";
-const CHECKED = "2026年11月22日確認";
+const UPDATED = "2026年12月24日";
+const CHECKED = "2026年12月24日確認";
+const MANUAL_CHECKED = "取扱説明書・据付説明書は2026年11月22日確認";
+
+const codeGroups = [
+  {
+    title: "室内機に関するコード",
+    rows: [
+      { code: "07", mean: "ケースサーモ/温度ヒューズ動作", fee: "—" },
+      { code: "0B", mean: "室内溢水検出", fee: "—" },
+      { code: "0C", mean: "室内室温センサ(TA)異常", fee: "—" },
+      { code: "0D", mean: "室内熱交センサ(TC)異常", fee: "室内熱交センサー 16,000〜19,000円" },
+      { code: "0E", mean: "室内ガスセンサ異常", fee: "—" },
+      { code: "0F", mean: "室内熱交センサ(TCJ)異常", fee: "室内熱交センサー 16,000〜19,000円" },
+      { code: "10", mean: "室内200V誤印加", fee: "—" },
+      { code: "11", mean: "室内ファン異常", fee: "室内ファンモーター 24,000〜34,000円" },
+      { code: "12", mean: "室内 他の室内基板異常", fee: "室内基板 33,000〜36,000円" },
+      { code: "25", mean: "換気ファンモータ不具合", fee: "換気ファンモーター 16,000〜19,000円" },
+      { code: "3E", mean: "室内 空気清浄機異常", fee: "—" },
+    ],
+  },
+  {
+    title: "室外機・冷媒の回路に関するコード",
+    rows: [
+      { code: "02", mean: "室外側異常", fee: "—" },
+      { code: "08", mean: "四方弁異常", fee: "四方弁コイル 17,000〜24,000円" },
+      { code: "09", mean: "他のサイクル系異常", fee: "—" },
+      { code: "13", mean: "室外インバータ異常", fee: "室外基板 32,000〜55,000円" },
+      { code: "14", mean: "室外インバータ過電流保護動作", fee: "—" },
+      { code: "16", mean: "室外圧縮機位置検出回路異常", fee: "—" },
+      { code: "17", mean: "室外電流検出回路異常", fee: "—" },
+      { code: "18", mean: "室外熱交センサ(TE)異常", fee: "—" },
+      { code: "19", mean: "室外吐出温度センサ(TD)異常", fee: "—" },
+      { code: "1A", mean: "室外ファン異常", fee: "室外ファンモーター 26,000〜31,000円" },
+      { code: "1B・1b", mean: "室外外気温センサ(TO)異常", fee: "—" },
+      { code: "1C", mean: "室外 他の室外機異常", fee: "—" },
+      { code: "1D・1d", mean: "室外圧縮機ロック異常", fee: "圧縮機 75,000〜126,000円" },
+      { code: "1E", mean: "室外吐出温度(TD)異常", fee: "—" },
+      { code: "1F", mean: "室外圧縮機ブレークダウン異常", fee: "圧縮機 75,000〜126,000円" },
+      { code: "20", mean: "室外除霜異常/低圧異常", fee: "—" },
+      { code: "21", mean: "室外高圧保護/高圧スイッチ動作", fee: "—" },
+      { code: "C0", mean: "室外サクション温度センサ異常", fee: "—" },
+      { code: "C1", mean: "室外熱交温度センサ異常", fee: "—" },
+      { code: "C2", mean: "A室飽和温度センサ異常", fee: "—" },
+      { code: "C3", mean: "A室熱交温度センサ異常", fee: "—" },
+      { code: "C4", mean: "B室飽和温度センサ異常", fee: "—" },
+      { code: "C5", mean: "B室熱交温度センサ異常", fee: "—" },
+      { code: "C6", mean: "ヒートシンクセンサ異常", fee: "—" },
+    ],
+  },
+  {
+    title: "通信・設定に関するコード",
+    rows: [
+      { code: "01", mean: "内外渡り線、信号伝送系異常", fee: "—" },
+      { code: "04", mean: "室内外シリアル通信異常", fee: "—" },
+      { code: "05", mean: "室内→室外信号伝送異常", fee: "—" },
+      { code: "24", mean: "MCU間通信異常", fee: "—" },
+      { code: "CF", mean: "MCU間通信異常", fee: "—" },
+      { code: "CE", mean: "サイクル組合せ異常/基板設定異常", fee: "—" },
+      { code: "33", mean: "VAVユニットシリアル受信異常", fee: "—" },
+      { code: "34", mean: "VAVユニットシリアル受信データ異常", fee: "—" },
+      { code: "35", mean: "VAVユニット高速通信受信異常", fee: "—" },
+      { code: "36", mean: "VAVユニット高速通信受信データ異常", fee: "—" },
+      { code: "37", mean: "端末リモコン機能設定異常", fee: "—" },
+      { code: "39", mean: "室内 高速通信受信異常", fee: "—" },
+      { code: "3A", mean: "室内 高速通信受信データ異常", fee: "—" },
+      { code: "3B", mean: "室内 シリアル信号受信異常(対リモコン)", fee: "—" },
+      { code: "3C", mean: "室内 シリアル信号受信データ異常(対リモコン)", fee: "—" },
+      { code: "3D", mean: "センターリモコン機能設定異常", fee: "—" },
+    ],
+  },
+  {
+    title: "温度差・その他のコード",
+    rows: [
+      { code: "CA", mean: "冷暖温度差異常", fee: "—" },
+      { code: "Cb", mean: "冷暖温度差異常", fee: "—" },
+      { code: "CC", mean: "暖房温度差異常", fee: "—" },
+      { code: "Cd", mean: "冷房温度差異常", fee: "—" },
+      { code: "03", mean: "その他異常", fee: "—" },
+    ],
+  },
+];
+
+const turnOff = [
+  { lamp: "クリーニング（おそうじ）ランプがゆっくり点滅（10秒間に10回程度）", how: "ダストボックスのホコリを取り除いたあと、エアフィルターの試運転を行います。ホコリを掃除機で吸うだけでは消えません。クリーニングボタンまたはおそうじボタンを約10秒長押しし、受信音が鳴ってランプが点滅から点灯に変われば、試運転が始まっています。問題なく終わると消灯します。" },
+  { lamp: "クリーニングランプが速く点滅（10秒に5回程度）、または他のランプと同時に点滅", how: "エアフィルターの取付不良が考えられます。取扱説明書の手順でフィルターを付け直し、試運転を行います。それでも点滅する場合は相談が案内されています。" },
+  { lamp: "運転ランプのみが11回連続の点滅を繰り返す", how: "前面パネルを一度開け、しっかり閉じ直します。数時間で再び点滅する場合は相談が案内されています。" },
+  { lamp: "無線LANランプの点滅（使用中）", how: "ネットワークの状態を確認します。回線の不安定による一時的な切断は、復旧後に自動で再接続され、点灯に変わります。" },
+  { lamp: "上記以外の運転ランプ・タイマーランプの点滅", how: "エアコンに何らかの異常が発生していることが考えられます。点滅の回数をメモし、販売店または東芝生活家電ご相談センターに相談するよう案内されています。" },
+];
 
 const known = [
   { lamp: "運転ランプのみが11回連続して点滅", mean: "前面パネルが閉まりきっていない可能性があります。閉じ直して数時間後に再び点滅する場合は相談が案内されています。", src: "東芝公式FAQ" },
@@ -42,7 +130,11 @@ const fees = [
 const faqs = [
   {
     q: "東芝エアコンのエラーコードの一覧はありますか？",
-    a: "2026年11月22日時点で、東芝公式FAQ・取扱説明書には、点滅回数やエラーコードと故障内容を対応させた一覧表は掲載されていません（当サイト確認）。公式FAQでは「運転ランプの点滅回数とタイマーランプが点灯・消灯・点滅の回数をメモするなどして、お買い上げの販売店、または東芝生活家電ご相談センターにご相談ください」と案内されています。インターネット上の一覧表は公式の資料ではない場合があるためご注意ください。",
+    a: "日本キヤリア（旧東芝キヤリア）の公式サイトの「エラーコード検索」で、住宅用エアコンのエラーコード58個の意味を調べられます（2026年12月24日に当サイトがすべて確認）。東芝ライフスタイルの公式FAQには、ランプの点滅回数と故障箇所の対応表は掲載されていません。点滅回数だけがわかっている場合は、回数をメモして窓口にご相談ください。",
+  },
+  {
+    q: "E18と表示されています。どのような意味ですか？",
+    a: "日本キヤリアの公式のエラーコード検索では、E18は業務用エアコン（2003年以降）のコードとして「室内親子間 定期通信異常」と案内されています。住宅用エアコンの分類には登録がありません。業務用エアコンの修理は日本キヤリアの窓口が担当です（2026年12月24日確認）。",
   },
   {
     q: "リモコンにエラーコードが表示されました。どうすればよいですか？",
@@ -50,11 +142,11 @@ const faqs = [
   },
   {
     q: "クリーニングランプが点滅しています。故障でしょうか？",
-    a: "点滅の速さで意味が異なります。ゆっくりした点滅（10秒間に10回程度）はダストボックスのお手入れ時期のお知らせで故障ではありません。速い点滅（10秒に5回程度）や他のランプと同時の点滅は、エアフィルターの取付不良が考えられます。いずれも東芝公式FAQに記載されています（2026年11月22日確認）。",
+    a: "点滅の速さで意味が異なります。ゆっくりした点滅（10秒間に10回程度）はダストボックスのお手入れ時期のお知らせで故障ではありません。速い点滅（10秒に5回程度）や他のランプと同時の点滅は、エアフィルターの取付不良が考えられます。いずれも東芝公式FAQに記載されています（2026年12月24日確認）。",
   },
   {
     q: "東芝に修理を依頼すると、見積もりだけでも費用はかかりますか？",
-    a: "東芝公式の修理料金のページでは、見積診断後に修理を行わなかった場合は出張費の負担が必要とされています。出張費の金額は、2026年11月22日時点で公式の料金ページに記載が見当たらないため、依頼時に窓口でご確認ください。",
+    a: "東芝公式の修理料金のページでは、見積診断後に修理を行わなかった場合は出張費の負担が必要とされています。出張費の金額は、2026年12月24日時点で公式の料金ページに記載が見当たらないため、依頼時に窓口でご確認ください。",
   },
 ];
 
@@ -77,35 +169,99 @@ export default function ErrorCodeToshibaPage() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             東芝エアコン（大清快）のエラーコード・ランプ点滅の意味
             <br className="hidden md:block" />
-            公式が公表している表示と修理料金
+            家庭用58コードの一覧と点滅の消し方
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-05">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-24">最終更新：{UPDATED}</time>
           </div>
         </header>
 
         <div className="max-w-3xl mx-auto px-5 pt-4">
           <p className="text-[1.05rem] leading-8 text-slate-700">
             東芝のルームエアコン「大清快」は、運転ランプ・タイマーランプ・クリーニングランプの点滅や、リモコンのエラーコードで不具合をお知らせします。
-            ただし、<strong className="font-semibold text-slate-900">東芝は点滅回数・エラーコードと故障内容の対応表を公式には公開していません</strong>（当サイトが公式FAQ・取扱説明書を確認した結果・{CHECKED}）。
-            本記事では、東芝公式の資料で意味が公表されている表示と、故障ではない点滅、修理を依頼する際の料金の目安をまとめています。
+            <strong className="font-semibold text-slate-900">リモコンに表示される英数字2桁のコードは、日本キヤリア（旧東芝キヤリア）の公式検索で意味を確認できます</strong>。当サイトでは住宅用エアコンとして登録されている58コードをすべて調べ、一覧にしました（{CHECKED}）。
+            一方、ランプの点滅回数と故障箇所の対応表は、東芝ライフスタイルの公式FAQには掲載されていません。本記事では、コードの一覧、公式が案内している点滅の消し方、修理料金の目安をまとめています。
           </p>
           <div className="mt-5 rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
             <p className="font-bold text-sky-900 mb-2">結論：点滅・エラー表示を確認した場合の手順（公式の案内）</p>
             <ol className="list-decimal pl-5 text-sm leading-7 text-slate-700 space-y-1">
-              <li>下の「故障ではない点滅」に当てはまらないかを確認します。</li>
+              <li>リモコンに英数字のコードが出ている場合は、下の<a href="#codes" className="text-sky-600 underline underline-offset-2">エラーコード一覧</a>で意味を確認します。</li>
+              <li>ランプだけが点滅している場合は、<a href="#turn-off" className="text-sky-600 underline underline-offset-2">点滅の消し方</a>と「故障ではない点滅」に当てはまらないかを確認します。</li>
               <li>運転ランプの点滅回数と、タイマーランプの状態（点灯・消灯・点滅の回数）をメモします。リモコンにコードが出ている場合はコードも控えます。</li>
               <li>運転を停止し、販売店または東芝の修理窓口に、メモした内容を伝えて相談します。</li>
             </ol>
             <p className="mt-3 text-sm leading-7 text-slate-700">
-              <strong className="font-semibold text-slate-900">暖房中に温風が止まる場合</strong>は、東芝ライフスタイル公式FAQでは室外機の霜取り運転（除霜運転）の可能性があり、一回あたり最長約15分程度の正常な動作とされています。終わると自動的に暖房運転を再開し、その間に室外機から水や湯気が出ることもあります（2026年12月5日再確認・id=718）。暖房が効かないほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
+              <strong className="font-semibold text-slate-900">暖房中に温風が止まる場合</strong>は、東芝ライフスタイル公式FAQでは室外機の霜取り運転（除霜運転）の可能性があり、一回あたり最長約15分程度の正常な動作とされています。終わると自動的に暖房運転を再開し、その間に室外機から水や湯気が出ることもあります（{CHECKED}・id=718）。暖房が効かないほかの原因は<Link href="/guide/heating-not-working/" className="text-sky-600 underline underline-offset-2">暖房が効かない・暖まらない原因</Link>でご説明しています。
             </p>
           </div>
         </div>
 
         <div className="max-w-3xl mx-auto px-5 mt-12 space-y-14">
+          <section id="codes" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">東芝の家庭用エアコン エラーコード一覧（58コード）</h2>
+            <p className="text-sm leading-7 text-slate-700">
+              公式の検索ではコードを1つずつ選ぶ方式のため、当サイトで全件を調べて箇所別に並べました。大文字と小文字で内容が異なる場合があると公式に注記されていますので、表示のとおりにご確認ください。
+            </p>
+            {codeGroups.map((g) => (
+              <div key={g.title} className="mt-6">
+                <h3 className="font-bold text-slate-900 mb-2">{g.title}</h3>
+                <div className="overflow-x-auto">
+                  <table className="w-full border-collapse text-sm min-w-[560px]">
+                    <thead>
+                      <tr>
+                        <th className={`${th} whitespace-nowrap`}>コード</th>
+                        <th className={th}>公式の説明</th>
+                        <th className={th}>関連する部品の修理料金の目安（税込）</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {g.rows.map((r) => (
+                        <tr key={r.code}>
+                          <td className={`${td} font-bold text-sky-700 whitespace-nowrap`}>{r.code}</td>
+                          <td className={td}>{r.mean}</td>
+                          <td className={td}>{r.fee}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            ))}
+            <p className="mt-2 text-xs leading-6 text-slate-400">
+              ※出典：日本キヤリア公式「エラーコード検索」住宅用エアコン（toshiba-carrier.co.jp/product_search/errorcode/）。料金は東芝ライフスタイル公式の概算料金表から、説明と部品名が対応するものを当サイトが並べた参考値です。実際の交換部品は点検の結果で決まります。{CHECKED}。
+            </p>
+            <ul className="mt-4 text-sm leading-7 text-slate-700 list-disc pl-5 space-y-1">
+              <li>検索ページには、対象となる機種・年式の記載がありません。お使いの機種の取扱説明書に別の説明がある場合は、取扱説明書の内容を優先してください</li>
+              <li>「E18」のようにEなどで始まる3桁のコードは、住宅用の分類には登録がありません。E18は業務用エアコン（2003年以降）の「室内親子間 定期通信異常」です</li>
+              <li>コードが示す箇所の多くは基板・センサー・ファン・冷媒の回路で、ご自身では修理できない部分です。取扱説明書では、エラーコードが表示された場合は運転を停止して販売店に相談するよう案内されています</li>
+            </ul>
+          </section>
+
+          <section id="turn-off" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">ランプの点滅の消し方（公式の案内）</h2>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[600px]">
+                <thead>
+                  <tr>
+                    <th className={th}>点滅のしかた</th>
+                    <th className={th}>公式が案内している対処</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {turnOff.map((r) => (
+                    <tr key={r.lamp}>
+                      <td className={`${td} font-semibold text-slate-900 w-2/5`}>{r.lamp}</td>
+                      <td className={td}>{r.how}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-400">※出典：東芝ライフスタイル公式FAQ（id=2411・2580）。{CHECKED}。機種によってランプの名称や機能が異なります。</p>
+          </section>
+
           <section id="known" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">東芝公式が意味を公表しているランプ表示</h2>
             <div className="overflow-x-auto">
@@ -129,8 +285,8 @@ export default function ErrorCodeToshibaPage() {
               </table>
             </div>
             <p className="mt-2 text-xs leading-6 text-slate-400">
-              ※出典：東芝ライフスタイル公式FAQ（faq-toshiba-lifestyle.dga.jp・ランプ点滅に関する回答 id=2411・2580）、東芝ルームエアコン据付説明書（RAS-U281XT ほか・東芝公式の取扱説明書ダウンロード）。{CHECKED}。
-              ここに掲載した4件は、取り付け・部品の装着状態に関するものです。部品の故障を示す点滅パターンの対応表は、公式には掲載されていません。
+              ※出典：東芝ライフスタイル公式FAQ（faq-toshiba-lifestyle.dga.jp・ランプ点滅に関する回答 id=2411・2580）、東芝ルームエアコン据付説明書（RAS-U281XT ほか・東芝公式の取扱説明書ダウンロード）。FAQは{CHECKED}、{MANUAL_CHECKED}。
+              ここに掲載した4件は、取り付け・部品の装着状態に関するものです。部品の故障を示す点滅回数の対応表は、公式FAQには掲載されていません。
             </p>
           </section>
 
@@ -155,7 +311,7 @@ export default function ErrorCodeToshibaPage() {
               </table>
             </div>
             <p className="mt-2 text-xs leading-6 text-slate-400">
-              ※出典：東芝ライフスタイル公式FAQ（id=2580・708・2411・2497）、東芝ルームエアコン取扱説明書（RAS-U281XT ほか）。{CHECKED}。
+              ※出典：東芝ライフスタイル公式FAQ（id=2580・708・2411・2497）、東芝ルームエアコン取扱説明書（RAS-U281XT ほか）。FAQは{CHECKED}、{MANUAL_CHECKED}。
               暖房中に温風が止まる霜取り運転（除霜）は、公式FAQで「一回あたり最長約15分程度」の正常な動作とされています（id=718）。
             </p>
           </section>
@@ -232,10 +388,11 @@ export default function ErrorCodeToshibaPage() {
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">出典・注記</h2>
             <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-sm leading-7 text-slate-600">
               <ul className="space-y-1">
+                <li>・日本キヤリア公式「エラーコード検索」（住宅用エアコン・業務用エアコン）</li>
                 <li>・東芝ライフスタイル公式FAQ（faq-toshiba-lifestyle.dga.jp）id=2411・2580・708・2497・718・2028</li>
                 <li>・東芝ルームエアコン取扱説明書・据付説明書（RAS-U221/251/281XT）</li>
                 <li>・東芝ライフスタイル公式「修理料金の目安 ルームエアコン」「お問い合わせ・修理のご依頼」</li>
-                <li>・確認日：いずれも2026年11月22日（霜取り運転〈id=718「暖房中に止まってしまう（除霜運転）」〉は2026年12月5日に再確認）</li>
+                <li>・確認日：2026年12月24日（取扱説明書・据付説明書は2026年11月22日）</li>
               </ul>
               <p className="mt-2">表示の内容は機種によって異なる場合があります。正確な内容はお使いの機種の取扱説明書でご確認ください。本記事は依頼の判断にお役立ていただくためのもので、分解・修理はメーカーまたは専門業者へご依頼ください。</p>
             </div>
