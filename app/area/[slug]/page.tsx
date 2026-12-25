@@ -8,10 +8,19 @@ import { FelmatOfficialButton } from "@/app/components/FelmatBanner";
 import { ALL_AREAS, type AreaDef } from "@/data/areas-def";
 import areasData from "@/data/areas-data.json";
 import cityFactsData from "@/data/city-facts.json";
+import areaInstallData from "@/data/area-install.json";
 
 // 市の公式サイトで確かめた事実（出典URL・確認日つき）。データのある市だけ節を出す（2026-11-16〜）。
 type CityFact = { label: string; text: string; source: string; url: string; checkedAt: string };
 const CITY_FACTS = (cityFactsData as { cities: Record<string, CityFact[]> }).cities;
+
+// 取り付け料金の集計（くらしのマーケットの市別検索結果を全件読んだ値）。データのある市だけ節を出す（2026-12-25〜）。
+type AreaInstall = {
+  checkedAt: string; sourceName: string; sourceUrl: string; count: number; min: string; max: string;
+  maxExcludingTop: string; median: string; under20k: number; localBase: string;
+};
+const AREA_INSTALL = (areaInstallData as unknown as { cities: Record<string, AreaInstall> }).cities;
+const PREF_INSTALL = (areaInstallData as unknown as { pref: Record<string, { checkedAt: string; note: string; rows: string[][] }> }).pref;
 
 /*
  * エリア別「エアコン修理業者おすすめ」量産テンプレート。
@@ -290,6 +299,10 @@ function localVendors(area: AreaDef) {
   return buildVendors(area).cleaning.filter((v) => LOCAL_VENDORS.has(v.slug));
 }
 function areaTitle(area: AreaDef, n: number) {
+  const ins = area.type === "city" ? AREA_INSTALL[area.slug] : undefined;
+  if (ins) {
+    return `${area.name}のエアコン取り付け・修理・クリーニング｜取り付け料金${ins.count}件の集計と${area.name}の公式情報`;
+  }
   return n > 0
     ? `${area.name}のエアコン修理・クリーニング｜対応エリアを公式で確認した${n}社と${area.name}の公式情報`
     : `${area.name}のエアコン修理の相談先｜${area.name}の公式情報と業者の探し方`;
@@ -302,7 +315,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const n = localVendors(area).length;
   return {
     title: areaTitle(area, n),
-    description: `${area.name}でエアコンの修理・クリーニングを考えている方向けに、${area.name}の公式サイトで確認した情報（出典・確認日つき）${n > 0 ? `と、公式の対応エリアに${area.name}が含まれることを確認した業者${n}社` : ""}を掲載しています。${area.prefName}の登録事業者数・料金相場のデータや、悪質業者によるトラブルの防止方法もご説明します。`,
+    description: area.type === "city" && AREA_INSTALL[area.slug]
+      ? `${area.name}のエアコン取り付け料金を、くらしのマーケットに表示された${AREA_INSTALL[area.slug].count}件で集計しました（中央値${AREA_INSTALL[area.slug].median}・${AREA_INSTALL[area.slug].checkedAt}確認）。追加作業の相場、${area.name}の公式サイトで確認した処分方法・相談窓口も掲載しています。`
+      : `${area.name}でエアコンの修理・クリーニングを考えている方向けに、${area.name}の公式サイトで確認した情報（出典・確認日つき）${n > 0 ? `と、公式の対応エリアに${area.name}が含まれることを確認した業者${n}社` : ""}を掲載しています。${area.prefName}の登録事業者数・料金相場のデータや、悪質業者によるトラブルの防止方法もご説明します。`,
     alternates: { canonical: `/area/${area.slug}/` },
     // その地域だけの公式情報（city-facts.json）が無いページは検索に出さない（2026-12-16 okina 指示・案A）。
     // 事実を足すと自動で index に戻る。sitemap は research/verify-2026-12-17/noindex-areas.py で同期する。
@@ -388,6 +403,8 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
   const stats = D.prefStats[area.prefSlug];
   const center = D.shohiCenters[area.prefName];
   const cityFacts = area.type === "city" ? CITY_FACTS[area.slug] || [] : [];
+  const install = area.type === "city" ? AREA_INSTALL[area.slug] : undefined;
+  const prefInstall = install ? PREF_INSTALL[area.prefSlug] : undefined;
   // 都道府県ページは県内の全都市、都市ページは県内で自分の次から4都市(循環)を出す。
   // 先頭4件固定だと5件目以降の都市がTOPからしか張られず孤立していた。
   const prefCities = ALL_AREAS.filter((a) => a.type === "city" && a.prefSlug === area.prefSlug);
@@ -442,6 +459,12 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             どの地域でも同じ内容になる全国対応の窓口・マッチングサイトは、このページには並べず、全国版のランキングにまとめています。
             国民生活センターが2026年6月に注意喚起した「ネット広告型の修理トラブル」の防止方法もあわせてご説明します。
           </p>
+          {install && (
+            <p className="mt-3 text-[14px] md:text-[15px] leading-[1.9] text-slate-700">
+              <strong>エアコンの取り付け料金の目安</strong>：{install.sourceName}（{install.checkedAt}確認）に表示された{install.count}件の1台目の料金は、中央値が<strong>{install.median}</strong>、最安{install.min}で、{install.count}件中{install.under20k}件が2万円以下でした（本体は別・標準工事の料金）。
+              <a href="#install-price" className="text-sky-600 font-semibold hover:underline">集計の詳細へ</a>
+            </p>
+          )}
           {leadPrefNote && prefPage && (
             <p className="mt-3 text-[13px] md:text-[14px] leading-[1.9] text-slate-600">
               本ページは{area.name}内でご依頼いただける業者に絞っています。{area.name}以外の{prefPage.name}内の市町村でお探しの場合は、
@@ -511,6 +534,62 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 </tbody>
               </table>
             </div>
+          </>
+        )}
+
+        {install && (
+          <>
+            <div id="install-price" />
+            <SectionHeading>{area.name}のエアコン取り付けの料金（{install.count}件の集計）</SectionHeading>
+            <p className="text-[13px] md:text-[14px] leading-[1.8] text-slate-700 mb-4">
+              {install.sourceName}を{install.checkedAt}に全件確認し、PR表示による重複を除いた{install.count}件について、1台目の取り付け料金（税込・エアコン本体は別）を集計しました。
+            </p>
+            <div>
+              <table className="block md:table w-full border-collapse text-[13px] md:text-[14px]">
+                <tbody className="block md:table-row-group">
+                  {[
+                    ["集計した件数", `${install.count}件（${install.checkedAt}時点の検索結果の全件）`],
+                    ["中央値", install.median],
+                    ["最安〜最高", `${install.min}〜${install.max}（最も高い1件を除くと最高${install.maxExcludingTop}）`],
+                    ["2万円以下の件数", `${install.count}件中${install.under20k}件`],
+                    ["事業者の拠点", install.localBase],
+                  ].map(([k, v]) => (
+                    <tr key={k} className="block md:table-row mb-4 md:mb-0">
+                      <th className="block md:table-cell md:w-[200px] border border-[#D9D9D9] bg-[#EFEFEF] px-4 py-2 text-left font-bold text-[#333333] align-top">{k}</th>
+                      <td className="block md:table-cell border border-t-0 md:border-t border-[#D9D9D9] px-4 py-2 leading-[1.8] text-[#333333]">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-[11px] text-slate-400">
+              出典:{" "}
+              <a href={install.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline">{install.sourceName}</a>
+              （{install.checkedAt}確認・当サイトで集計）。表示価格は標準工事の料金で、くらしのマーケットは配管4mまでの用意、壁の配管穴開け（木造・モルタル・石膏・ALC）、真空引き、アース接続、動作確認などを全サービス共通の作業内容としています。料金は事業者が随時変更するため、予約前に各ページでご確認ください。
+            </p>
+            {prefInstall && (
+              <>
+                <SubHeading>{area.prefName}の追加作業の相場（くらしのマーケット算出）</SubHeading>
+                <div>
+                  <table className="block md:table w-full border-collapse text-[13px] md:text-[14px]">
+                    <tbody className="block md:table-row-group">
+                      {prefInstall.rows.map(([k, v]) => (
+                        <tr key={k} className="block md:table-row mb-4 md:mb-0">
+                          <th className="block md:table-cell md:w-[260px] border border-[#D9D9D9] bg-[#EFEFEF] px-4 py-2 text-left font-bold text-[#333333] align-top">{k}</th>
+                          <td className="block md:table-cell border border-t-0 md:border-t border-[#D9D9D9] px-4 py-2 leading-[1.8] text-[#333333]">{v}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-2 text-[11px] text-slate-400">
+                  ※{prefInstall.note}（{prefInstall.checkedAt}時点の表示）。取り外し・回収・配管カバーは標準工事に含まれないため、買い替えの場合は合計額で比べてください。
+                </p>
+              </>
+            )}
+            <p className="mt-4 text-[13px] md:text-[14px] leading-[1.8] text-slate-700">
+              家電量販店4社の標準工事費・追加工事費との比較は<Link href="/cost/installation/" className="text-sky-600 font-semibold hover:underline">エアコン取り付け費用の目安</Link>、くらしのマーケットの標準工事の範囲・キャンセル料は<Link href="/guide/kurashi-market-installation/" className="text-sky-600 font-semibold hover:underline">くらしのマーケットでエアコン取り付けを頼む場合</Link>、施工不良があった場合の対応は<Link href="/guide/installation-trouble/" className="text-sky-600 font-semibold hover:underline">エアコン取り付け業者がひどい場合の対処</Link>でご説明しています。
+            </p>
           </>
         )}
 
