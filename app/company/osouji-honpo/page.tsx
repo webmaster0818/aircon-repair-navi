@@ -16,14 +16,19 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/osouji-honpo/" },
 };
 
-const UPDATED = "2026年12月15日";
+const UPDATED = "2026年12月26日";
+// 口コミ・オリコン・運営会社の確認日。料金・キャンペーン・申し込みの流れは PRICE_CHECKED
 const CHECKED = "2026年12月15日確認";
+const PRICE_CHECKED = "2026年12月26日確認";
 
 const toc = [
   { id: "conclusion", label: "結論：評価は店舗によって分かれます" },
   { id: "reviews", label: "みん評102件の内訳と傾向" },
   { id: "oricon", label: "オリコン顧客満足度調査での評価" },
   { id: "price", label: "エアコンクリーニングの料金" },
+  { id: "campaign", label: "まとめ割と大掃除キャンペーン" },
+  { id: "compare", label: "他社との料金比較" },
+  { id: "flow", label: "申し込みから支払いまでの流れ" },
   { id: "warranty", label: "補償と古い機種の扱い" },
   { id: "check", label: "口コミからわかる依頼時の確認事項" },
   { id: "company", label: "運営会社・基本情報" },
@@ -38,7 +43,15 @@ const faqs = [
   },
   {
     q: "おそうじ本舗のエアコンクリーニングの料金はいくらですか？",
-    a: "公式サイトの料金は、壁掛けタイプのお掃除機能なしが1台14,300円、お掃除機能付きが1台24,200円です。2台以上の同時注文では、それぞれ1台12,100円、22,000円になります。天井埋め込みタイプは1台27,500円です（いずれも税込・2026年12月15日確認）。",
+    a: "公式サイトの料金は、壁掛けタイプのお掃除機能なしが1台14,300円、お掃除機能付きが1台24,200円です。2台以上の同時注文では、それぞれ1台12,100円、22,000円になります。天井埋め込みタイプは1台27,500円です（いずれも税込・2026年12月26日確認）。",
+  },
+  {
+    q: "おそうじ本舗のエアコンクリーニングは値上げされましたか？",
+    a: "2026年8月1日のお見積り依頼分から価格が改定されました。壁掛けタイプ1台の料金は、お掃除機能なしが12,100円から14,300円、お掃除機能付きが20,900円から24,200円になっています。同時に、2台以上のまとめ割は1台あたり1,100円引きから2,200円引きに広がりました（いずれも税込・公式のお知らせを2026年12月26日確認）。それ以前の口コミや比較記事に載っている金額は、改定前の料金の場合があります。",
+  },
+  {
+    q: "キャンセル料はかかりますか？",
+    a: "公式のよくあるご質問では、作業日前3日以内のキャンセルは料金が発生する場合があると案内しています。金額や割合の記載は確認できませんでした（2026年12月26日確認）。予約の際に、担当店舗へキャンセル料の金額と連絡の期限をご確認ください。",
   },
   {
     q: "クリーニング後にエアコンが故障した場合、補償はありますか？",
@@ -59,7 +72,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "おそうじ本舗のエアコンクリーニングの口コミ・評判",
   datePublished: "2026-12-15",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -77,10 +90,10 @@ const faqJsonLd = {
 const h2Cls = "text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5";
 const linkCls = "text-sky-700 underline underline-offset-2";
 
-function Table({ rows, head }: { rows: string[][]; head?: string[] }) {
+function Table({ rows, head, wide }: { rows: string[][]; head?: string[]; wide?: boolean }) {
   return (
     <div className="overflow-x-auto rounded-2xl border border-slate-200">
-      <table className="w-full text-[0.95rem]">
+      <table className={`w-full text-[0.95rem]${wide ? " min-w-[600px]" : ""}`}>
         {head && (
           <thead>
             <tr className="bg-slate-100">
@@ -137,7 +150,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-26">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -146,12 +159,13 @@ export default function Page() {
             おそうじ本舗のエアコンクリーニングは、<strong className="font-semibold text-slate-900">高い評価と低い評価に分かれており、担当する店舗による差が大きい</strong>と考えられます。当サイトでは、みん評に投稿されたエアコンクリーニングの口コミ102件をすべて読み、内容を分類しました。公式サイトの料金・補償とあわせてご説明します。
           </p>
           <div className="mt-6 rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
-            <p className="font-bold text-sky-900 mb-2">要点（{CHECKED}）</p>
+            <p className="font-bold text-sky-900 mb-2">要点（口コミ・調査は12月15日、料金は12月26日に確認）</p>
             <ul className="text-sm leading-7 text-slate-700 list-disc pl-5 space-y-1">
               <li>みん評：エアコンクリーニングは平均3.32・102件（同サイトのカテゴリ平均3.05）</li>
               <li>オリコン顧客満足度調査：エアコンクリーニング部門79.8点・4位</li>
               <li>不満の内容は、作業後の故障・破損と、予約や訪問時刻・連絡に関するものが中心</li>
-              <li>料金：壁掛け14,300円、お掃除機能付き24,200円（1台・税込）</li>
+              <li>料金：壁掛け14,300円、お掃除機能付き24,200円（1台・税込。2026年8月1日に改定）</li>
+              <li>2台以上は1台あたり2,200円引き（通年）</li>
               <li>補償期間は作業後30日間</li>
             </ul>
           </div>
@@ -223,7 +237,7 @@ export default function Page() {
               <li>完全分解洗浄で内部がきれいになった（3件）</li>
             </ul>
             <p className="mt-4 text-xs leading-6 text-slate-500">
-              ※当サイトが{UPDATED}に102件をすべて読み、内容で分類した件数です。1件の投稿を複数の項目に数えている場合があり、投稿内容の事実関係は確認していません。口コミ本文の転載は控え、傾向の要約のみを掲載しています。
+              ※当サイトが2026年12月15日に102件をすべて読み、内容で分類した件数です。1件の投稿を複数の項目に数えている場合があり、投稿内容の事実関係は確認していません。口コミ本文の転載は控え、傾向の要約のみを掲載しています。
             </p>
           </section>
 
@@ -266,8 +280,83 @@ export default function Page() {
             <p className="mt-4 leading-8 text-slate-700">
               追加メニューの料金は壁掛けタイプのものです。たとえば、お掃除機能なし1台に完全分解洗浄と防カビチタンコーティングを加えると、合計は26,400円です（当サイトの計算）。床置きタイプとウィンドウタイプには対応していません。ほかの事業者との料金の比較は<Link href="/guide/cheap-cleaning/" className={linkCls}>エアコンクリーニングを安く頼む方法</Link>、ダスキンとの違いは<Link href="/guide/duskin-vs-osoujihonpo/" className={linkCls}>ダスキンとおそうじ本舗の比較</Link>に掲載しています。
             </p>
-            <p className="mt-2 text-xs text-slate-500 break-all">出典：おそうじ本舗「壁掛けタイプエアコンクリーニング」https://www.osoujihonpo.com/house-cleaning/aircon/wall/ ・「天井埋め込みタイプエアコンクリーニング」https://www.osoujihonpo.com/house-cleaning/aircon/ceil/ （{CHECKED}）。キャンペーンやクーポンの内容は時期により変わります。</p>
+            <h3 className="mt-8 mb-3 font-bold text-slate-900">2026年8月1日の価格改定</h3>
+            <p className="leading-8 text-slate-700 mb-4">
+              壁掛けタイプの料金は、2026年8月1日のお見積り依頼分から改定されました。公式のお知らせでは、2014年から12年間据え置いてきた価格を、資材・エネルギー費の高騰を理由に見直したと説明しています。口コミや比較記事に旧料金が残っている場合があるため、金額を比べる際は記事の日付をご確認ください。
+            </p>
+            <Table
+              head={["壁掛けタイプ（税込）", "改定前", "改定後"]}
+              rows={[
+                ["お掃除機能なし・1台", "12,100円", "14,300円（＋2,200円）"],
+                ["お掃除機能付き・1台", "20,900円", "24,200円（＋3,300円）"],
+                ["2台以上のまとめ割", "1台あたり1,100円引き", "1台あたり2,200円引き"],
+              ]}
+            />
+            <p className="mt-2 text-xs text-slate-500 break-all">出典：おそうじ本舗「壁掛けタイプエアコンクリーニング」https://www.osoujihonpo.com/house-cleaning/aircon/wall/ ・「天井埋め込みタイプエアコンクリーニング」https://www.osoujihonpo.com/house-cleaning/aircon/ceil/ （{PRICE_CHECKED}）。価格改定は、おそうじ本舗のお知らせ https://www.osoujihonpo.com/info/news/2026-0618-01/ （{PRICE_CHECKED}）</p>
             <OfficialLink heading="おそうじ本舗の公式サイトで料金・予約を確認する" />
+          </section>
+
+          <section id="campaign" className="scroll-mt-24">
+            <h2 className={h2Cls}>まとめ割と大掃除キャンペーン</h2>
+            <p className="leading-8 text-slate-700">
+              通年で利用できる割引は、2台以上を同時に注文した場合の<strong className="font-semibold text-slate-900">まとめ割（1台あたり2,200円引き）</strong>です。お掃除機能なしと付きを組み合わせた場合も対象になります。ただし、同一世帯での注文に限られ、天井埋め込みタイプと、キャンペーンなどのセットメニューに含まれるエアコンは対象外です。
+            </p>
+            <p className="mt-4 mb-4 leading-8 text-slate-700">
+              2026年12月26日時点では、大掃除キャンペーンのセットも掲載されています。エアコンを含むセットのうち、主な2種類の料金は次のとおりです。2027年1月6日〜31日に作業する場合は「オフピーク割」として、セット料金からさらに2,200円引きになると案内されています。
+            </p>
+            <Table
+              head={["セット（税込）", "2026年内の作業", "1月6日〜31日の作業（オフピーク割）"]}
+              rows={[
+                ["エアコン（お掃除機能なし）＋室外機", "19,800円", "17,600円"],
+                ["エアコン（お掃除機能付き）＋室外機", "29,700円", "27,500円"],
+                ["エアコン（お掃除機能なし）＋換気扇", "29,700円", "27,500円"],
+                ["エアコン（お掃除機能付き）＋換気扇", "39,600円", "37,400円"],
+              ]}
+            />
+            <p className="mt-4 leading-8 text-slate-700">
+              室外機とのセットは、単品の合計（お掃除機能なしの場合、14,300円＋5,500円＝19,800円）と同じ金額ですが、単品では3,300円の防カビチタンコーティングが無料で付きます。オフピーク割は自動では適用されません。お客様情報の入力画面で「オフピーク割」にチェックを入れるか、電話で希望を伝える必要があります。年末は混み合うため、作業日が1月以降になる場合があるとも案内されています。
+            </p>
+            <p className="mt-2 text-xs text-slate-500 break-all">出典：おそうじ本舗「まとめ割」https://www.osoujihonpo.com/campaign/aircon-multiple-units/ ・「大掃除キャンペーン」https://www.osoujihonpo.com/campaign/yearend-oosouji/ ・お知らせ https://www.osoujihonpo.com/info/news/2026-1225-01/ （{PRICE_CHECKED}）。オフピーク割の金額は、セット料金から2,200円を引いた当サイトの計算です。キャンペーンの内容は予告なく変わる場合があります。</p>
+          </section>
+
+          <section id="compare" className="scroll-mt-24">
+            <h2 className={h2Cls}>他社との料金比較</h2>
+            <p className="leading-8 text-slate-700 mb-4">
+              壁掛けタイプの公式料金を、ほかの4社と並べました。おそうじ本舗は、この中ではダスキンより安く、低価格帯の業者より高い位置にあります。
+            </p>
+            <Table
+              wide
+              head={["業者", "お掃除機能なし1台", "お掃除機能付き1台", "2台以上の料金（お掃除機能なし）"]}
+              rows={[
+                ["おそうじ本舗", "14,300円", "24,200円", "1台12,100円"],
+                ["ダスキン", "15,400円", "26,400円", "2台セット25,300円"],
+                ["おそうじ革命", "9,980円", "18,700円", "2台目以降7,980円〜"],
+                ["清風", "13,200円", "18,700円", "記載なし（家庭用）"],
+                ["アールクリーニング（首都圏）", "9,680円（12月31日受付分までの特別価格）", "18,700円", "2台目以降9,350円"],
+              ]}
+            />
+            <p className="mt-4 leading-8 text-slate-700">
+              料金の差には、防カビコートを含むか、駐車料金がかかるかといった条件の違いも含まれます。総額での比較は<Link href="/guide/cheap-cleaning/" className={linkCls}>エアコンクリーニングを安く頼む方法</Link>、各社の口コミは<Link href="/company/duskin-servicemaster/" className={linkCls}>ダスキン</Link>・<Link href="/company/osouji-kakumei" className={linkCls}>おそうじ革命</Link>・<Link href="/company/seifu-ac/" className={linkCls}>清風</Link>・<Link href="/company/r-cleaning/" className={linkCls}>アールクリーニング</Link>の各ページをご覧ください。
+            </p>
+            <p className="mt-2 text-xs text-slate-500">出典：各社公式サイトの掲載料金（税込）。おそうじ本舗とアールクリーニングは2026年12月26日、ほかの3社は2026年12月22日に確認しました。</p>
+          </section>
+
+          <section id="flow" className="scroll-mt-24">
+            <h2 className={h2Cls}>申し込みから支払いまでの流れ</h2>
+            <Table
+              head={["手順", "内容"]}
+              rows={[
+                ["1. 見積もりの依頼", "公式サイトの見積もりカート、または電話で依頼します（無料）。カートで依頼すると確認メールが届きます。届かない場合は、申し込みが完了していない可能性があります"],
+                ["2. 訪問日の決定", "担当スタッフから電話があり、日程を決めます。携帯電話の番号から連絡が来る場合があります"],
+                ["3. 最終見積もりと作業", "最終の見積もり確認とクリーニングは同じ日に行われます。時間・料金・作業内容の確認が済んでから作業が始まります"],
+                ["4. 仕上がりの確認", "作業後に仕上がりを確認します。やり残しがあった場合は、再度クリーニングを行うと案内されています"],
+                ["5. 支払い", "作業後に現金・クレジットカード・電子決済で支払います。カードと電子決済に対応していない店舗があります"],
+              ]}
+            />
+            <p className="mt-4 leading-8 text-slate-700">
+              担当する店舗を自分で選びたい場合は、公式アプリを利用する方法があります。アプリでは近くの店舗を評価や口コミ件数で絞り込めるほか、当日・翌日に作業できる店舗の検索や、店舗とのチャットもできると案内されています。店舗による差を指摘する口コミが多いため、依頼前に店舗の評価を確かめる手段として役立ちます。
+            </p>
+            <p className="mt-2 text-xs text-slate-500 break-all">出典：おそうじ本舗「ご注文の流れ」https://www.osoujihonpo.com/flow/ ・「おそうじ本舗の公式アプリ」https://www.osoujihonpo.com/campaign/osoujihonpo-app/ ・「よくあるご質問」https://www.osoujihonpo.com/house-cleaning/faq/ （{PRICE_CHECKED}）</p>
           </section>
 
           <section id="warranty" className="scroll-mt-24">
@@ -294,7 +383,7 @@ export default function Page() {
                 ["型番と製造年", "お掃除機能の有無、9年以上の機種、完全分解洗浄の可否で、料金や対応が変わります"],
                 ["完全分解洗浄で部品を外せなかった場合の料金", "送風ファンを外せなかった、または完全分解されていなかったという口コミが3件ありました"],
                 ["作業後の動作と内部の状態", "立ち会いのうえで、パネルの開閉・異音・水漏れと、送風ファンの汚れの残りをその場で確かめます"],
-                ["キャンセル料と駐車場代", "公式サイトに、キャンセル料や駐車場代が発生する場合があると記載されています"],
+                ["キャンセル料と駐車場代", "作業日前3日以内のキャンセルは料金が発生する場合があると公式に記載されています。金額は書かれていないため、予約の際にご確認ください。駐車スペースがない場合は駐車場代が必要になることがあります"],
               ]}
             />
             <p className="mt-4 leading-8 text-slate-700">
@@ -311,6 +400,7 @@ export default function Page() {
                 ["所在地", "東京都港区港南2-15-3 品川インターシティC棟"],
                 ["設立", "1997年2月"],
                 ["作業を行う事業者", "フランチャイズの加盟店"],
+                ["対応地域", "全国47都道府県（公式の店舗一覧の表示）"],
                 ["電話番号", "0120-24-1000（9:00〜18:00・年末年始を除く）"],
                 ["支払い方法", "現金・クレジットカード・電子決済（カード・電子決済に対応できない店舗あり）"],
                 ["公式サイト", "osoujihonpo.com"],

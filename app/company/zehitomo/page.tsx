@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/zehitomo" },
 };
 
-const UPDATED = "2026年12月15日";
+const UPDATED = "2026年12月26日";
 
 const toc = [
   { id: "conclusion", label: "結論：評判は3つの出典で分かれます" },
@@ -24,6 +24,7 @@ const toc = [
   { id: "good", label: "口コミ・評判の傾向" },
   { id: "bad", label: "ご利用前の注意点" },
   { id: "stop", label: "プロからの連絡を止める方法・キャンセル" },
+  { id: "damage", label: "作業で破損や事故が起きた場合の扱い" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
   { id: "price", label: "料金の目安" },
@@ -58,6 +59,14 @@ const faqs = [
     a: "依頼をキャンセルすると、提案したプロに自動で通知が届きます。公式ヘルプでも、不要な連絡を避けるため、プロを選ばない場合は極力キャンセルを選ぶよう案内しています。ダッシュボードで該当の依頼を開き、「検討状況を更新/キャンセル」から手続きします。ゼヒトモからのメールは、アカウント設定の「通知設定」で配信を止められます（2026年12月15日確認）。",
   },
   {
+    q: "作業中にエアコンや家財が破損した場合、ゼヒトモの補償はありますか？",
+    a: "公式ヘルプでは、ゼヒトモで成約した依頼で事故や破損が発生した場合、修理や治療にかかる費用などは事業者が負担すると案内しています。ゼヒトモは依頼のためのシステムや情報を提供する立場と説明されています（2026年12月26日確認）。採用する前に、プロが損害賠償保険に加入しているかと、作業後の不具合に対応する期間をご確認ください。",
+  },
+  {
+    q: "プロに電話で相談できますか？",
+    a: "できます。公式ヘルプでは、提案があったプロとはシステム内のチャットと電話で連絡を取れると案内しています。電話は「電話する」を選択してかけます（2026年12月26日確認）。金額や作業範囲など後から確かめたい内容は、電話で話した後にチャットの文面でも残しておくことをおすすめします。",
+  },
+  {
     q: "料金はどのくらいかかりますか？",
     a: "料金は依頼するプロや作業内容によって異なります。複数の提案を比較できるため、内容と金額を比較してプロを選べます。追加作業が発生する場合は別途費用がかかることがあるため、事前に総額をご確認ください。",
   },
@@ -69,7 +78,7 @@ const articleJsonLd = {
   headline:
     "ゼヒトモの評判・口コミ・レビュー｜公式4.8とみん評2.84の違い、エアコン修理の料金【2026年11月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -110,7 +119,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-26">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -123,7 +132,7 @@ export default function Page() {
             エアコン修理の依頼先を決めかねている場合、複数のプロから提案を受け取って比較できるサービスを利用する方法があります。
             本記事では、フォーム入力でプロから相見積もり提案が届くマッチングサービス
             <strong className="font-semibold text-slate-900">ゼヒトモ</strong>
-            について、みん評の口コミ230件の内訳とエアコンに関する口コミ、料金の考え方、対応エリアと特徴、メリット・デメリットを、評価される点と注意点の両面から中立的な立場でまとめています。
+            について、みん評の口コミ230件（2026年11月13日の確認時点）の内訳とエアコンに関する口コミ、料金の考え方、対応エリアと特徴、メリット・デメリットを、評価される点と注意点の両面から中立的な立場でまとめています。
           </p>
           <p className="mt-4 text-sm leading-7 text-slate-500">
             ※当サイトでは、口コミ本文の転載・創作を控え、確認できた傾向の要約のみを掲載しています。料金や対応内容は時期・地域・依頼内容により変わるため、最新の情報はお申し込み時にご確認ください（口コミの確認：2026年11月13日）。
@@ -298,6 +307,22 @@ export default function Page() {
               金額の交渉や日時の変更、プロとのトラブルについて、ゼヒトモは原則として仲介・関与しないと公式ヘルプに記載されています。エアコン修理では、作業範囲・総額・作業後の不具合への対応を、採用する前にチャットの文面で確認しておくと、後から確かめやすくなります。みん評には2026年12月にも、リフォームの依頼で、約束した訪問日に業者が来なかったという依頼者の投稿がありました。
             </p>
             <p className="mt-3 text-xs text-slate-400 break-all">出典：ゼヒトモ公式ヘルプ「依頼のキャンセル方法について」https://support.zehitomo.com/hc/ja/articles/360006915611 ・「メールの配信停止方法」https://support.zehitomo.com/hc/ja/articles/6175996682381 ・「退会をご検討されている方へ」https://support.zehitomo.com/hc/ja/articles/360007648331 ・「プロとの連絡手段について」https://support.zehitomo.com/hc/ja/articles/360006915431 ・「プロ採用後のキャンセルについて」https://support.zehitomo.com/hc/ja/articles/360006914771 （いずれも2026年12月15日確認）</p>
+          </section>
+
+          <section id="damage" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">作業で破損や事故が起きた場合の扱い</h2>
+            <p className="leading-8 text-slate-700">
+              ゼヒトモで成約した依頼で事故や破損が発生した場合、修理や治療にかかる費用などは<strong className="font-semibold">作業した事業者が負担する</strong>と、公式ヘルプで案内されています。ゼヒトモは依頼のためのシステムや情報を提供する立場と説明されているため、補償の内容は採用するプロによって変わります。
+            </p>
+            <p className="mt-4 mb-4 leading-8 text-slate-700">
+              エアコンの修理や取り付けでは、水漏れや壁・配管の破損が後から見つかることがあります。採用ボタンを押す前に、次の3点をチャットでご確認ください。
+            </p>
+            <ul className="space-y-3 text-slate-700 leading-7">
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>損害賠償保険に加入しているか、エアコン本体と家財の破損が対象に含まれるか</li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>作業後の不具合に無料で対応する期間</li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>不具合があったときの連絡先（事業者名・電話番号）</li>
+            </ul>
+            <p className="mt-3 text-xs leading-6 text-slate-500 break-all">出典：ゼヒトモ公式ヘルプ「損害賠償補償について」https://support.zehitomo.com/hc/ja/articles/11243644172301 ・「プロとの連絡手段について」https://support.zehitomo.com/hc/ja/articles/360006915431 （2026年12月26日確認）。確認項目は当サイトの提案です。</p>
           </section>
 
           <section id="merit" className="scroll-mt-24">
