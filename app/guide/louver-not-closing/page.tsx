@@ -4,13 +4,14 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "エアコンのルーバー（風向板）が閉まらない原因｜故障ではない場合・リセット方法・修理料金の目安【メーカー公式】",
+    "エアコンのルーバー・フラップが閉まらない原因｜霧ヶ峰（三菱電機）・日立・パナソニックの公式FAQで確認・リセット方法・修理料金の目安",
   description:
-    "停止してもエアコンのルーバー（風向板・フラップ）が閉まらない原因と対処を、日立・パナソニック・三菱電機の公式FAQとダイキンの取扱説明書で確認しました。内部クリーン運転中など故障ではない場合の見分け方、リセット手順、日立が公表するルーバー修理料金の目安（16,000円〜）を掲載しています。",
+    "エアコンのルーバー（フラップ）が停止後に閉まらない原因と対処を、三菱電機（霧ヶ峰）・日立・パナソニックの公式FAQとダイキンの取扱説明書で確認しました。内部クリーンやみまもり設定など故障ではない場合の見分け方、リセット手順、日立のルーバー修理料金の目安（16,000円〜）を掲載しています。",
   alternates: { canonical: "/guide/louver-not-closing/" },
 };
 
 const UPDATED = "2026年11月19日";
+const MEL_CHECKED = "2026年12月26日";
 
 const faqs = [
   {
@@ -78,12 +79,12 @@ export default function LouverNotClosingPage() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             エアコンのルーバー（風向板）が閉まらない原因
             <br className="hidden md:block" />
-            故障ではない場合の見分け方とリセット方法
+            故障ではない場合の見分け方とリセット方法（霧ヶ峰・日立・パナソニック・ダイキン）
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-19">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-26">最終更新：{MEL_CHECKED}</time>
           </div>
         </header>
 
@@ -102,6 +103,44 @@ export default function LouverNotClosingPage() {
               <li>リセットしても閉まらない・異音がする・ルーバーが破損している → 販売店またはメーカーへ点検をご依頼ください</li>
             </ol>
           </div>
+
+          <section id="mitsubishi" className="mt-8">
+            <h2 className="text-xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-4">霧ヶ峰（三菱電機）の上下風向フラップが閉まらない場合</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-3">
+              三菱電機のルームエアコン「霧ヶ峰」で停止後もフラップが閉まらない場合について、三菱電機の公式FAQ（No.1904・No.10363）は次の3つの機能を挙げています（{MEL_CHECKED}確認）。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm min-w-[600px]">
+                <thead>
+                  <tr>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">機能</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">フラップの状態（公式FAQの記載）</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">確認・解除の方法</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold align-top whitespace-nowrap">内部クリーン</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">運転停止後に室内機内部を乾燥させるため、送風と弱暖房運転などを行います。フラップは上吹きとなり、微風運転を行います</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">運転ランプ・クリーンランプなどが点灯します。リモコンで設定を解除できます</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold align-top whitespace-nowrap">フィルター自動おそうじ</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">フィルターおそうじメカ搭載機種では、運転積算時間が24時間を経過すると、運転停止後にフィルターの掃除を自動で行います</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">クリーンランプなどが点灯します。終了までお待ちください</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold align-top whitespace-nowrap">高温／低温みまもり</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">設定中は、運転停止中（内部クリーン運転の終了後も含む）でも上下風向フラップが水平になり、定期的に微風で送風します。室温が28℃以上（高温みまもり）・10℃以下（低温みまもり）になると、自動で冷房・暖房を始めます</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">みまもりランプの点灯を確認します。リモコンの「停止」では設定は取り消されないため、「みまもり」ボタンで設定を変更します</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-400">
+              ※出典: 三菱電機 よくあるご質問 No.1904（更新日時 2026/06/15）・No.10363（公開日時 2025/11/19）。{MEL_CHECKED}確認。点灯するランプや搭載する機能は機種により異なります。いずれにも当てはまらない場合は、下のリセット手順をお試しください。
+            </p>
+          </section>
         </div>
 
         <div className="max-w-3xl mx-auto px-5 mt-12 space-y-14">
@@ -245,7 +284,7 @@ export default function LouverNotClosingPage() {
               <li>パナソニック 取扱説明書 CS-X221C/X251C/X281C https://panasonic.jp/manualdl/p-db/cs/cs_281cx_01.pdf</li>
               <li>パナソニック 修理診断ナビ（CS-X255C）https://jpn.faq.panasonic.com/app/answers/monshin/kata/CS-X255C</li>
               <li>三菱電機 よくあるご質問 No.1904「運転を止めたが、運転が止まらない。」https://faq01.mitsubishielectric.co.jp/faq/show/1904?site_domain=default</li>
-              <li>三菱電機 よくあるご質問 No.10363「エアコンの運転停止・内部クリーン運転終了後も上下風向フラップが閉じない」https://faq01.mitsubishielectric.co.jp/faq/show/10363?site_domain=default</li>
+              <li>（No.1904・No.10363 は {MEL_CHECKED} に再確認）三菱電機 よくあるご質問 No.10363「エアコンの運転停止・内部クリーン運転終了後も上下風向フラップが閉じない」https://faq01.mitsubishielectric.co.jp/faq/show/10363?site_domain=default</li>
               <li>ダイキン ルームエアコン取扱説明書 RXシリーズ／Rシリーズ（3P780650-5）、Eシリーズ（3P787847-3）（ダイキン DT-NET 掲載）</li>
             </ul>
           </section>

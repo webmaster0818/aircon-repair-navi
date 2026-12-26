@@ -12,12 +12,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/ksdenki-repair" },
 };
 
-const UPDATED = "2026年12月15日";
+const UPDATED = "2026年12月26日";
 
 const toc = [
   { id: "summary", label: "ケーズデンキの出張修理とは" },
   { id: "company", label: "運営会社・基本情報" },
-  { id: "good", label: "口コミ・評判の傾向" },
+  { id: "good", label: "口コミの掲載について" },
   { id: "bad", label: "制限条件・利用前の注意点" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
@@ -65,7 +65,7 @@ const articleJsonLd = {
   headline:
     "ケーズデンキのエアコン修理依頼・修理受付｜WEB受付フォーム・電話窓口の有無・出張修理料金と診断料",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -89,7 +89,7 @@ export default function Page() {
       <Breadcrumb
         items={[
           { name: "業者一覧", href: "/ranking" },
-          { name: "ケーズデンキの出張修理の口コミ・評判", href: "/company/ksdenki-repair" },
+          { name: "ケーズデンキのエアコン修理依頼・修理受付", href: "/company/ksdenki-repair" },
         ]}
       />
 
@@ -106,7 +106,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-26">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -119,7 +119,7 @@ export default function Page() {
             エアコンが急に効かなくなった、水漏れや異音が発生したといった場合、全国に店舗がある
             <strong className="font-semibold text-slate-900">ケーズデンキの出張修理</strong>
             は窓口が明確で、相談しやすい選択肢です。
-            本記事では、運営会社の基本情報・料金の仕組み・口コミの傾向・依頼前に確認すべき点を、当サイトが公式ページを直接確認した内容（2026年7月11日確認）をもとに、良い点と注意すべき点の両面から中立的な立場でまとめています。
+            本記事では、運営会社の基本情報・修理の申し込み方法・料金の仕組み・依頼前に確認すべき点を、当サイトが公式ページを直接確認した内容（2026年7月11日確認）をもとに、良い点と注意すべき点の両面から中立的な立場でまとめています。
           </p>
 
           <div className="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-6">
@@ -195,31 +195,12 @@ export default function Page() {
           </section>
 
           <section id="good" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判の傾向</h2>
-            <p className="leading-8 text-slate-700 mb-6">
-              当サイトの方針として、口コミ本文の転載・創作は行わず、レビューサイト・体験談ブログ・Q&Aサイト等で確認できた<strong className="font-semibold">傾向の要約</strong>のみを掲載しています（2026年7月調査）。
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミの掲載について</h2>
+            <p className="leading-8 text-slate-700">
+              当サイトでは、出典と件数を示せる第三者の口コミのみを掲載する方針としています。ケーズデンキの出張修理については、出典と件数を示せる口コミをまだ確認できていないため、口コミの傾向は掲載していません（2026年12月26日時点）。以前掲載していた出典件数のない傾向の要約は、同日に削除しました。
             </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
-                <h3 className="font-bold text-sky-800 mb-3">好意的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・大手量販店で問い合わせ先が明確だったという声</li>
-                  <li>・WEB受付フォームからの申込みがわかりやすかったという声</li>
-                  <li>・購入品が保証期間内で、無料で修理してもらえたという声</li>
-                </ul>
-              </div>
-              <div className="rounded-2xl border border-orange-100 bg-orange-50/50 p-6">
-                <h3 className="font-bold text-orange-800 mb-3">否定的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・直らなかった／症状が出なかったのに診断料・出張料を請求されたという声</li>
-                  <li>・専門の緊急業者に比べて訪問までに日数がかかったという声</li>
-                  <li>・担当者によって対応の丁寧さに差を感じたという声</li>
-                </ul>
-              </div>
-            </div>
-            <p className="mt-4 text-xs text-slate-400">※複数のレビュー紹介サイト・体験談ブログ・Q&Aサイトに掲載された内容の傾向を当サイトで整理したものです。個別の体験を保証するものではありません。作業品質・訪問までの日数は担当者や時期により差が出る場合があります。</p>
             <p className="mt-4 leading-8 text-slate-700">
-              否定的な傾向の多くは、想定外の診断料・出張料と、訪問までの日数に関するものです。いずれも申込時に<strong className="font-semibold">診断料・出張料の有無と金額、訪問の目安時期を確認</strong>することで、多くは防ぐことができます。
+              利用前の判断材料としては、公式に記載されている条件（診断料・出張料の扱い、見積もり後キャンセル時の診断料、長期無料保証の範囲）が確実です。次の節で、公式の記載にもとづく注意点をまとめています。申込時には<strong className="font-semibold">診断料・出張料の有無と金額、訪問の目安時期</strong>をご確認ください。
             </p>
           </section>
 
@@ -255,7 +236,7 @@ export default function Page() {
                 <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
                   <li>症状未再現・キャンセル時も診断料・点検料・出張料がかかる場合があります</li>
                   <li>修理料金の実額が非公開のため、事前の見積もり確認が必要です</li>
-                  <li>保証切れの場合は有料で、割高になる傾向があります</li>
+                  <li>保証切れの場合は有料で、金額は現地での見積もりで決まります</li>
                   <li>訪問は調整制のため、急ぎの故障には適していません</li>
                 </ul>
               </div>
