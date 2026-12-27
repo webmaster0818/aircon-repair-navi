@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/panasonic-repair" },
 };
 
-const UPDATED = "2026年12月16日";
+const UPDATED = "2026年12月27日";
 
 const toc = [
   { id: "conclusion", label: "本記事の要点" },
@@ -21,6 +21,7 @@ const toc = [
   { id: "compare", label: "メーカー直営と街の業者の比較表" },
   { id: "fit", label: "メーカーが向く方・街の業者が向く方" },
   { id: "parts", label: "古い機種の修理と部品保有期間" },
+  { id: "other-products", label: "冷蔵庫など、エアコン以外の修理料金の調べ方" },
   { id: "faq", label: "よくある質問" },
   { id: "last", label: "まとめ" },
 ];
@@ -88,6 +89,10 @@ const faqs = [
     q: "メーカーと街の業者では、どちらが早く訪問できますか？",
     a: "繁忙期（真夏）はどの窓口も混み合いますが、24時間受付・最短即日対応を掲げる街の専門業者のほうが早く訪問できる場合があります。ただし、到着までの時間は地域や混雑状況によって変わるため、お急ぎの場合はメーカーと業者の両方に問い合わせ、到着が早い方に依頼する相見積もりが有効です。",
   },
+  {
+    q: "パナソニックの冷蔵庫の修理料金も、このページの金額と同じですか？",
+    a: "当サイトはエアコン修理の専門サイトのため、冷蔵庫の修理料金（出張料・技術料・部品代）は確認・掲載していません。パナソニック公式の冷蔵庫サポートページでは、品番ごとのサポートページで「修理の目安金額」と、補修用性能部品の保有期間から修理できる品番かを確認できると案内されています。修理の相談窓口はエアコンと同じ0120-878-554（9:00〜18:00・年中無休）です（2026年12月27日確認）。正確な金額は、お使いの冷蔵庫の品番で公式の目安金額をご確認ください。",
+  },
 ];
 
 const articleJsonLd = {
@@ -96,7 +101,7 @@ const articleJsonLd = {
   headline:
     "パナソニックの出張修理料金｜出張料（出張費）4,950円＋技術料＋部品代・キャンセル料・料金の目安の調べ方【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +142,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-16">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-27">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -418,6 +423,34 @@ export default function Page() {
             <div className="mt-6">
               <Link href="/cost/replace-vs-repair" className="inline-flex items-center gap-1 text-sky-600 font-bold hover:underline text-sm">修理と買い替えどちらが得か判断する →</Link>
             </div>
+          </section>
+
+          <section id="other-products" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">冷蔵庫など、エアコン以外の修理料金の調べ方</h2>
+            <p className="leading-8 text-slate-700">
+              本ページの金額（出張料4,950円・指定料金2,200円）は、パナソニック公式FAQに記載されたエアコンの出張修理の料金です。当サイトはエアコン修理の専門サイトのため、
+              <strong className="font-semibold">冷蔵庫・洗濯機などの修理料金は確認・掲載していません</strong>
+              。冷蔵庫について、2026年12月27日にパナソニック公式の冷蔵庫サポートページで確認できた内容は次のとおりです。
+            </p>
+            <div className="mt-5 overflow-hidden rounded-2xl border border-slate-200">
+              <table className="w-full text-[0.95rem]">
+                <tbody>
+                  {[
+                    ["修理料金の目安", "冷蔵庫の品番ごとのサポートページで「修理の目安金額」を確認できると案内されています（金額の一覧表は冷蔵庫サポートページには掲載されていません）"],
+                    ["修理できる品番か", "補修用性能部品の保有期間から、修理可能な品番かを確認できます。一部の機種は修理受付を終了しています"],
+                    ["修理の相談窓口", "修理ご相談窓口 0120-878-554（9:00〜18:00・年中無休）。つながらない場合は03-6633-6700（有料）。エアコンと同じ番号です"],
+                    ["販売店の保証", "修理の申し込みは、お買い上げの販売店への相談が案内されています。販売店の延長保証に加入している場合は、販売店が相談先です"],
+                    ["IoT対応冷蔵庫の延長保証", "対象の冷蔵庫を専用アプリ「Cool Pantry」または「Live Pantry」に接続して商品登録し、サービスに申し込むと、メーカー保証（1年）に加えて延長保証（2年）が無料で適用されます"],
+                  ].map(([k, v], i) => (
+                    <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      <th className="text-left align-top font-semibold text-slate-600 w-1/3 px-4 py-3 border-b border-slate-100">{k}</th>
+                      <td className="text-slate-700 px-4 py-3 border-b border-slate-100">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-xs text-slate-400">出典：<a href="https://panasonic.jp/reizo/support.html" target="_blank" rel="noopener noreferrer" className="underline">パナソニック公式「冷蔵庫 サポート」</a>（2026年12月27日確認）。冷蔵庫の出張料・技術料が本ページのエアコンの金額と同じかどうかは、当サイトでは確認できていません。</p>
           </section>
 
           <section id="faq" className="scroll-mt-24">
