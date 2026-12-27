@@ -6,13 +6,13 @@ import SiteShot from "@/app/components/SiteShot";
 
 export const metadata: Metadata = {
   title:
-    "ベアーズ（ハッピーベアーズ）のエアコンクリーニングの口コミ・評判｜料金・オプション・対応エリアを調査【2026年11月】",
+    "ベアーズ（ハッピーベアーズ）のエアコンクリーニングの口コミ・評判｜料金・オプション・対応エリアを調査【2026年12月】",
   description:
-    "ベアーズ（公式サイト happy-bears.com・通称ハッピーベアーズ）のエアコンクリーニングの口コミ34件の傾向、料金14,190円〜とオプション4種、作業時間、対応39都道府県を公式で確認してまとめています。",
+    "ベアーズ（公式サイト happy-bears.com・通称ハッピーベアーズ）のエアコンクリーニングの口コミ34件の傾向、料金14,190円〜とオプション4種、作業時間、対応39都道府県、キャンセル規定と対応できない機種を公式で確認してまとめています。",
   alternates: { canonical: "/company/happy-bears" },
 };
 
-const UPDATED = "2026年11月24日";
+const UPDATED = "2026年12月27日";
 
 const toc = [
   { id: "summary", label: "ベアーズとは" },
@@ -22,6 +22,7 @@ const toc = [
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
   { id: "price", label: "料金の目安" },
+  { id: "conditions", label: "依頼前に確認したい条件" },
   { id: "flow", label: "依頼から作業完了までの流れ" },
   { id: "faq", label: "よくある質問" },
   { id: "last", label: "まとめ" },
@@ -48,15 +49,23 @@ const faqs = [
     q: "どのような支払い方法がありますか？",
     a: "公式サイトでは、クレジットカードの事前登録による決済や、後払い決済(コンビニ・銀行振込・郵便局など)が案内されています。詳細はお申し込み時にご確認ください。",
   },
+  {
+    q: "キャンセル料はかかりますか？",
+    a: "公式サイトでは、日程の変更・キャンセルはサービス実施日の前日12時までに連絡するよう案内されています。12時以降に連絡した場合は、サービス料金の100％のキャンセル料がかかると記載されています（2026年12月27日・公式確認）。",
+  },
+  {
+    q: "クリーニングを頼めないエアコンはありますか？",
+    a: "公式サイトでは、床置きタイプとウィンドウ（窓用）タイプには対応していないと案内されています。また、富士通 ノクリアXシリーズ、シャープ Airestシリーズ、三菱電機 FZシリーズの3機種は、お掃除機能の有無にかかわらずお掃除機能付きの料金（21,780円）での案内です。お掃除機能付きは上部と左右に5cmほどの空間が必要で、足りない場合は作業を断られることがあります（2026年12月27日・公式確認）。",
+  },
 ];
 
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "ベアーズ（ハッピーベアーズ）のエアコンクリーニングの口コミ・評判｜料金・オプション・対応エリアを調査【2026年11月】",
+    "ベアーズ（ハッピーベアーズ）のエアコンクリーニングの口コミ・評判｜料金・オプション・対応エリアを調査【2026年12月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -92,12 +101,12 @@ export default function Page() {
           <h1 className="text-[1.7rem] leading-snug md:text-[2.1rem] md:leading-tight font-bold text-slate-900">
             ベアーズ（ハッピーベアーズ）のエアコンクリーニングの口コミ・評判
             <br className="hidden md:block" />
-            料金・オプション・対応エリアを調査【2026年11月】
+            料金・オプション・対応エリアを調査【2026年12月】
           </h1>
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-24">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-27">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -267,11 +276,11 @@ export default function Page() {
           <section id="price" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">料金の目安</h2>
             <p className="leading-8 text-slate-700">
-              ベアーズのエアコンクリーニングの料金は、公式サイトで家庭用壁掛けエアコンの通常タイプが14,190円（税込）、お掃除機能付きが21,780円と案内されています（2026年10月15日・公式確認、11月24日に再確認し変更なし）。作業時間の目安は通常タイプが約120分、お掃除機能付きが約180分です。
+              ベアーズのエアコンクリーニングの料金は、公式サイトで家庭用壁掛けエアコンの通常タイプが14,190円（税込）、お掃除機能付きが21,780円と案内されています（2026年10月15日・公式確認、11月24日と12月27日に再確認し変更なし）。作業時間の目安は通常タイプが約120分、お掃除機能付きが約180分です（料金表の表示。同じページのよくある質問では「1台あたり1時間〜」「1.5時間〜」と案内されています）。
             </p>
             <div className="mt-5 overflow-x-auto">
               <table className="w-full text-sm border border-slate-200">
-                <caption className="text-left text-xs text-slate-500 mb-2">ベアーズ公式のエアコンクリーニングのオプション料金（税込・2026年11月24日確認）</caption>
+                <caption className="text-left text-xs text-slate-500 mb-2">ベアーズ公式のエアコンクリーニングのオプション料金（税込・2026年12月27日確認）</caption>
                 <thead className="bg-slate-50"><tr><th className="border border-slate-200 px-3 py-2 text-left">オプション</th><th className="border border-slate-200 px-3 py-2 text-left">料金</th><th className="border border-slate-200 px-3 py-2 text-left">公式の説明の要点</th></tr></thead>
                 <tbody>
                   <tr><td className="border border-slate-200 px-3 py-2">室外機</td><td className="border border-slate-200 px-3 py-2">+5,500円</td><td className="border border-slate-200 px-3 py-2">砂埃などの目詰まりを清掃し、効きと消費電力の改善を図る</td></tr>
@@ -287,7 +296,34 @@ export default function Page() {
             <p className="mt-4 leading-8 text-slate-700">
               お掃除機能付きは作業内容が変わり料金も上がるため、お持ちの機種を伝えたうえで、お申し込み時に最新の料金と総額をご確認ください。
             </p>
-            <p className="mt-3 text-xs text-slate-400">※料金は2026年11月24日時点の公式サイト（www.happy-bears.com/houseclean/aircon/）の表示です。変更される場合があるため、最新の金額は公式サイト・お申し込み時にご確認ください。</p>
+            <p className="mt-3 text-xs text-slate-400">※料金は2026年12月27日時点の公式サイト（www.happy-bears.com/houseclean/aircon/）の表示です。変更される場合があるため、最新の金額は公式サイト・お申し込み時にご確認ください。</p>
+          </section>
+
+          <section id="conditions" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">依頼前に確認したい条件（キャンセル・対応できない機種）</h2>
+            <p className="leading-8 text-slate-700">
+              ベアーズ公式のエアコンクリーニングのページには、料金表の下に「ご利用にあたって」として利用条件が記載されています。当サイトで2026年12月27日に確認した内容のうち、総額や依頼の可否に関わるものを次の表にまとめました。
+            </p>
+            <div className="mt-5 overflow-x-auto">
+              <table className="w-full min-w-[560px] text-sm border border-slate-200">
+                <caption className="text-left text-xs text-slate-500 mb-2">ベアーズ公式に記載されている利用条件（2026年12月27日確認）</caption>
+                <thead className="bg-slate-50"><tr><th className="border border-slate-200 px-3 py-2 text-left min-w-[8rem]">項目</th><th className="border border-slate-200 px-3 py-2 text-left">公式の記載の要点</th></tr></thead>
+                <tbody>
+                  <tr><td className="border border-slate-200 px-3 py-2">キャンセル・日程変更</td><td className="border border-slate-200 px-3 py-2">実施日の前日12時までに連絡。12時以降はサービス料金の100％のキャンセル料</td></tr>
+                  <tr><td className="border border-slate-200 px-3 py-2">対応していないタイプ</td><td className="border border-slate-200 px-3 py-2">床置きタイプ・ウィンドウ（窓用）タイプ</td></tr>
+                  <tr><td className="border border-slate-200 px-3 py-2">お掃除機能付きの料金になる機種</td><td className="border border-slate-200 px-3 py-2">富士通 ノクリアXシリーズ（AS-X〜）、シャープ Airestシリーズ（AY-L〇〇P・AY-R〇〇P）、三菱電機 FZシリーズ（MSZ-FZ〜）。分解に特殊な技術が要るため、お掃除機能の有無にかかわらず21,780円での案内</td></tr>
+                  <tr><td className="border border-slate-200 px-3 py-2">設置スペース</td><td className="border border-slate-200 px-3 py-2">お掃除機能付きは本体の上部と左右に5cm（握りこぶし1つ分）ほどの空間が必要。足りない場合は作業を断ることがある</td></tr>
+                  <tr><td className="border border-slate-200 px-3 py-2">設置の高さ</td><td className="border border-slate-200 px-3 py-2">3m以上の場合は高所作業代が追加になる可能性がある（金額の記載はなし）</td></tr>
+                  <tr><td className="border border-slate-200 px-3 py-2">製造から8年以上のエアコン</td><td className="border border-slate-200 px-3 py-2">清掃が原因の不具合は純正部品ではなく代替品での保証になる場合がある。劣化の状態によっては清掃を断ることがある。清掃が原因でない不具合は保証の対象外</td></tr>
+                  <tr><td className="border border-slate-200 px-3 py-2">年末年始</td><td className="border border-slate-200 px-3 py-2">期間中は価格が変動する場合がある（期間と金額の記載はなし）</td></tr>
+                  <tr><td className="border border-slate-200 px-3 py-2">法人会員・福利厚生</td><td className="border border-slate-200 px-3 py-2">勤務先が福利厚生代行サービスを利用している場合や、ベアーズの法人会員企業の場合は優待価格が適用される</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 leading-8 text-slate-700">
+              口コミの節で触れたとおり、みん評では予約・日程に関する不満や清掃後の不具合の声が見られます。キャンセル料が前日12時を境に100％になる点と、製造から8年以上の機種では保証の扱いが変わる点は、申し込み前に把握しておくと安心です。お持ちのエアコンが上の3機種に当たるかどうかは、室内機の側面などに貼られた型番で確認できます。
+            </p>
+            <p className="mt-3 text-xs text-slate-400">※出典：ベアーズ公式「エアコンクリーニング」ページ（www.happy-bears.com/houseclean/aircon/）の「ご利用にあたって」「特殊機種・対応不可エアコンについて」など。2026年12月27日時点の表示です。</p>
           </section>
 
           <section id="flow" className="scroll-mt-24">
@@ -348,9 +384,11 @@ export default function Page() {
             <h2 className="text-lg font-bold text-slate-900 mb-4">関連ページ</h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {[
+                { href: "/company/osouji-honpo", label: "おそうじ本舗の口コミ・評判" },
+                { href: "/company/osouji-kakumei", label: "おそうじ革命の口コミ・評判" },
+                { href: "/company/duskin-servicemaster", label: "ダスキンの口コミ・評判" },
+                { href: "/company/house-cleaning-110", label: "ハウスクリーニング110番の口コミ・評判" },
                 { href: "/ranking", label: "エアコン修理業者ランキング" },
-                { href: "/ranking/fast", label: "対応が早い修理業者" },
-                { href: "/cost/repair-price", label: "エアコン修理の料金相場" },
                 { href: "/cost/replace-vs-repair", label: "修理と買い替えどちらが得か" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="block rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 hover:border-sky-300 hover:bg-slate-50 transition-colors">
