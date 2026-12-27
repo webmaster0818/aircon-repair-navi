@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/take-service" },
 };
 
-const UPDATED = "2026年12月13日";
+const UPDATED = "2026年12月28日";
 
 const toc = [
   { id: "summary", label: "テイクサービスとは" },
@@ -91,7 +91,7 @@ const articleJsonLd = {
   headline:
     "テイクサービス（テイクサービス・エアコン）の口コミ・評判｜症状別の最低料金と注意点【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-13",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -132,7 +132,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-13">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-28">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -230,7 +230,7 @@ export default function Page() {
                     ["許認可の表示", "公式ページに建設業許可・電気工事業登録等の記載なし（施工する加盟店の許認可も非開示・2026年7月7日確認）"],
                     ["対応エリア", "全国対応（公式LP・2026年10月15日・10月30日確認。地域により対応スピードが異なる）"],
                     ["受付時間", "24時間365日（公称・2026年10月15日・10月30日確認。訪問時間は地域・状況により変動）"],
-                    ["対応スピード", "最短5分で急行（公称・2026年10月15日・10月30日確認）"],
+                    ["対応スピード", "最短5分で急行（公称・2026年12月28日に公式LPで再確認）。紹介記事の中には「最短30分」と記載しているもの（reform-site.net・2024年12月4日の記事）もありますが、公式LPの記載は「最短5分」です"],
                     ["実績", "年間30,000件（公称・算出条件の記載なし）"],
                     ["公式サイト", "aircon.assist-life-service.com（2026年10月15日・10月30日確認。以前の公式ページ aircon-syuri.jp は10月15日時点で接続できず）"],
                     ["支払い方法", "VISA・マスター・JCB（一部加盟店は不可）／法人の後日請求払いは条件付き対応"],
@@ -252,29 +252,28 @@ export default function Page() {
           <section id="good" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判の傾向</h2>
             <p className="leading-8 text-slate-700 mb-6">
-              当サイトでは口コミ本文の転載・創作を行わず、レビューサイト・Q&Aサイト等で確認できた<strong className="font-semibold">傾向の要約</strong>のみを掲載しています（2026年7月調査）。
+              当サイトでは口コミ本文の転載・創作を行わず、下の表の掲載元で当サイトが数えた口コミ・回答の範囲で傾向をまとめています（口評は2026年12月28日、Yahoo!知恵袋は2026年11月22日に確認）。
             </p>
             <div className="grid md:grid-cols-2 gap-4">
               <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
-                <h3 className="font-bold text-sky-800 mb-3">好意的な声の傾向</h3>
+                <h3 className="font-bold text-sky-800 mb-3">好意的な声（口評の良い口コミ8件）</h3>
                 <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・連絡から手配までが早かったという評価（24時間受付・即日対応への評価）</li>
-                  <li>・電話対応や訪問スタッフの説明が丁寧だったという声</li>
+                  <li>・エアコンに関するものは2件（取り付けの相見積もりで最安だった・深夜に連絡して翌朝のガス充填で改善した）</li>
+                  <li>・残る6件は換気扇交換・ブレーカー増設・漏電調査・アンテナ工事など、エアコン以外の電気工事に関するものです</li>
                 </ul>
               </div>
               <div className="rounded-2xl border border-orange-100 bg-orange-50/50 p-6">
-                <h3 className="font-bold text-orange-800 mb-3">否定的な声の傾向</h3>
+                <h3 className="font-bold text-orange-800 mb-3">否定的な声（下の表の掲載元の3件）</h3>
                 <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・見積額と最終請求額が異なったという指摘</li>
-                  <li>・相場より高く感じた、明細がわかりにくかったという指摘</li>
-                  <li>・ガス補充の明細（ガスの種類・量）が出されなかったという指摘（Yahoo!知恵袋・2024年9月）</li>
+                  <li>・口評の悪い口コミ2件（X〈旧Twitter〉の投稿・2018年12月と2023年7月）：対応の遅さ・請求額・説明への不満</li>
+                  <li>・Yahoo!知恵袋の質問1件（2024年9月）：口頭見積もりより支払いが高く、ガス補充の明細が「ガスチャージ」の1行だけだったという内容</li>
                 </ul>
               </div>
             </div>
-            <p className="mt-4 text-xs text-slate-400">※複数のレビュー紹介サイト・Q&Aサイトに掲載された内容の傾向を当サイトで整理したものです。個別の体験を保証するものではありません。紹介型サービスのため、実際の作業品質は担当する加盟店により差が出る点は構造的な特徴です。</p>
+            <p className="mt-4 text-xs text-slate-400">※掲載元に載っている口コミ・回答を当サイトで数え、内容を分類したものです。件数が少ないため、サービス全体の評価を表すものではありません。個別の体験を保証するものではありません。紹介型サービスのため、実際の作業品質は担当する加盟店により差が出る点は構造的な特徴です。</p>
             <p className="mt-2 text-xs text-slate-400">参照元: <a href="https://kuchihyou.xsrv.jp/take-service/" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">口評(総合4.0/5.0の口コミまとめ)</a> ／ <a href="https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10210386690" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">Yahoo!知恵袋(安全性を尋ねるQ&A・強い否定的な回答あり)</a> ／ <a href="https://reformfact.com/takeservice-reputation/" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">リフォームファクト(業界経験者による解説記事)</a>(いずれも2026年8月1日確認)／<a href="https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13304141278" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">Yahoo!知恵袋(2024年9月投稿・ガス補充の明細に関するQ&A)</a>(2026年11月22日確認)</p>
             <div className="mt-6 rounded-2xl border border-slate-200 p-6">
-              <h3 className="font-bold text-slate-800 mb-3">口コミの件数と内訳（当サイト集計・2026年11月22日確認）</h3>
+              <h3 className="font-bold text-slate-800 mb-3">口コミの件数と内訳（当サイト集計）</h3>
               <div className="overflow-hidden rounded-xl border border-slate-200">
                 <table className="w-full text-[0.9rem]">
                   <thead className="bg-slate-50">
@@ -286,22 +285,27 @@ export default function Page() {
                   </thead>
                   <tbody>
                     <tr className="bg-white">
-                      <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">口評（口コミまとめサイト）</td>
+                      <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">口評（口コミまとめサイト・2026年12月28日確認）</td>
                       <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">良い口コミ8件・悪い口コミ2件</td>
                       <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">良い口コミ8件のうちエアコンに関するものは2件（取り付けの相見積もりで最安だった・深夜に連絡して翌朝ガス充填で改善）で、残る6件は換気扇交換（2件）・ブレーカー増設・漏電調査・アンテナのブースター工事（2件）です。悪い口コミ2件はX（旧Twitter）の投稿（2018年12月・2023年7月）で、対応の遅さ・請求額・説明への不満です。総合4.0/5.0は同サイト独自の評価で、算出方法は示されていません</td>
                     </tr>
                     <tr className="bg-slate-50">
-                      <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">Yahoo!知恵袋（2024年9月17日投稿）</td>
+                      <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">Yahoo!知恵袋（2024年9月17日投稿・2026年11月22日確認）</td>
                       <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">質問1件・回答7件（閲覧2,120回）</td>
                       <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">ガス補充の口頭見積もり約2〜3万円に対し支払いは約4万円で、明細は後日求めても「ガスチャージ」の1行のみだったという質問です。回答では、ガス漏れの場合は漏れ箇所の修理を先に行うべきという指摘が複数あります</td>
+                    </tr>
+                    <tr className="bg-white">
+                      <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">セーフリー（電気工事の比較サイト・2026年12月28日確認）</td>
+                      <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">0件</td>
+                      <td className="align-top text-slate-700 px-3 py-2 border-b border-slate-100">テイクサービスの掲載ページはありますが、口コミの件数は「-件」の表示で、投稿はありません</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-              <p className="mt-3 text-xs text-slate-400">※件数は各ページに掲載されている口コミ・回答を当サイトで数えたものです（2026年11月22日時点）。口評の良い口コミの多くはエアコン以外の電気工事に関するもので、エアコン修理の評価として読める件数は限られています。</p>
+              <p className="mt-3 text-xs text-slate-400">※件数は各ページに掲載されている口コミ・回答を当サイトで数えたものです（各行の確認日時点）。口評の良い口コミの多くはエアコン以外の電気工事に関するもので、エアコン修理の評価として読める件数は限られています。</p>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
-              否定的な傾向はいずれも「金額の認識の相違」に関するものです。公式に掲載されているのは「〜」付きの最低料金で、最終的な金額は現地見積もりで決まるため、<strong className="font-semibold">作業前に総額見積もりを書面（またはスマートフォンの写真）で残す</strong>ことで、多くのトラブルを防ぐことができます。
+              否定的な声には、請求額や明細など金額に関する不満が含まれます。公式に掲載されているのは「〜」付きの最低料金で、最終的な金額は現地見積もりで決まるため、<strong className="font-semibold">作業前に総額見積もりを書面（またはスマートフォンの写真）で残す</strong>ことで、多くのトラブルを防ぐことができます。
             </p>
           </section>
 

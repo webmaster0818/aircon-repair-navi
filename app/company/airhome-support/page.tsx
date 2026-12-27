@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/airhome-support" },
 };
 
-const UPDATED = "2026年12月17日";
+const UPDATED = "2026年12月28日";
 
 const toc = [
   { id: "summary", label: "エアホームとは" },
@@ -92,7 +92,7 @@ const articleJsonLd = {
   headline:
     "エアホームのエアコン修理の評判｜口コミ・料金の調査結果【2026年12月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -133,7 +133,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-17">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-28">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -490,6 +490,45 @@ export default function Page() {
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span>所在地が<strong className="font-semibold">神奈川県横浜市西区浅間町1丁目4番3号 ウィザードビル402</strong>であること</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span>電話番号が<strong className="font-semibold">050-1793-2218</strong>（公式記載）であること</span></li>
             </ul>
+            <h3 className="mt-6 mb-3 text-lg font-bold text-slate-900">名前の似ているエアコン関連の事業者（2026年12月28日確認）</h3>
+            <p className="leading-8 text-slate-700 mb-3">
+              当サイトで確認したところ、エアコンの清掃や取り付けを行う、名前の似た別の事業者のサイトがあります。いずれも各社の公式サイトの記載に基づくもので、当ページのエアホームとの関係は各サイトに記載がありません。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="min-w-[560px] w-full text-sm border border-slate-200">
+                <thead className="bg-slate-50 text-slate-700">
+                  <tr>
+                    <th className="border border-slate-200 px-3 py-2 text-left min-w-[7rem]">名称（サイト）</th>
+                    <th className="border border-slate-200 px-3 py-2 text-left">主なサービス</th>
+                    <th className="border border-slate-200 px-3 py-2 text-left">電話番号</th>
+                    <th className="border border-slate-200 px-3 py-2 text-left">所在地・エリア</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-700">
+                  <tr>
+                    <td className="border border-slate-200 px-3 py-2">エアホーム（airhomesupport.com）＝当ページ</td>
+                    <td className="border border-slate-200 px-3 py-2">エアコン修理（冷えない・水漏れ・異音・電源が入らない・その他）</td>
+                    <td className="border border-slate-200 px-3 py-2">050-1793-2218</td>
+                    <td className="border border-slate-200 px-3 py-2">横浜市西区浅間町</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 px-3 py-2">エアーホーム／AIR HOME（airhome.hp.peraichi.com）</td>
+                    <td className="border border-slate-200 px-3 py-2">エアコンクリーニング・ハウスクリーニング。掲載料金は「地域一帯キャンペーン」のチラシが届いた方への特別価格と記載</td>
+                    <td className="border border-slate-200 px-3 py-2">047-773-9921</td>
+                    <td className="border border-slate-200 px-3 py-2">千葉県・東京都23区・埼玉県・神奈川県・茨城県の一部</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 px-3 py-2">Air Home Made（air-h-m.com）</td>
+                    <td className="border border-slate-200 px-3 py-2">エアコンの販売・取り付け工事（家庭用・業務用）</td>
+                    <td className="border border-slate-200 px-3 py-2">050-6872-1859</td>
+                    <td className="border border-slate-200 px-3 py-2">東京都調布市国領町（調布・三鷹・府中・世田谷など）</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="leading-8 text-slate-700 mt-3">
+              第三者の比較記事の中には、上記の清掃業者「AIR HOME」のエアコンクリーニング料金（ノーマル税込6,600円など）を当ページのエアホームの料金として紹介しているものがありました（otoko-kon.com・2026年6月18日公開の記事を12月28日に確認）。当ページのエアホームの公式サイトには、クリーニングのメニューや料金の記載はありません。また、所在地を横浜市西区浅間町と同じに記載しながら、電話番号を公式と異なる「050-1784-9930」としている紹介記事もありました（asahieito.co.jp・12月28日確認）。問い合わせの際は、公式サイトに記載された電話番号（050-1793-2218）をご利用ください。
+            </p>
           </section>
 
           <section id="faq" className="scroll-mt-24">
