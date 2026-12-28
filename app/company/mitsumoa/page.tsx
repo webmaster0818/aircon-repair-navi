@@ -8,16 +8,16 @@ export const metadata: Metadata = {
   title:
     "ミツモアのエアコン修理の評判｜保証（損害賠償補償・10万円保証）と手数料・料金の調査結果【2026年11月】",
   description:
-    "ミツモア（運営：株式会社ミツモア）のエアコン修理の保証・手数料・料金・口コミの傾向を公式ページで確認しました。最高1億円の損害賠償補償と最大10万円保証の違い・対象外の例（2026年11月23日確認）、成約金額の中央値（ガス漏れ修理18,000円など）をご説明します。",
+    "ミツモア（運営：株式会社ミツモア）のエアコン修理の保証・手数料・料金を公式ページで確認しました。最高1億円の損害賠償補償と最大10万円保証の違い・対象外の例（2026年11月23日確認）、成約金額の中央値（ガス漏れ修理18,000円など）をご説明します。",
   alternates: { canonical: "/company/mitsumoa" },
 };
 
-const UPDATED = "2026年11月23日";
+const UPDATED = "2026年12月28日";
 
 const toc = [
   { id: "summary", label: "ミツモアとは" },
   { id: "company", label: "運営会社・基本情報" },
-  { id: "good", label: "口コミ・評判の傾向" },
+  { id: "good", label: "口コミ・評判（出典と件数）" },
   { id: "bad", label: "制限条件・利用前の注意点" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
@@ -65,7 +65,7 @@ const articleJsonLd = {
   headline:
     "ミツモアのエアコン修理の評判｜保証（損害賠償補償・10万円保証）と手数料・料金の調査結果【2026年11月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-11-23",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -124,7 +124,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-23">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-28">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -137,7 +137,7 @@ export default function Page() {
             エアコンの修理や取り付けを依頼する際、料金が適正かどうかの判断に迷われる方は少なくありません。
             本記事では、最大5社から見積もりが届くマッチング型プラットフォーム
             <strong className="font-semibold text-slate-900">ミツモア</strong>
-            のエアコン関連サービスについて、当サイトが公式ページを直接確認した内容（2026年10月24日確認）をもとに、料金・手数料の仕組み・補償・口コミの傾向を、良い点・注意点の両面から中立的な立場でまとめています。
+            のエアコン関連サービスについて、当サイトが公式ページを直接確認した内容（2026年10月24日確認）をもとに、料金・手数料の仕組み・補償・口コミを、良い点・注意点の両面から中立的な立場でまとめています。
           </p>
 
           <div className="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-6">
@@ -147,7 +147,7 @@ export default function Page() {
               <li>・運営の株式会社ミツモアは<strong>施工を行わないプラットフォーム</strong>です。作業・品質・許認可・保証はすべて<strong>選んだプロによって異なり</strong>、仕組み上、品質に差が生じます</li>
               <li>・金額と口コミを比較してから選びたい方に適しています。<strong>当日または翌日中に修理したい急ぎの故障</strong>は、24時間受付・最短即日対応の直接依頼型（例：<Link href="/company/take-service" className="text-sky-700 underline">テイクサービス</Link>）との並行比較をおすすめします</li>
             </ul>
-            <p className="mt-3 text-xs text-slate-400">※2026年10月24日にミツモア公式ページで確認した内容です（事業者側の手数料率は2026年10月29日、保証の2制度は2026年11月23日、口コミの傾向は2026年7月12日の確認）。</p>
+            <p className="mt-3 text-xs text-slate-400">※2026年10月24日にミツモア公式ページで確認した内容です（事業者側の手数料率は2026年10月29日、保証の2制度は2026年11月23日、口コミは2026年12月28日にみん評で確認）。</p>
           </div>
         </div>
 
@@ -224,31 +224,30 @@ export default function Page() {
           </section>
 
           <section id="good" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判の傾向</h2>
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判（出典と件数）</h2>
             <p className="leading-8 text-slate-700 mb-6">
-              当サイトの方針として、口コミ本文の転載・創作は行わず、公式サイトのレビューや口コミ紹介サイトで確認できた<strong className="font-semibold">傾向の要約</strong>のみを掲載しています（2026年7月調査）。
+              当サイトでは、口コミ本文の転載・創作は行わず、出典と件数を示せるものだけを掲載しています。以下は、口コミサイト「みん評」のミツモアのページを2026年12月28日に確認した結果です。
             </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
-                <h3 className="font-bold text-sky-800 mb-3">好意的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・複数社の料金と口コミを比較してから選べたという声</li>
-                  <li>・見積もり通りの金額で、作業も時間通り・丁寧だったという声</li>
-                  <li>・チャットで事前に質問でき、対応が早かったという声</li>
-                </ul>
-              </div>
-              <div className="rounded-2xl border border-orange-100 bg-orange-50/50 p-6">
-                <h3 className="font-bold text-orange-800 mb-3">否定的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・依頼後にプロからの連絡・通知が多く戸惑ったという声</li>
-                  <li>・プロによって対応や品質に差を感じたという声</li>
-                  <li>・見積もりから依頼まで、やり取りに手間・時間がかかったという声</li>
-                </ul>
-              </div>
+            <div className="overflow-hidden rounded-2xl border border-slate-200">
+              <table className="w-full text-[0.95rem]">
+                <tbody>
+                  {[
+                    ["みん評の評点・件数", "2.84・242件（みん評のカテゴリ平均は2.74。エアコン以外の依頼を含む全カテゴリの口コミ）"],
+                    ["当サイトが読んだ範囲", "標準の並び順の1ページ目に表示される10件のうち、本文を読める9件（投稿日2023年10月5日〜2026年12月20日）"],
+                    ["うちエアコンに関する投稿", "4件（取り付け・取り外し、取り付け、交換工事、移設の見積もり）。4件とも不満の内容です"],
+                    ["4件の内容", "事業者側の都合による延期・キャンセルが2件（予約の前日の延期連絡、成約後の断り）、当日の追加料金の説明と作業の中止が1件、見積もり依頼の入力画面とキャンセル方法の分かりにくさが1件"],
+                  ].map(([k, v], i) => (
+                    <tr key={k} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+                      <th className="text-left align-top font-semibold text-slate-600 w-1/3 px-4 py-3 border-b border-slate-100">{k}</th>
+                      <td className="text-slate-700 px-4 py-3 border-b border-slate-100">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
-            <p className="mt-4 text-xs text-slate-400">※公式サイト掲載のレビューおよび口コミ紹介サイト（カジメモ／駅探PICKS ほか）で公開されている利用者の声の傾向を、当サイトで中立的に整理したものです。個別の体験を保証するものではありません。マッチング型のため、実際の作業品質は担当するプロにより差が出る点は構造的な特徴です。</p>
+            <p className="mt-4 text-xs text-slate-400">出典：みん評「ミツモアの口コミ・評判」（minhyo.jp/meetsmore・2026年12月28日確認）。分類は当サイトによるもので、口コミは投稿者個人の体験です。読んだのは242件のうち9件のため、利用者全体の傾向を示すものではありません。みん評も「サイトの性質上、厳しい声は多くなる」と案内しています。以前掲載していた件数のない傾向の要約は、同日に削除しました。</p>
             <p className="mt-4 leading-8 text-slate-700">
-              否定的な傾向の多くは、プロによる品質の差と、やり取りの手間に集約されます。<strong className="font-semibold">口コミの件数・内容を確認し、追加料金の条件を依頼前にチャットで記録しておく</strong>ことで、トラブルの多くは防ぐことができます。
+              ミツモアでは、実際の作業を選んだプロが担当します。依頼前に、<strong className="font-semibold">設置場所の階数や高所作業の有無、追加料金が発生する条件、事業者の都合で延期・キャンセルになった場合の扱い</strong>をチャットで確認し、記録に残しておくことをおすすめします。
             </p>
           </section>
 

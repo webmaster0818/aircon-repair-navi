@@ -8,18 +8,18 @@ export const metadata: Metadata = {
   title:
     "ライフ救急車のエアコン修理の評判｜口コミ・料金の調査結果【2026年10月】",
   description:
-    "エアコン修理の窓口「ライフ救急車」の料金・対応エリア・口コミの傾向を、公式ページで確認しています（2026年10月24日再確認）。運営は株式会社イエノナカカンパニー、料金は作業費5,500円〜＋部材費、対応エリアは9都府県です。登録電気工事業者の表示や1年保証の内容もご説明します。",
+    "エアコン修理の窓口「ライフ救急車」の料金・対応エリアを、公式ページで確認しています（2026年10月24日再確認）。運営は株式会社イエノナカカンパニー、料金は作業費5,500円〜＋部材費、対応エリアは9都府県です。登録電気工事業者の表示や1年保証の内容もご説明します。",
   alternates: { canonical: "/company/life-kyukyusha" },
   // 2026-12-17 okina 承認：公式サイトに接続できず料金を確かめられないため、確認できるまで掲載を外す（一覧・sitemap から除外・noindex）。
   robots: { index: false, follow: true },
 };
 
-const UPDATED = "2026年10月24日";
+const UPDATED = "2026年12月28日";
 
 const toc = [
   { id: "summary", label: "ライフ救急車とは" },
   { id: "company", label: "運営会社・基本情報" },
-  { id: "good", label: "口コミ・評判の傾向" },
+  { id: "good", label: "口コミの掲載について" },
   { id: "bad", label: "制限条件・利用前の注意点" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     q: "24時間対応していますか？",
-    a: "2026年10月24日に確認した公式ページでは、24時間受付や最短の駆けつけ時間の記載は確認できませんでした（「3つの強み」の画像に「急なトラブルも即日対応」とあります）。営業時間は「年中無休 365日施工」とされ、深夜・早朝の対応も可能ですが夜間料金が発生する場合があるとされています。訪問時間は地域や手配状況によって変わり、口コミでは当日連絡がつかない・エリア外を理由に直前で断られたという報告も見られます。お急ぎの場合は、受付時に到着の目安と対応可否をご確認ください。",
+    a: "2026年10月24日に確認した公式ページでは、24時間受付や最短の駆けつけ時間の記載は確認できませんでした（「3つの強み」の画像に「急なトラブルも即日対応」とあります）。営業時間は「年中無休 365日施工」とされ、深夜・早朝の対応も可能ですが夜間料金が発生する場合があるとされています。訪問時間は地域や手配状況によって変わります。お急ぎの場合は、受付時に到着の目安と対応可否をご確認ください。",
   },
   {
     q: "許認可（建設業許可・電気工事業登録）はありますか？",
@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     q: "トラブルを避けるための方法を教えてください。",
-    a: "口コミでは「ガス補充だけで根本修理をせずメーカー修理を勧められた」「不要な作業を勧められ高額請求だった」といった傾向の指摘があります。作業前に総額の見積もりを書面（またはスマートフォンの写真）で記録すること、その場で追加作業を即決しないこと、複数業者から相見積もりを取ることが有効です。",
+    a: "作業前に総額の見積もりを書面（またはスマートフォンの写真）で記録すること、その場で追加作業を即決しないこと、複数業者から相見積もりを取ることが有効です。",
   },
 ];
 
@@ -62,7 +62,7 @@ const articleJsonLd = {
   headline:
     "ライフ救急車のエアコン修理の評判｜口コミ・料金の調査結果【2026年10月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-24",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -86,7 +86,7 @@ export default function Page() {
       <Breadcrumb
         items={[
           { name: "業者一覧", href: "/ranking" },
-          { name: "ライフ救急車の口コミ・評判", href: "/company/life-kyukyusha" },
+          { name: "ライフ救急車のエアコン修理", href: "/company/life-kyukyusha" },
         ]}
       />
 
@@ -103,7 +103,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-10-24">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-28">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -124,7 +124,7 @@ export default function Page() {
             エアコンが急に効かなくなった際、24時間受付や迅速な対応を掲げる出張サービスは有力な選択肢のひとつです。
             本記事では、エアコンなど電気まわりのトラブルの出張受付窓口である
             <strong className="font-semibold text-slate-900">ライフ救急車</strong>
-            のエアコン修理について、当サイトが公式・関連情報を直接確認した内容（2026年10月24日に公式ページで再確認）をもとに、料金の実態・口コミの傾向・依頼前に確認すべき点を、良い点と注意すべき点の両面から中立的な立場でまとめています。
+            のエアコン修理について、当サイトが公式・関連情報を直接確認した内容（2026年10月24日に公式ページで再確認）をもとに、料金の実態・依頼前に確認すべき点を、良い点と注意すべき点の両面から中立的な立場でまとめています。
           </p>
 
           <div className="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-6">
@@ -132,9 +132,9 @@ export default function Page() {
             <ul className="space-y-2 text-[0.95rem] leading-7 text-slate-700">
               <li>・運営は<strong>株式会社イエノナカカンパニー（東京都台東区上野・センコーグループホールディングス株式会社の100%子会社）</strong>です（公式ページの会社概要）。料金は<strong>作業費5,500円〜＋部材費</strong>、対応エリアは<strong>9都府県（東京・埼玉・千葉・神奈川・愛知・宮城・大阪・兵庫・沖縄）</strong>です（2026年10月24日・公式確認）</li>
               <li>・施工は<strong>同社およびその提携業者</strong>です。登録電気工事業者の登録番号が公式に記載され、施工に不備があった場合の<strong>1年間の無償再施工</strong>が公式FAQに記載されています。症状別の料金実額は掲載されていません</li>
-              <li>・口コミには<strong>「ガス補充だけで根本修理をしない」「高額請求」「直前キャンセル」といった注意すべき傾向</strong>の指摘があるため、依頼前に<Link href="/cost/price-index/" className="text-sky-700 underline">料金の実額を公開している業者との相見積もり</Link>をおすすめします</li>
+              <li>・症状別の金額は公式に掲載されていないため、依頼前に<Link href="/cost/price-index/" className="text-sky-700 underline">料金の実額を公開している業者との相見積もり</Link>をおすすめします</li>
             </ul>
-            <p className="mt-3 text-xs text-slate-400">※2026年10月24日に公式ページ（lifeqq.info/denki/aircon/）で確認した内容です。口コミの傾向は2026年7月12日の調査です。</p>
+            <p className="mt-3 text-xs text-slate-400">※2026年10月24日に公式ページ（lifeqq.info/denki/aircon/）で確認した内容です。</p>
           </div>
         </div>
 
@@ -193,30 +193,12 @@ export default function Page() {
           </section>
 
           <section id="good" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判の傾向</h2>
-            <p className="leading-8 text-slate-700 mb-6">
-              当サイトの方針として、口コミ本文の転載・創作は行わず、Q&Aサイト・電話番号情報サイト等で確認できた<strong className="font-semibold">傾向の要約</strong>のみを掲載しています（2026年7月調査）。ライフ救急車自身による利用者の声の掲載は確認できず、第三者サイトでは注意を促す内容が目立ちました。
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミの掲載について</h2>
+            <p className="leading-8 text-slate-700">
+              当サイトでは、出典と件数を示せる第三者の口コミのみを掲載する方針としています。ライフ救急車については、出典と件数を示せる口コミを確認できていないため、口コミの傾向は掲載していません（2026年12月28日時点）。以前掲載していた件数のない傾向の要約は、同日に削除しました。
             </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
-                <h3 className="font-bold text-sky-800 mb-3">評価されている点（公称・傾向）</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・電話がつながりやすく、相談しやすいという声（一部）</li>
-                  <li>・エアコン以外の電気まわりのトラブルも相談できる窓口への評価</li>
-                </ul>
-              </div>
-              <div className="rounded-2xl border border-orange-100 bg-orange-50/50 p-6">
-                <h3 className="font-bold text-orange-800 mb-3">注意を促す声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・ガス補充だけで根本修理をせずメーカー修理を勧められた、という指摘</li>
-                  <li>・不要な作業を勧められ相場より高く感じた、という指摘</li>
-                  <li>・当日連絡がつかない、エリア外を理由に直前で断られた、という指摘</li>
-                </ul>
-              </div>
-            </div>
-            <p className="mt-4 text-xs text-slate-400">※Yahoo!知恵袋などのQ&Aサイト、電話番号情報サイト等に掲載された内容の傾向を当サイトで整理したものです。個別の体験を保証・断定するものではありません。紹介型サービスのため、実際の作業品質は担当する施工会社により差が出る点は構造的な特徴です。</p>
             <p className="mt-4 leading-8 text-slate-700">
-              注意すべき傾向は、いずれも作業内容と料金の妥当性に関するものです。提携業者が施工する場合もあるサービスのため、<strong className="font-semibold">作業前に総額の見積もりと施工会社名を書面で記録する</strong>こと、その場で追加作業を即決しないことが、トラブルの防止に有効です。
+              公式ページでは、施工は同社または提携業者が担うと案内されています。依頼する際は、<strong className="font-semibold">作業前に総額の見積もりと施工会社名を書面で確認する</strong>ことをおすすめします。
             </p>
           </section>
 
@@ -231,7 +213,6 @@ export default function Page() {
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span><strong>症状別の料金実額が公表されていません</strong>。公式の料金は「作業費（調査・施工）5,500円〜＋部材費」のみで、数万〜10万円以上かかる作業もあると注記されています。深夜・早朝は夜間料金が発生する場合があります（2026年10月24日・公式確認）。キャンセル料は原則無料で、遠方・深夜の出張を希望した場合のみ5,500円と公式FAQに記載されています（2026年10月17日・公式確認）。金額を重視する方は、料金の実額を公開している業者との比較をおすすめします</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>施工は同社または提携業者が担います</strong>。公式FAQでは施工の不備に対する無償再施工の期間は1年とされていますが、施工内容と直接関係のない追加作業などは別料金になる場合があるため、保証の範囲は依頼前にご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>建設業許可の記載は確認できません</strong>。登録電気工事業者の登録番号は公式に記載されていますが、施工は提携業者が行う場合もあるため、電気工事を伴う作業では訪問時に施工会社名と有資格者かどうかをご確認ください</span></li>
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑤</span><span><strong>口コミで作業・料金トラブルの指摘が見られます</strong>（ガス補充のみで根本的な修理を行わずメーカー修理を勧められた、高額請求、直前キャンセル等）。作業前の書面による見積もりと相見積もりが特に重要です</span></li>
             </ul>
           </section>
 
@@ -252,7 +233,6 @@ export default function Page() {
                   <li>公式ページのSSL証明書の期限が切れています（2026年10月24日時点）</li>
                   <li>対応エリアは9都府県で、それ以外の地域は対象外です</li>
                   <li>提携業者が施工する場合があり、訪問する会社によって対応に差が出ることがあります</li>
-                  <li>口コミに作業・料金トラブルの指摘があるため、事前の確認が必要です</li>
                 </ul>
               </div>
             </div>
@@ -303,7 +283,7 @@ export default function Page() {
               </table>
             </div>
             <p className="leading-8 text-slate-700">
-              症状別の実額を公開している業者と異なり、ライフ救急車の公式料金は基本料金（作業費5,500円〜＋部材費）のみで、5,500円で終わるものから数万〜10万円以上かかるものまであると注記されています。<strong className="font-semibold">実際の金額は現地見積もりで決まる方式</strong>です。口コミには料金トラブルの指摘もあるため、<strong className="font-semibold">提示された総額の見積もりと施工会社名を書面で記録する</strong>ことをおすすめします。費用の相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>でご確認いただけます。
+              症状別の実額を公開している業者と異なり、ライフ救急車の公式料金は基本料金（作業費5,500円〜＋部材費）のみで、5,500円で終わるものから数万〜10万円以上かかるものまであると注記されています。<strong className="font-semibold">実際の金額は現地見積もりで決まる方式</strong>です。<strong className="font-semibold">提示された総額の見積もりと施工会社名を書面で記録する</strong>ことをおすすめします。費用の相場は当サイトの<Link href="/cost/price-index/" className="text-sky-700 underline">料金調査インデックス</Link>と<Link href="/cost/repair-price/" className="text-sky-700 underline">症状別の修理相場</Link>でご確認いただけます。
             </p>
           </section>
 

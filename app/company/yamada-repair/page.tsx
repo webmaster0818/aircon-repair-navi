@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/yamada-repair" },
 };
 
-const UPDATED = "2026年12月15日";
+const UPDATED = "2026年12月28日";
 const OFFICIAL = "https://yamada-ts.co.jp/";
 
 const toc = [
@@ -20,7 +20,7 @@ const toc = [
   { id: "request", label: "修理依頼の方法（受付電話・Web・受付時間）" },
   { id: "carry-in", label: "出張修理と持ち込み修理の違い（対象商品）" },
   { id: "company", label: "運営会社・基本情報" },
-  { id: "good", label: "口コミ・評判の傾向" },
+  { id: "good", label: "口コミの掲載について" },
   { id: "bad", label: "制限条件・利用前の注意点" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
@@ -71,7 +71,7 @@ const articleJsonLd = {
   headline:
     "ヤマダ電機の出張修理・修理受付｜電話番号・Web申込・持ち込み修理との違い・料金【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -95,7 +95,7 @@ export default function Page() {
       <Breadcrumb
         items={[
           { name: "業者一覧", href: "/ranking" },
-          { name: "ヤマダ電機のエアコン修理の評判", href: "/company/yamada-repair" },
+          { name: "ヤマダ電機のエアコン出張修理", href: "/company/yamada-repair" },
         ]}
       />
 
@@ -112,7 +112,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-15">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-28">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -125,7 +125,7 @@ export default function Page() {
             エアコンが効かない、水漏れや異音が発生したといった場合、大手家電量販店の出張修理は窓口が明確で、相談しやすい選択肢です。
             本記事では、
             <strong className="font-semibold text-slate-900">ヤマダ電機のエアコン出張修理（施工＝株式会社ヤマダテクニカルサービス）</strong>
-            について、当サイトが公式ページを直接確認した内容（受付窓口は2026年12月15日、会社情報は2026年7月11日確認）をもとに、料金・出張費・口コミの傾向・利用前に確認すべき点を、良い点と注意すべき点の両面から中立的な立場でまとめています。
+            について、当サイトが公式ページを直接確認した内容（受付窓口は2026年12月15日、会社情報は2026年7月11日確認）をもとに、料金・出張費・利用前に確認すべき点を、良い点と注意すべき点の両面から中立的な立場でまとめています。
           </p>
 
           <div className="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-6">
@@ -212,7 +212,7 @@ export default function Page() {
               <li>・<strong className="font-semibold">料金</strong>：金額表は公式に掲載されていません。見積もりは訪問時に担当者へ確認する形で、訪問後にキャンセルすると訪問の実費や診断料がかかる場合があります（家電保の規程でも、修理キャンセル時の点検診断料・出張料はお客様負担）</li>
             </ul>
             <p className="mt-4 leading-8 text-slate-700">
-              夏場や繁忙期は電話がつながりにくいという口コミも見られるため、お急ぎの場合は、電話よりも先にWebフォームで受付を済ませることをおすすめします。保証が切れていて早く直したい場合は、<Link href="/ranking/fast" className="text-sky-600 underline underline-offset-2">対応が早い修理業者</Link>への相見積もりも選択肢になります。
+              公式の出張修理受付フォームは、電話をかけずに申し込めます。お急ぎの場合は、Webフォームでの受付もご検討ください。保証が切れていて早く直したい場合は、<Link href="/ranking/fast" className="text-sky-600 underline underline-offset-2">対応が早い修理業者</Link>への相見積もりも選択肢になります。
             </p>
             <p className="mt-3 text-xs text-slate-400">出典：ヤマダデンキ公式「お問い合わせ」「修理のご依頼」「出張修理受付フォーム」「24時間受付のお知らせ」、家電保リーフレット（2026年10月14日確認）。電話番号・受付時間・長期無料保証の電話手順・修理品検索サービスは2026年12月15日に確認しました。電話番号・受付時間は変更される場合があります。</p>
           </section>
@@ -282,31 +282,15 @@ export default function Page() {
           </section>
 
           <section id="good" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判の傾向</h2>
-            <p className="leading-8 text-slate-700 mb-6">
-              当サイトの方針として、口コミ本文の転載・創作は行わず、レビュー紹介サイト・体験談ブログ・Q&Aサイト等で確認できた<strong className="font-semibold">傾向の要約</strong>のみを掲載しています（2026年7月調査）。
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミの掲載について</h2>
+            <p className="leading-8 text-slate-700">
+              当サイトでは、出典と件数を示せる第三者の口コミのみを掲載する方針としています。ヤマダ電機の出張修理については、出典と件数を示せる口コミをまだ確認できていないため、口コミの傾向は掲載していません（2026年12月28日時点）。以前掲載していた件数のない傾向の要約は、同日に削除しました。
             </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
-                <h3 className="font-bold text-sky-800 mb-3">好意的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・大手家電量販店グループが運営している点への信頼</li>
-                  <li>・申込みから訪問までの手順や窓口がわかりやすい点</li>
-                  <li>・有資格の技術スタッフが訪問する点への信頼</li>
-                </ul>
-              </div>
-              <div className="rounded-2xl border border-orange-100 bg-orange-50/50 p-6">
-                <h3 className="font-bold text-orange-800 mb-3">否定的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・出張費や診断料が別途かかり割高に感じたという指摘</li>
-                  <li>・自分の地域が出張エリア外で断られたという指摘</li>
-                  <li>・繁忙期は訪問日が先になったという指摘</li>
-                </ul>
-              </div>
-            </div>
-            <p className="mt-4 text-xs text-slate-400">※複数のレビュー紹介サイト（最安修理.com・セーフリー・DENKI110・フィルムプリンター等）・Q&Aサイトに掲載された内容の傾向を当サイトで整理したものです。個別の体験を保証するものではありません。</p>
             <p className="mt-4 leading-8 text-slate-700">
-              否定的な傾向は、想定外の費用と、エリア・日程の2点に集約されます。いずれも<strong className="font-semibold">申込時に出張料・診断料の有無、対応エリア、訪問の目安を確認</strong>することで、多くは事前に回避できます。
+              口コミサイト「みん評」には、ヤマダ電機の通販サイト「ヤマダウェブコム」の口コミが773件掲載されています（2026年12月28日確認）。出張修理を対象とした評価ではないため、本ページでは修理の評判の根拠として扱っていません。
+            </p>
+            <p className="mt-4 leading-8 text-slate-700">
+              依頼前の判断材料としては、次の節にまとめた公式の条件（出張料、訪問後キャンセル時の費用、直営の出張エリア、保証の扱い）をご確認ください。申込時には<strong className="font-semibold">出張料・診断料の有無と金額、対応エリア、訪問の目安</strong>を確認することをおすすめします。
             </p>
           </section>
 
@@ -342,7 +326,7 @@ export default function Page() {
                 <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
                   <li>出張料に加え、キャンセル・修理不能時にも費用がかかる場合があります</li>
                   <li>直営の出張エリアが限定的で、地域により断られることがあります</li>
-                  <li>持ち込み不可・出張前提で、繁忙期は訪問日が先になる傾向があります</li>
+                  <li>持ち込み不可・出張前提で、訪問までの日数の目安は公式に記載されていません</li>
                 </ul>
               </div>
             </div>

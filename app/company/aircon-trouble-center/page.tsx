@@ -10,17 +10,17 @@ export const metadata: Metadata = {
   title:
     "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年12月】",
   description:
-    "エアコントラブルセンター（運営: 株式会社Composure）の口コミ傾向・料金の仕組みを公式ページで確認しました（2026年12月13日）。出張費・見積もり・施工前キャンセルは無料で、料金は修理8,800円〜などの最低料金が公式に掲載され、最終金額は現地見積もりで決まります。加盟店を手配する紹介型です。",
+    "エアコントラブルセンター（運営: 株式会社Composure）の口コミ・料金の仕組みを公式ページで確認しました（2026年12月13日）。出張費・見積もり・施工前キャンセルは無料で、料金は修理8,800円〜などの最低料金が公式に掲載され、最終金額は現地見積もりで決まります。加盟店を手配する紹介型です。",
   alternates: { canonical: "/company/aircon-trouble-center" },
 };
 
-const UPDATED = "2026年12月25日";
+const UPDATED = "2026年12月28日";
 
 const toc = [
   { id: "summary", label: "エアコントラブルセンターとは" },
   { id: "review-summary", label: "口コミ総評" },
   { id: "company", label: "運営会社・基本情報" },
-  { id: "good", label: "口コミ・評判の傾向" },
+  { id: "good", label: "口コミ・評判（出典と件数）" },
   { id: "bad", label: "制限条件・利用前の注意点" },
   { id: "merit", label: "メリット・デメリット" },
   { id: "fit", label: "向いている方・向いていない方" },
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-25">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-28">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -150,7 +150,7 @@ export default function Page() {
             エアコンが急に効かなくなった場合や、水漏れ・異音が発生した場合には、迅速に対応できる修理サービスが求められます。
             本記事では、24時間受付・全国対応を掲げるエアコン修理受付サービス
             <strong className="font-semibold text-slate-900">エアコントラブルセンター</strong>
-            について、当サイトが公式ページを直接確認した事実（2026年7月11日調査・10月23日再確認）をもとに、料金の仕組み・口コミの傾向・依頼前に確認すべき点を、中立的な立場でまとめています。
+            について、当サイトが公式ページを直接確認した事実（2026年7月11日調査・10月23日再確認）をもとに、料金の仕組み・口コミ・依頼前に確認すべき点を、中立的な立場でまとめています。
           </p>
 
           <div className="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50/70 p-6">
@@ -255,29 +255,10 @@ export default function Page() {
           </section>
 
           <section id="good" className="scroll-mt-24">
-            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判の傾向</h2>
-            <p className="leading-8 text-slate-700 mb-6">
-              当サイトでは口コミ本文の転載・創作を行わず、複数のレビュー紹介サイトで確認できた<strong className="font-semibold">傾向の要約</strong>のみを掲載しています（2026年7月調査）。
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ・評判（出典と件数）</h2>
+            <p className="leading-8 text-slate-700">
+              当サイトでは口コミ本文の転載・創作を行わず、出典と件数を示せるものだけを掲載しています。以下は、個別の相談2件と、EPARKくらしのレスキューの口コミ27件の集計です。件数を示せないレビュー紹介サイトの傾向の要約は、2026年12月28日に削除しました。
             </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6">
-                <h3 className="font-bold text-sky-800 mb-3">好意的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・連絡から訪問までが早かったという評価（24時間受付・最短対応への評価）</li>
-                  <li>・料金の説明が明確で、追加料金がなかったという声</li>
-                  <li>・電話対応や訪問スタッフの接客が丁寧だったという声</li>
-                </ul>
-              </div>
-              <div className="rounded-2xl border border-orange-100 bg-orange-50/50 p-6">
-                <h3 className="font-bold text-orange-800 mb-3">否定的な声の傾向</h3>
-                <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
-                  <li>・加盟店によって対応品質にばらつきがあるという指摘</li>
-                  <li>・繁忙期は対応が遅れることがあるという指摘</li>
-                  <li>・作業中に追加料金が発生した、深夜・休日は割増だったという指摘</li>
-                </ul>
-              </div>
-            </div>
-            <p className="mt-4 text-xs text-slate-400">※複数のレビュー紹介サイト（Stay&不動産、ハウスケアラボ、楽ちんおそうじ術ほか）に掲載された内容の傾向を当サイトで整理したものです。個別の体験を保証するものではありません。紹介型サービスのため、実際の作業品質は担当する加盟店により差が出る点は構造的な特徴です。</p>
             <div className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-5">
               <p className="font-bold text-slate-700 text-sm mb-2">参照元（本文を直接確認できた一次出典・2026年8月1日確認）</p>
               <ul className="space-y-2 text-[0.9rem] leading-7 text-slate-600">
@@ -290,7 +271,7 @@ export default function Page() {
                   ——「6万円を支払ったが夜には症状が再発した。請求書に事業所名・氏名の記載がなかった」という相談。回答には「消費者センターへ相談を」という助言が寄せられています
                 </li>
               </ul>
-              <p className="mt-3 text-xs text-slate-400">※口コミ本文の長文転載は行わず、傾向の要約のみ掲載しています。個別の相談内容であり、サービス全体の品質を示すものではありません。なお、みん評（minhyo.jp）に該当ページはありません（2026年8月1日調査）。評点・件数が表示されている掲載先は、2026年11月20日にEPARKくらしのレスキューで確認しました（下記）。</p>
+              <p className="mt-3 text-xs text-slate-400">※口コミ本文の長文転載は行わず、相談内容の要約のみ掲載しています。個別の相談内容であり、サービス全体の品質を示すものではありません。なお、みん評（minhyo.jp）に該当ページはありません（2026年8月1日調査）。評点・件数が表示されている掲載先は、2026年11月20日にEPARKくらしのレスキューで確認しました（下記）。</p>
             </div>
             <div className="mt-5 rounded-2xl border border-slate-200 bg-white p-5">
               <h3 className="font-bold text-slate-800 mb-3">EPARKくらしのレスキューの口コミ27件の集計（2026年11月20日 当サイト集計）</h3>
@@ -322,7 +303,7 @@ export default function Page() {
               <p className="mt-3 text-xs text-slate-400">出典：EPARKくらしのレスキュー「エアコントラブルセンター」掲載ページ（rescue.epark.jp/detail/2718・口コミ1〜27件目、2026年11月20日確認）。分類は当サイトによるもので、口コミは投稿者個人の体験です。EPARK経由で依頼した利用者の投稿であり、加盟店ごとに担当者が異なります。</p>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
-              否定的な傾向は「加盟店ごとの品質差」と「金額の認識の相違」に集約されます。<strong className="font-semibold">作業前に総額見積もりを書面（またはスマートフォンの写真）で残す</strong>ことで、多くのトラブルを防ぐことができます。
+              上の集計では、総合評価2.2以下の8件のうち4件が総額の高さ、4件が点検・診断費や診断内容への不満に触れていました。<strong className="font-semibold">作業前に総額見積もりを書面（またはスマートフォンの写真）で残す</strong>ことをおすすめします。
             </p>
           </section>
 
@@ -342,7 +323,7 @@ export default function Page() {
             </ul>
           </section>
 
-          <MiniCta href="https://t.felmat.net/fmcl?ak=N119806.1.G1645575.X138222G" label="エアコントラブルセンター公式サイトを見る" lead="口コミの傾向を踏まえてご検討ください。詳細は公式サイトでご確認いただけます" />
+          <MiniCta href="https://t.felmat.net/fmcl?ak=N119806.1.G1645575.X138222G" label="エアコントラブルセンター公式サイトを見る" lead="口コミの内容を踏まえてご検討ください。詳細は公式サイトでご確認いただけます" />
 
           <section id="merit" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">メリット・デメリット</h2>
