@@ -10,12 +10,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/cost/gas-refill/" },
 };
 
-const UPDATED = "2026年11月18日";
+const UPDATED = "2026年12月29日";
 
 const faqs = [
   {
     q: "ガス補充だけなら費用はいくらですか？",
-    a: "業者の公式掲載額では、電気の工事屋さんがガス充填16,500円〜、EPARKくらしのレスキューの掲載業者でガスチャージ・ガス充填8,800円〜という表示が確認できます（いずれも2026年10月25日に公式サイトで確認）。ただし、ガスが減っている場合の多くは、どこかに漏れ箇所があります。漏れを特定・修理せずに補充のみを行うと再びガスが抜けるため、「補充のみの金額」と「漏れ修理を含む金額」を分けて見積もりで確認することが重要です。",
+    a: "業者の公式掲載額では、電気の工事屋さんがガス充填16,500円〜（2026年10月25日確認）、EPARKくらしのレスキューの掲載業者でガスチャージ11,000円〜（2026年12月29日確認）という表示が確認できます。ただし、ガスが減っている場合の多くは、どこかに漏れ箇所があります。漏れを特定・修理せずに補充のみを行うと再びガスが抜けるため、「補充のみの金額」と「漏れ修理を含む金額」を分けて見積もりで確認することが重要です。",
   },
   {
     q: "メーカーに依頼した場合、ガス系の修理費用はどのくらいですか？",
@@ -56,7 +56,7 @@ export default function GasRefillPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-18">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-29">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -70,7 +70,7 @@ export default function GasRefillPage() {
           <div className="mt-5 rounded-2xl border border-amber-200 bg-amber-50/70 p-5">
             <p className="font-bold text-amber-800 mb-1">本記事の要点</p>
             <ul className="text-sm leading-7 text-slate-700 space-y-1">
-              <li>・補充のみの公式掲載額の例: <strong>8,800円〜／16,500円〜</strong>（業者により差・2026年10月25日確認）</li>
+              <li>・補充のみの公式掲載額の例: <strong>11,000円〜／16,500円〜</strong>（業者により差・11,000円〜は2026年12月29日、16,500円〜は10月25日確認）</li>
               <li>・漏れ修理を含むメーカー目安: <strong>冷媒系統145,000〜248,000円程度</strong>（ダイキン公式・税込）</li>
               <li>・確認事項: <strong>漏れを直さない補充は再発しやすい</strong>ため、見積もりに「漏れ点検・修理を含むか」の確認が必要</li>
             </ul>
@@ -97,8 +97,8 @@ export default function GasRefillPage() {
                   </tr>
                   <tr>
                     <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">EPARKくらしのレスキュー</td>
-                    <td className="border border-slate-300 px-3 py-2 whitespace-nowrap">ガスチャージ・充填 8,800円〜</td>
-                    <td className="border border-slate-300 px-3 py-2 leading-7">エアコン修理カテゴリの掲載業者の表示のうち最も低い額（2026年10月25日確認）。ほかの掲載業者では11,000円〜・18,000円・19,800円〜などの表示もあります。「〜」表記のため、補充量・漏れの状況により変動します</td>
+                    <td className="border border-slate-300 px-3 py-2 whitespace-nowrap">ガスチャージ 11,000円〜</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">エアコン修理カテゴリの掲載業者の表示のうち最も低い額（冷媒がR32・R410Aの場合。2026年12月29日確認）。ほかの掲載業者では18,000円・19,800円〜（部材費別）などの表示もあります。「〜」表記のため、補充量・漏れの状況により変動します</td>
                   </tr>
                   <tr>
                     <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">マッチング型の掲載相場</td>
@@ -176,7 +176,7 @@ export default function GasRefillPage() {
             <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-sm leading-7 text-slate-600">
               <ul className="space-y-1">
                 <li>・ダイキン公式FAQ「冷えない・暖まらない（修理金額）」電気系統20,000〜81,000円／冷媒系統145,000〜248,000円程度・税込、誤放出は保証対象外との記載（2026年11月18日確認）</li>
-                <li>・電気の工事屋さん（公式の料金表・2026年10月25日確認）／EPARKくらしのレスキュー（エアコン修理カテゴリの掲載業者・2026年10月25日確認）／ミツモア・すまいのホットライン（各公式の相場・2026年10月24日確認）。各社の比較は<Link href="/cost/price-index/" className="text-sky-600 underline underline-offset-2">料金インデックス</Link>をご覧ください</li>
+                <li>・電気の工事屋さん（公式の料金表・2026年10月25日確認）／EPARKくらしのレスキュー（エアコン修理カテゴリの掲載業者・2026年12月29日確認）／ミツモア・すまいのホットライン（各公式の相場・2026年10月24日確認）。各社の比較は<Link href="/cost/price-index/" className="text-sky-600 underline underline-offset-2">料金インデックス</Link>をご覧ください</li>
                 <li>・ヤマダ電機の旧公式掲載額: 2026年7月11日の当サイト確認値（現在の公式サイトは見積もり方式）</li>
                 <li>・国民生活センター「エアコン修理のトラブルに注意！」（2026年6月3日公表）</li>
               </ul>
