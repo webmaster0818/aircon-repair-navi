@@ -230,3 +230,8 @@ h1, h2, h3, h4 {
   [data-reveal="out"], [data-reveal="in"] { opacity: 1 !important; transform: none !important; transition: none !important; }
   * { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
+
+/* 出典のURLなど長い文字列がスマートフォンで画面外にはみ出すのを防ぐ（2026-12-29） */
+article {
+  overflow-wrap: break-word;
+}
