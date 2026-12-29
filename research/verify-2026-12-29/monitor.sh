@@ -1,4 +1,5 @@
 #!/bin/bash
+# 12/29 松本市・荒川区（低所得）は 12/28 で受付期間終了のため外した（次回以降）
 # 12/27 焼津市（1/29まで）・草津市エコ・アクション・ポイント（停止中→再開の確認）を追加
 # 12/26 前橋市は12/25で受付終了のため外した。三鷹市・立川市・中央区を追加
 # 12/25 伊勢崎市を追加
@@ -13,7 +14,6 @@ hamamatsu https://www.city.hamamatsu.shizuoka.jp/shin-ene/hojokin/eirconhojo.htm
 shinagawa https://www.city.shinagawa.tokyo.jp/kankyo/kankyo/1004110/1004154.html
 oyama https://www.city.oyama.tochigi.jp/kurashi/sumai-hikkoshi/sumai/page011886.html
 kasukabe https://www.city.kasukabe.lg.jp/kurashi/kankyoshisaku/ondankataisaku/33421.html
-matsumoto https://www.city.matsumoto.nagano.jp/soshiki/62/194432.html
 toshima https://www.city.toshima.lg.jp/164/kenko/sekatsu/2605191116.html
 amagasaki https://www.city.amagasaki.hyogo.jp/kurashi/kankyo/hozen/1033780/index.html
 odawara https://www.city.odawara.kanagawa.jp/field/welfare/s-support/topics/aircon-support.html
@@ -23,7 +23,6 @@ kyotoshoene https://kyoto-shoene.jp/
 saitama https://www.city.saitama.lg.jp/006/014/008/003/015/005/p133069.html
 kumamoto https://www.city.kumamoto.jp/kiji00369554/index.html
 odawara2 https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/topics/p41229.html
-arakawa https://www.city.arakawa.tokyo.jp/a026/fukushisuishin/airconjyosei/eakonnjyoseikinkaisi.html
 arakawa2 https://www.city.arakawa.tokyo.jp/a024/kankyou/ekojyosei.html
 itabashi https://www.city.itabashi.tokyo.jp/bousai/kankyo/carbon/1065216.html
 sapporo https://www.city.sapporo.jp/s076/180654.html
