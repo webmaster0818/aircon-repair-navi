@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/kajitaku" },
 };
 
-const UPDATED = "2026年12月14日";
+const UPDATED = "2026年12月29日";
 
 const toc = [
   { id: "summary", label: "カジタクとは" },
@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: "料金はどのくらいですか？",
-    a: "公式サイト(2026年12月14日確認・税込)では、壁掛けタイプのライト10,780円、スタンダード14,300円(お掃除機能付き25,080円)、プレミアム25,300円(お掃除機能付き36,080円)の3プランが案内されています。ライトは本体の分解洗浄をしないプランです。スタンダードは2台以上の注文で1台あたり11,550円(お掃除機能付き18,900円)になり、全プランに約1年間の防カビ抗菌コートが無料で施工されるとされています。料金は時期により変わるため、お申し込み時にご確認ください。",
+    a: "公式サイト(2026年12月29日確認・税込)では、壁掛けタイプのライト10,780円、スタンダード14,300円(お掃除機能付き25,080円)、プレミアム25,300円(お掃除機能付き36,080円)の3プランが案内されています。ライトは本体の分解洗浄をしないプランです。スタンダードは2台以上の注文で1台あたり11,550円(お掃除機能付き18,900円)になり、全プランに約1年間の防カビ抗菌コートが無料で施工されるとされています。料金は時期により変わるため、お申し込み時にご確認ください。",
   },
   {
     q: "保証はありますか？",
@@ -56,7 +56,7 @@ const articleJsonLd = {
   headline:
     "カジタク(イオン)の口コミ・評判｜料金・対応エリアを調査【2026年最新】",
   datePublished: "2026-06-28",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -97,7 +97,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-14">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-29">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -263,7 +263,7 @@ export default function Page() {
           <section id="price" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">料金の目安</h2>
             <p className="leading-8 text-slate-700">
-              カジタクの公式サイトでは、エアコンクリーニングの料金が以下の3プランで案内されています(壁掛けタイプ・税込・2026年12月14日確認)。以前掲載されていた期間限定の割引価格(ライト9,700円・スタンダード11,880円など)は、確認日時点の公式ページには表示されていません。
+              カジタクの公式サイトでは、エアコンクリーニングの料金が以下の3プランで案内されています(壁掛けタイプ・税込・2026年12月29日確認)。以前掲載されていた期間限定の割引価格(ライト9,700円・スタンダード11,880円など)は、確認日時点の公式ページには表示されていません。
             </p>
             <div className="mt-4 overflow-hidden rounded-2xl border border-slate-200">
               <table className="w-full text-[0.95rem]">
@@ -283,6 +283,9 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
+            <p className="mt-4 leading-8 text-slate-700">
+              公式サイトでは、毎月19日・20日・29日・30日の「お客さま感謝デー」に、注文画面でクーポンコード「thanksday5」を入力すると対象サービスが5％OFFになると案内しています（2026年12月29日確認）。スタンダード14,300円の場合は、当サイトの計算で13,585円です。対象はカジタクのオンラインショップでの注文で、イオン等の店舗では使えません。天井埋め込み型のエアコンクリーニングは対象外で、ほかのクーポンとの併用もできません。
+            </p>
             <p className="mt-4 leading-8 text-slate-700">
               割引やキャンペーンは時期によって変わります。台数やプランによって総額が変わるため、お申し込み時に最新の料金と総額をご確認ください。
             </p>

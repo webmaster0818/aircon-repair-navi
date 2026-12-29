@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/duskin-servicemaster" },
 };
 
-const UPDATED = "2026年12月26日";
+const UPDATED = "2026年12月29日";
 
 const toc = [
   { id: "summary", label: "ダスキン サービスマスターとは" },
@@ -86,7 +86,7 @@ const faqs = [
   },
   {
     q: "ダスキンのエアコンクリーニングが「やばい」と検索されるのはなぜですか？",
-    a: "「やばい」という検索は、みん評などで水漏れ・ルーバー破損といった作業後のトラブルの投稿が見られることが背景にあると考えられます。一方で、大手の体制や時間厳守を評価する声もあり、評価は加盟店(担当店)によって分かれます。ダスキンには不備があればやり直す「満足の保証」があり、申し出は実施日を含む3日以内(土日祝を除く)です。作業直後に動作と仕上がりを確認し、気になる点はその場または期限内に伝えることをおすすめします(2026年10月14日公式確認)。",
+    a: "検索される理由は公表されていないため、確かなことは分かりません。みん評には、作業後にエアコンが運転しなくなった、作業後の不具合に保証の期限切れで対応されなかったという個別の投稿がある一方、作業後の不具合に担当店がすぐ対応し、修理費用も担当店側で負担したという投稿もあります(2026年10月27日〜11月17日確認)。ダスキンには不備があればやり直す「満足の保証」があり、申し出は実施日を含む3日以内(土日祝を除く)です。作業直後に動作と仕上がりを確認し、気になる点はその場または期限内に伝えることをおすすめします(2026年10月14日公式確認)。",
   },
 ];
 
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "ダスキンのエアコンクリーニングの口コミ・評判｜悪い口コミ・料金・満足の保証の調査結果【2026年12月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-26">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-29">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -233,48 +233,48 @@ export default function Page() {
           <section id="review-summary" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">口コミ総評</h2>
             <p className="leading-8 text-slate-700">
-              ダスキンのエアコンクリーニングは、大手ならではの安心感や2名体制での効率的な作業・時間厳守を評価する声(「料金に見合う内容」とする評価など)が確認できる一方、口コミサイト「みん評」のエアコンクリーニング関連の口コミ(127件・2026年8月1日時点)では低評価の投稿が多数を占めていることも確認でき、評価が分かれるサービスです。2026年10月23日に再確認したところ、同ページは約130件(検索結果の表示で126〜128件)・平均3.33で、エアコンクリーニングのカテゴリ平均(3.05〜3.06)をわずかに上回る水準でした。口コミサイトには不満を持った方の投稿が集まりやすい傾向があるため、平均点は単独ではなくカテゴリ平均との比較で見ることをおすすめします(みん評は当サイトから直接閲覧できないため、検索結果に表示された件数・平均で確認しています)。
+              ダスキンのエアコンクリーニングの評価は、調べる先によって異なります。口コミサイト「みん評」のエアコンクリーニング関連の口コミは126件・平均3.33(2026年11月17日確認)で、エアコンクリーニングのカテゴリ平均3.05を上回っています。セレクトラの利用者口コミは3件・平均4.0、オリコン顧客満足度調査のエアコンクリーニング部門(2026年版)は80.8点で2位、比較サイト「mybest」の検証は総合3.66で11サービス中10位です。なお、みん評は当サイトから直接閲覧できないため、検索結果に表示された件数・平均で確認しており、星の数ごとの内訳は確認できていません。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
-              否定的な声の中心は、水漏れ・ルーバー破損など作業起因のトラブル報告、加盟店(フランチャイズ)ごとの品質のばらつき、トラブル時の対応の遅さ、料金が品質に対して割高という指摘です。当サイトが検索結果に表示されたみん評の投稿を確認した日ごとに、見られた投稿の内容と、そこから利用前に確認しておきたい点を次の表にまとめました（いずれも個別の投稿であり、全体の傾向を示すものではありません。本文の転載ではなく当サイトによる要約です）。
+              当サイトが検索結果に表示されたみん評の投稿を確認した日ごとに、見られた投稿の内容と、そこから利用前に確認しておきたい点を次の表にまとめました（いずれも個別の投稿であり、全体の傾向を示すものではありません。本文の転載ではなく当サイトによる要約です）。
             </p>
             <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
-              <table className="w-full text-[0.9rem]">
+              <table className="w-full min-w-[640px] table-fixed text-[0.9rem]">
                 <thead className="bg-slate-100 text-slate-700">
                   <tr>
-                    <th className="text-left px-3 py-2 font-semibold">確認日（みん評の件数・平均）</th>
+                    <th className="w-[24%] text-left px-3 py-2 font-semibold">確認日（みん評の件数・平均）</th>
                     <th className="text-left px-3 py-2 font-semibold">見られた投稿の内容（個別の投稿）</th>
                     <th className="text-left px-3 py-2 font-semibold">利用前に確認しておきたいこと</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr className="bg-white">
-                    <td className="align-top px-3 py-3 border-b border-slate-100 whitespace-nowrap text-slate-600">2026年10月27日</td>
+                    <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-600">2026年10月27日</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">作業後にエアコンが運転しなくなった・冷えなくなったのに担当店の対応に納得できなかった／WEB予約の後に担当店から連絡が来ないまま取り消した</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">作業当日の動作確認と、予約後に連絡が来るまでの目安を申し込み時に確認する</td>
                   </tr>
                   <tr className="bg-slate-50">
-                    <td className="align-top px-3 py-3 border-b border-slate-100 whitespace-nowrap text-slate-600">2026年11月1日（126件・3.33、カテゴリ平均3.05で10月23日と同じ）</td>
+                    <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-600">2026年11月1日（126件・3.33、カテゴリ平均3.05で10月23日と同じ）</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">作業後の不具合に担当店がすぐ対応し、修理費用を担当店側で負担した（肯定的な投稿）</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">作業後のトラブルへの対応は担当店によって分かれている</td>
                   </tr>
                   <tr className="bg-white">
-                    <td className="align-top px-3 py-3 border-b border-slate-100 whitespace-nowrap text-slate-600">2026年11月12日</td>
+                    <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-600">2026年11月12日</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">お掃除機能付きの機種で作業後に自動お掃除が動かなくなり、フィルターの取り付けに不備があった／作業後の不具合の申し出が保証の期限を過ぎていたため対応されなかった</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">お掃除機能付きの機種は、作業後に自動お掃除運転まで動かして確認する</td>
                   </tr>
                   <tr className="bg-slate-50">
-                    <td className="align-top px-3 py-3 border-b border-slate-100 whitespace-nowrap text-slate-600">2026年11月14日（126件・3.33で変わらず）</td>
+                    <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-600">2026年11月14日（126件・3.33で変わらず）</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">作業後もニオイが取れなかった／2台を依頼したところ担当者がそれぞれ1台ずつ作業し、事前の説明がなかった</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">ニオイの改善が目的なら、送風ファン・ドレンパンまで洗浄の範囲に含まれるかを申し込み時に確認し、作業当日に運転してニオイを確かめる</td>
                   </tr>
                   <tr className="bg-white">
-                    <td className="align-top px-3 py-3 border-b border-slate-100 whitespace-nowrap text-slate-600">2026年11月15日</td>
+                    <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-600">2026年11月15日</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">予約後に担当店の都合で作業日を2回変更された</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">繁忙期は予定に余裕のある日を選び、担当店から日程変更の連絡があったときの再調整の方法を申し込み時に確認する（お客様側からの変更・中止の連絡期限は「支払い方法・キャンセル規定」を参照）</td>
                   </tr>
                   <tr className="bg-slate-50">
-                    <td className="align-top px-3 py-3 border-b border-slate-100 whitespace-nowrap text-slate-600">2026年11月17日（126件・3.33で変わらず）</td>
+                    <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-600">2026年11月17日（126件・3.33で変わらず）</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">作業後に送風しか出なくなり、修理業者から内部に水が入っていると指摘されたが、担当店からは保証の期間外として修理の対象外とされた</td>
                     <td className="align-top px-3 py-3 border-b border-slate-100 text-slate-700">「満足の保証」の申し出期限は実施日を含む3日以内（土日祝を除く・公式で確認）。投稿には対象期間を「数日から1か月程度」と受け止めている例もあるため、症状に気付いたら期限内に担当店へ連絡し、修理業者の指摘は書面や写真で残す</td>
                   </tr>
@@ -282,13 +282,13 @@ export default function Page() {
               </table>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
-              Yahoo!知恵袋でも評判を尋ねる質問にネガティブ寄りの回答が付いた例が確認できます。なお、みん評のダスキン全体の口コミ422件はモップレンタル・家事代行なども含む全サービス混在の数字のため、エアコンクリーニング単体の評価はタグ絞り込みページの127件で見る必要があります。大手の体制を評価する声も実在するため、依頼時は担当加盟店の対応と保証条件を個別に確認することをおすすめします。
+              みん評のダスキン全体の口コミ422件(2026年8月1日確認)は、モップレンタル・家事代行なども含む全サービスの数字です。エアコンクリーニングの評価を見る場合は、エアコンクリーニングで絞り込んだページをご確認ください。作業は地域の加盟店が担当するため、依頼時は担当店の対応と保証条件を個別に確認することをおすすめします。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
-              口コミサイトとは別に、比較サイト「mybest」もダスキンのエアコンクリーニングを検証しています。2026年12月1日に同ページを再確認したところ、総合スコアは3.66で、エアコンクリーニング11サービス中10位でした(検証データは2026年10月8日時点。11月3日の確認時は総合3.74・検証データ2026年3月3日時点でした)。項目別では「2台以上の料金割引額」が5.00、「利用のしやすさ」が4.18、「予約のしやすさ」が4.10(11月3日の確認時は5.00)、料金の安さ(壁掛け・お掃除機能付き・天井埋め込み型)はいずれも3.00です。本文では、2台以上の割引額が大きいこと、ネット予約で土日・早朝・深夜も指定できること、仕上がり保証があることを良い点に、料金が全体に割高であることと有料駐車場代が別にかかることを気になる点に挙げています。12月1日の確認では、同ページが実施したアンケートで利用者が最も多かったという結果と、ニオイの改善や清掃員の清潔さ・説明のわかりやすさを評価した人の割合が高いという記述も加わっていました。当サイトの口コミの傾向(大手の体制は評価され、料金は割高と受け止められやすい)とおおむね一致します。なお、同ページの一覧表示には「9,900円/1回〜」という料金も出ていますが、本文の料金(壁掛け15,400円など)は当ページに掲載している公式料金と同じです。料金は公式のWEBお見積もりページで確認してください。
+              口コミサイトとは別に、比較サイト「mybest」もダスキンのエアコンクリーニングを検証しています。2026年12月1日に同ページを再確認したところ、総合スコアは3.66で、エアコンクリーニング11サービス中10位でした(検証データは2026年10月8日時点。11月3日の確認時は総合3.74・検証データ2026年3月3日時点でした)。項目別では「2台以上の料金割引額」が5.00、「利用のしやすさ」が4.18、「予約のしやすさ」が4.10(11月3日の確認時は5.00)、料金の安さ(壁掛け・お掃除機能付き・天井埋め込み型)はいずれも3.00です。本文では、2台以上の割引額が大きいこと、ネット予約で土日・早朝・深夜も指定できること、仕上がり保証があることを良い点に、料金が全体に割高であることと有料駐車場代が別にかかることを気になる点に挙げています。12月1日の確認では、同ページが実施したアンケートで利用者が最も多かったという結果と、ニオイの改善や清掃員の清潔さ・説明のわかりやすさを評価した人の割合が高いという記述も加わっていました。なお、同ページの一覧表示には「9,900円/1回〜」という料金も出ていますが、本文の料金(壁掛け15,400円など)は当ページに掲載している公式料金と同じです。料金は公式のWEBお見積もりページで確認してください。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
-              利用者アンケートによる評価としては、「オリコン顧客満足度ランキング ハウスクリーニング」2026年版のエアコンクリーニング部門で、ダスキン サービスマスター／メリーメイドは80.8点の2位でした（1位はアイ・コーポレーション81.6点、3位はカジタク80.4点）。同ランキングは過去5年以内にハウスクリーニングを利用し、作業に立ち会った人を対象とした調査で、回答者数は5,211人、本調査の期間は2025年12月4日〜22日、更新日は2026年4月1日です（2026年11月11日確認）。口コミサイトの平均点（みん評3.33）とは集計方法が異なるため、両方をあわせて見ると、利用者全体の満足度は高い水準にある一方で、作業後のトラブル対応に不満を持った方の投稿が口コミサイトに集まっている状況と考えられます（当サイトの見方です）。
+              利用者アンケートによる評価としては、「オリコン顧客満足度ランキング ハウスクリーニング」2026年版のエアコンクリーニング部門で、ダスキン サービスマスター／メリーメイドは80.8点の2位でした（1位はアイ・コーポレーション81.6点、3位はカジタク80.4点）。同ランキングは過去5年以内にハウスクリーニングを利用し、作業に立ち会った人を対象とした調査で、回答者数は5,211人、本調査の期間は2025年12月4日〜22日、更新日は2026年4月1日です（2026年11月11日確認）。口コミサイトの平均点（みん評3.33）とは集計方法が異なるため、数字を直接比べず、それぞれの調査対象を踏まえてご覧ください。
             </p>
             <p className="mt-2 text-xs text-slate-400">参照元: <a href="https://life.oricon.co.jp/rank-house-cleaning/spot/" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">オリコン顧客満足度ランキング（エアコンクリーニング部門 2026年版）</a>・2026年11月11日確認</p>
             <p className="mt-2 text-xs text-slate-400">参照元: <a href="https://my-best.com/products/170344" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">mybest(ダスキン エアコンクリーニングの検証ページ)</a>・2026年12月1日確認（初回確認2026年11月3日）</p>
@@ -328,13 +328,12 @@ export default function Page() {
               <h3 className="font-bold text-sky-800 mb-3">件数と出典を確認できた評価</h3>
               <ul className="space-y-2 text-slate-700 text-[0.95rem] leading-7">
                 <li>セレクトラの利用者口コミは3件（平均4.0／5、3件とも4点・投稿は2024年10〜11月）です。内訳は、エアコンがきれいになり冷えが良くなったという投稿が1件、女性スタッフ2名の訪問と、乳児がいる家庭への「大きな音が出るので別室で待機を」という案内を評価する投稿が1件、エアコンとレンジフードの依頼を「プロのお仕事」と評価する投稿が1件です。</li>
-                <li>みん評のエアコンクリーニング関連の口コミでは、2名体制での効率的な作業や時間厳守を挙げ「料金に見合う内容」とする評価が確認できます（2026年8月1日確認。みん評は当サイトから直接閲覧できず、11月18日も接続を拒否されたため、件数ごとの内訳は確認していません）。</li>
                 <li>「オリコン顧客満足度ランキング ハウスクリーニング」2026年版のエアコンクリーニング部門では、80.8点で2位です（回答者数5,211人・2026年11月11日確認）。</li>
                 <li>比較サイト「mybest」の検証では、2台以上の割引額が大きいこと、ネット予約で土日・早朝・深夜も指定できること、仕上がり保証があることが良い点として挙げられています（2026年12月1日再確認・総合3.66・11サービス中10位）。</li>
               </ul>
             </div>
             <p className="mt-4 text-xs text-slate-400">※2026年11月18日確認。評価は時期・担当店舗・地域により異なります。口コミの件数が少ない出典（セレクトラ3件）は、全体の傾向を示すものではありません。</p>
-            <p className="mt-2 text-xs text-slate-400">参照元: <a href="https://minhyo.jp/duskin/tags/aircon" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">みん評(ダスキンのエアコンクリーニング関連口コミ・127件)</a>では、2名体制の効率的な作業や時間厳守など「料金に見合う内容」とする肯定的な評価も確認できます(2026年8月1日確認)。<a href="https://selectra.jp/home/review/duskin/customer-reviews" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">セレクトラの利用者口コミ</a>は平均4.0／5・3件(ページ更新2026年8月11日、当サイト2026年10月31日確認)で、3件ともエアコンクリーニングを含む依頼への4点評価です。件数が少ないため、件数の多いみん評(平均3.33・約130件)とあわせてご確認ください。</p>
+            <p className="mt-2 text-xs text-slate-400">参照元: <a href="https://selectra.jp/home/review/duskin/customer-reviews" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">セレクトラの利用者口コミ</a>は平均4.0／5・3件(ページ更新2026年8月11日、当サイト2026年10月31日確認)で、3件ともエアコンクリーニングを含む依頼への4点評価です。件数が少ないため、件数の多いみん評(平均3.33・約130件)とあわせてご確認ください。</p>
           </section>
 
           <div className="relative w-full aspect-[16/9] overflow-hidden rounded-2xl ring-1 ring-slate-200">
@@ -355,9 +354,9 @@ export default function Page() {
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">・</span>土日祝・夜間の追加費用と駐車スペースの有無は、事前の確認をおすすめします</li>
             </ul>
             <p className="mt-4 leading-8 text-slate-700">
-              また、口コミサイトでは水漏れやルーバー破損など作業起因のトラブル報告や、トラブル時の連絡・対応の遅さを指摘する声も確認できます。10年を超えた機種は保証が制限される場合があるという声もあるため、古い機種を依頼する際は事前に保証条件をご確認ください。
+              みん評には、作業後にエアコンが運転しなくなった、作業後の不具合の申し出が保証の期限を過ぎていたため対応されなかった、という個別の投稿があります（確認日と内容は<a href="#review-summary" className="text-sky-600 underline underline-offset-2">口コミ総評</a>の表に掲載しています）。同じ内容の投稿が全体の何件にあたるかは確認できていません。古い機種を依頼する際は、作業の可否と保証の条件を事前にご確認ください。
             </p>
-            <p className="mt-3 text-xs text-slate-400">参照元: <a href="https://minhyo.jp/duskin/tags/aircon" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">みん評(エアコンクリーニング関連の口コミ・127件)</a> ／ <a href="https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10307121805" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">Yahoo!知恵袋(ダスキンのエアコンクリーニングの評判に関するQ&A)</a>(いずれも2026年8月1日確認)。みん評のダスキン全体の口コミ(422件)は全サービス混在のため、エアコンクリーニング単体の傾向は上記の絞り込みページを参照しています。</p>
+            <p className="mt-3 text-xs text-slate-400">参照元: <a href="https://minhyo.jp/duskin/tags/aircon" rel="nofollow noopener" target="_blank" className="underline hover:text-sky-700">みん評(ダスキンのエアコンクリーニング関連の口コミ)</a>（検索結果の表示で確認・最終確認 2026年11月17日）</p>
           </section>
 
           <MiniCta href="https://px.a8.net/svt/ejp?a8mat=4B66KG+91ODXU+503W+63WO2" label="ダスキン サービスマスター公式サイトを見る" lead="口コミの傾向を踏まえてご検討ください。詳細は公式サイトでご確認いただけます" />
@@ -544,7 +543,7 @@ export default function Page() {
               </table>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
-              2台以上をまとめて申し込むと、1台ずつ依頼する場合より安くなります。2026年10月29日に公式のWEBお見積もりページで同じ料金(壁掛け・横幅120cm未満)を再確認し、当サイトで差額を計算したところ、通常タイプは2台セット25,300円で、1台料金15,400円×2台(30,800円)より<strong className="font-semibold">5,500円安く</strong>、1台あたり12,650円(1台料金の約18%引き)でした。お掃除機能付きは2台セット47,300円で、26,400円×2台(52,800円)より5,500円安く、1台あたり23,650円(約10%引き)です。3台目以降も同じ1台あたりの料金で追加できるため、リビングと寝室など複数台を同じ日に依頼すると割安になります。なお、横幅120cm以上の壁掛けタイプ（お掃除機能なし）は、公式のエアコンクリーニングのページで1台18,700円と案内されています(2026年12月26日確認)。
+              2台以上をまとめて申し込むと、1台ずつ依頼する場合より安くなります。2026年10月29日に公式のWEBお見積もりページで同じ料金(壁掛け・横幅120cm未満)を再確認し、当サイトで差額を計算したところ、通常タイプは2台セット25,300円で、1台料金15,400円×2台(30,800円)より<strong className="font-semibold">5,500円安く</strong>、1台あたり12,650円(1台料金の約18%引き)でした。お掃除機能付きは2台セット47,300円で、26,400円×2台(52,800円)より5,500円安く、1台あたり23,650円(約10%引き)です。3台目以降も同じ1台あたりの料金で追加できるため、リビングと寝室など複数台を同じ日に依頼すると割安になります。なお、横幅120cm以上の壁掛けタイプ（お掃除機能なし）は、公式のエアコンクリーニングのページで1台18,700円と案内されています(2026年12月29日確認)。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               天井埋込1・2方向タイプは、公式の詳細ページでさらに細かい料金が案内されています(税込・2026年8月2日確認)。

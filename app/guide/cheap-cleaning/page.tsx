@@ -82,7 +82,7 @@ const rows: Row[] = [
     coat: "防カビ抗菌コート 無料（全プラン）",
     outdoor: "6,600円",
     visit: "駐車場料金0円（どの地域でも無料と記載）",
-    campaign: "エアコンクリーニングのページにキャンペーン価格の表示なし",
+    campaign: "毎月19日・20日・29日・30日はクーポンコードの入力で5％OFF（オンラインショップの注文のみ・他のクーポンと併用不可・12月29日確認）",
   },
   {
     name: "ベアーズ",
@@ -191,7 +191,7 @@ export default function CheapCleaningPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-22">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-29">最終更新：2026年12月29日</time>
           </div>
         </header>
 
@@ -372,7 +372,7 @@ export default function CheapCleaningPage() {
 
             <h3 className="text-lg font-bold text-slate-900 mt-6 mb-2">4. キャンペーン・初回割引・閑散期を利用する</h3>
             <p className="text-sm leading-7 text-slate-700">
-              確認日時点では、アールクリーニングの特別価格（「12月31日までの受付」と表示）、おそうじLaboの初回限定価格（総額から1,000円OFF）、おそうじ本舗の大掃除キャンペーンが掲載されていました。おそうじ本舗のエアコンと室外機のセット（お掃除機能なし19,800円）は、単品の合計（14,300円＋5,500円）と同額ですが、単品では3,300円の防カビチタンコーティングが無料で付きます。アールクリーニングは、1月以降の作業の予約で10％OFFとなる新春早割キャンペーン2027（先着100名様）も告知しています。
+              確認日時点では、アールクリーニングの特別価格（「12月31日までの受付」と表示）、おそうじLaboの初回限定価格（総額から1,000円OFF）、おそうじ本舗の大掃除キャンペーンが掲載されていました。おそうじ本舗のエアコンと室外機のセット（お掃除機能なし19,800円）は、単品の合計（14,300円＋5,500円）と同額ですが、単品では3,300円の防カビチタンコーティングが無料で付きます。アールクリーニングは、1月以降の作業の予約で10％OFFとなる新春早割キャンペーン2027（先着100名様）も告知しています。カジタクは、毎月19日・20日・29日・30日にオンラインショップでクーポンコード「thanksday5」を入力すると5％OFFになると案内しています（天井埋め込み型は対象外・2026年12月29日確認）。
               時期については、おそうじ本舗が閑散期（1月〜2月頃）を、予約を取りやすく割引サービスも多い時期として案内しています。急ぎでない場合は、同社の「オフピーク割」（2027年1月6日〜31日の作業で、大掃除キャンペーンのセットがさらに2,200円引き）やアールクリーニングの新春早割など、年明けの割引も比較の対象になります。ただし、ベアーズは12月〜1月に価格が変動すると案内しているため、年明けの依頼でも申込み時の金額をご確認ください。依頼時期の考え方は<Link href="/guide/cleaning-frequency/" className={linkCls}>エアコンクリーニングの頻度</Link>もあわせてご覧ください。
               なお、清風は期間限定キャンペーンを実施せず、2021年からキャンペーン価格を通常価格として提供していると記載しています。
             </p>
@@ -450,6 +450,7 @@ export default function CheapCleaningPage() {
               <li>おそうじ本舗「エアコンクリーニングの頻度は年１回！」https://www.osoujihonpo.com/guide/aircon/220216-01/</li>
               <li>ダスキン「エアコンクリーニング（壁掛けタイプ）」https://www.duskin.jp/servicemaster/spot/sm000010/</li>
               <li>カジタク「エアコンクリーニング」https://www.kajitaku.com/house-cleaning/airconditioner/</li>
+              <li>カジタク「お客さま感謝デー」https://www.kajitaku.com/lp/lp-00062-thanksday（2026年12月29日確認）</li>
               <li>おそうじ本舗「大掃除キャンペーン」https://www.osoujihonpo.com/campaign/yearend-oosouji/</li>
               <li>ベアーズ「エアコンクリーニング・お掃除」https://www.happy-bears.com/houseclean/aircon/</li>
               <li>ベアーズ「『師走を避けて』大掃除キャンペーン」https://www.happy-bears.com/campaign/105/</li>

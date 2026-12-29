@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/seifu-ac" },
 };
 
-const UPDATED = "2026年12月25日";
+const UPDATED = "2026年12月29日";
 
 const toc = [
   { id: "summary", label: "エアコンクリーニング清風とは" },
@@ -91,7 +91,7 @@ const articleJsonLd = {
   headline:
     "エアコンクリーニング清風（せいふう）の評判・料金｜第三者の口コミはユアマイスター24件・エキテン1件・運営会社と対応エリア【2026年12月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -132,7 +132,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-25">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-29">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -314,7 +314,6 @@ export default function Page() {
                   <li>エアコンクリーニング専門店で、お掃除機能付きもほぼ全機種に対応（公式）</li>
                   <li>税込・定額の料金で、汚れによる追加料金の発生なし（公式明記）</li>
                   <li>キャンペーンによらない通常価格の定額料金で、総額の把握が容易</li>
-                  <li>作業員の丁寧な対応・手際の良さを評価する声が多数</li>
                 </ul>
               </div>
               <div className="rounded-2xl border border-slate-200 bg-white p-6">
@@ -520,7 +519,7 @@ export default function Page() {
           <section id="last" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">まとめ</h2>
             <p className="leading-8 text-slate-700">
-              清風は、関東・関西・東海の主要都市圏に対応するエアコンクリーニング専門店です。利用者の声では、作業員の丁寧で誠実な対応と手際の良さ、仕上がりへの満足を評価する内容が多く見られます。税込・定額の料金で、お掃除機能付きを含むほぼ全機種に対応している一方、対応エリアが限定されている点や、受付が平日のみである点にご留意ください。
+              清風は、関東・関西・東海の主要都市圏に対応するエアコンクリーニング専門店です。件数を確認できた第三者の口コミは、ユアマイスターの2店舗で計24件（2017〜2020年の投稿）とエキテンの1件です。税込・定額の料金で、お掃除機能付きを含むほぼ全機種に対応している一方、対応エリアが限定されている点や、受付が平日のみである点にご留意ください。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               料金は機種・台数・オプションで変わります。申し込み時に総額を確認し、納得したうえで依頼されることをおすすめします。
