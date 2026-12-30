@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-const UPDATED = "2026年12月28日";
+const UPDATED = "2026年12月30日";
 
 const toc = [
   { id: "summary", label: "ライフ救急車とは" },
@@ -62,7 +62,7 @@ const articleJsonLd = {
   headline:
     "ライフ救急車のエアコン修理の評判｜口コミ・料金の調査結果【2026年10月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-28",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -103,7 +103,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-28">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-30">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -334,7 +334,7 @@ export default function Page() {
           <section id="last" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">まとめ</h2>
             <p className="leading-8 text-slate-700">
-              ライフ救急車は、株式会社イエノナカカンパニーが運営し、年中無休で9都府県のエアコンなど電気まわりのトラブルを受け付けるサービスです（2026年10月24日・公式確認）。登録電気工事業者の登録番号と1年間の無償再施工が公式に記載されている一方、症状別の料金は掲載されておらず、公式ページのSSL証明書は期限切れのままです。施工は提携業者が行う場合もあり、口コミには作業・料金トラブルの指摘も見られました（2026年7月12日調査）。依頼する場合は「施工会社名と総額の見積もりを書面で記録する」「追加作業をその場で即決しない」「複数社で相見積もりを取る」の3点をご確認ください。
+              ライフ救急車は、株式会社イエノナカカンパニーが運営し、年中無休で9都府県のエアコンなど電気まわりのトラブルを受け付けるサービスです（2026年10月24日・公式確認）。登録電気工事業者の登録番号と1年間の無償再施工が公式に記載されている一方、症状別の料金は掲載されておらず、公式ページのSSL証明書は期限切れのままです。施工は提携業者が行う場合もあります。依頼する場合は「施工会社名と総額の見積もりを書面で記録する」「追加作業をその場で即決しない」「複数社で相見積もりを取る」の3点をご確認ください。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               エアコン修理は症状によって費用が変わります。お急ぎでない場合は、料金や会社情報を公開している業者を含む複数の業者から見積もりを取り、内容と対応を比較したうえで選ぶことをおすすめします。

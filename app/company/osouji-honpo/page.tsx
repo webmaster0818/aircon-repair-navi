@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/osouji-honpo/" },
 };
 
-const UPDATED = "2026年12月26日";
+const UPDATED = "2026年12月30日";
 // 口コミ・オリコン・運営会社の確認日。料金・キャンペーン・申し込みの流れは PRICE_CHECKED
 const CHECKED = "2026年12月15日確認";
 const PRICE_CHECKED = "2026年12月26日確認";
@@ -72,7 +72,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "おそうじ本舗のエアコンクリーニングの口コミ・評判",
   datePublished: "2026-12-15",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -150,7 +150,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-26">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-30">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -354,7 +354,7 @@ export default function Page() {
               ]}
             />
             <p className="mt-4 leading-8 text-slate-700">
-              担当する店舗を自分で選びたい場合は、公式アプリを利用する方法があります。アプリでは近くの店舗を評価や口コミ件数で絞り込めるほか、当日・翌日に作業できる店舗の検索や、店舗とのチャットもできると案内されています。店舗による差を指摘する口コミが多いため、依頼前に店舗の評価を確かめる手段として役立ちます。
+              担当する店舗を自分で選びたい場合は、公式アプリを利用する方法があります。アプリでは近くの店舗を評価や口コミ件数で絞り込めるほか、当日・翌日に作業できる店舗の検索や、店舗とのチャットもできると案内されています。作業は地域の加盟店が担当するため、依頼前に店舗の評価を確かめる手段として役立ちます。
             </p>
             <p className="mt-2 text-xs text-slate-500 break-all">出典：おそうじ本舗「ご注文の流れ」https://www.osoujihonpo.com/flow/ ・「おそうじ本舗の公式アプリ」https://www.osoujihonpo.com/campaign/osoujihonpo-app/ ・「よくあるご質問」https://www.osoujihonpo.com/house-cleaning/faq/ （{PRICE_CHECKED}）</p>
           </section>

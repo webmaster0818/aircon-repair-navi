@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/aircon-trouble-center" },
 };
 
-const UPDATED = "2026年12月29日";
+const UPDATED = "2026年12月30日";
 
 const toc = [
   { id: "summary", label: "エアコントラブルセンターとは" },
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "エアコントラブルセンターの評判｜口コミ・料金の調査結果【2026年12月】",
   datePublished: "2026-06-10",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-29">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-30">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -317,7 +317,7 @@ export default function Page() {
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">①</span><span><strong>公式に掲載されている料金は「〜」付きの最低料金です</strong>（修理8,800円〜・故障原因特定診断料8,800円〜・ガスチャージ〈R410A〉17,600円〜など。2026年12月13日確認）。部品代を含む最終的な金額は現地見積もりで決まるため、金額を重視される方には、他社との相見積もりをおすすめします</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">②</span><span><strong>運営会社は施工会社ではなく紹介型です</strong>。運営元（株式会社Composure）の事業内容は情報通信業で、施工は全国2,000社の加盟店が行うため、品質・保証・カード可否は担当加盟店により異なります</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">③</span><span><strong>保証の規定が公式に記載されていません</strong>。「全額返金」の文言は「お客様の声」の体験談に含まれるもので、サービスの保証規定ではありません。保証の有無・期間・条件は、作業前に必ず加盟店へご確認ください</span></li>
-              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>深夜・休日は割増になる場合があります</strong>。公式に割増料金の明記はありませんが、レビューでは深夜・休日の割増を指摘する声があるため、時間外に依頼する際は受付時にご確認ください</span></li>
+              <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">④</span><span><strong>深夜・休日の割増の有無が公式に記載されていません</strong>。時間外に依頼する際は、割増の有無と金額を受付時にご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑤</span><span><strong>繁忙期・遠方は対応が遅れる場合があります</strong>。公式も「加盟スタッフのスケジュールや遠方の場合は時間が変動する」旨を注記しており、真夏の繁忙期は到着目安を受付時にご確認ください</span></li>
               <li className="flex gap-3"><span className="text-sky-600 font-bold shrink-0">⑥</span><span><strong>許認可の表示がありません</strong>。公式・会社概要に建設業許可・電気工事業登録の記載がなく、施工加盟店の資格も非開示のため、高所作業や電気工事を伴う内容は、担当者の資格を事前にご確認ください</span></li>
             </ul>

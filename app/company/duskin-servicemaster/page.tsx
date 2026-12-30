@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/duskin-servicemaster" },
 };
 
-const UPDATED = "2026年12月29日";
+const UPDATED = "2026年12月30日";
 
 const toc = [
   { id: "summary", label: "ダスキン サービスマスターとは" },
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "ダスキンのエアコンクリーニングの口コミ・評判｜悪い口コミ・料金・満足の保証の調査結果【2026年12月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-29">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-30">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -152,7 +152,7 @@ export default function Page() {
             のエアコンクリーニングです。本記事では、全国に約1,200店舗を展開するダスキンについて、オリコン顧客満足度やみん評・セレクトラなどで公開されている利用者の評価、料金の目安、対応エリア、メリットと注意点を、中立的な立場でまとめています。
           </p>
           <p className="mt-4 text-sm leading-7 text-slate-500">
-            ※ダスキンのエアコンクリーニングは故障の「修理」ではなく（公式でも部品交換・ガス補充は行わないと案内されています。故障は<Link href="/guide/where-to-repair/" className="text-sky-700 underline">エアコン修理の依頼先</Link>をご覧ください）、内部を分解洗浄する「クリーニング」のサービスです。本記事の口コミは、オリコン顧客満足度・みん評・セレクトラ・mybestで公開されている評価を、件数と確認日を添えて要約したものです。料金や対応内容は時期・地域・店舗により変わるため、最新の情報は申し込み時にご確認ください(初回調査：2026年6月／料金・保証は2026年10月14日（料金とキャンペーンは11月13日にも再確認）、口コミサイトの件数・傾向は2026年10月27日に再確認)。
+            ※ダスキンのエアコンクリーニングは故障の「修理」ではなく（公式でも部品交換・ガス補充は行わないと案内されています。故障は<Link href="/guide/where-to-repair/" className="text-sky-700 underline">エアコン修理の依頼先</Link>をご覧ください）、内部を分解洗浄する「クリーニング」のサービスです。本記事の口コミは、オリコン顧客満足度・みん評・セレクトラ・mybestで公開されている評価を、件数と確認日を添えて要約したものです。料金や対応内容は時期・地域・店舗により変わるため、最新の情報は申し込み時にご確認ください(初回調査：2026年6月／料金・保証は2026年10月14日（料金とキャンペーンは11月13日にも再確認）、口コミサイトの件数は2026年10月27日に再確認)。
           </p>
         </div>
 
@@ -222,7 +222,7 @@ export default function Page() {
               </table>
             </div>
             <p className="mt-4 leading-8 text-slate-700">
-              口コミで多く見られる「作業後の水漏れ・部品の破損」に備えるうえで重要なのが、<strong className="font-semibold">満足の保証の申し出期限が短い</strong>点です。作業当日に運転して水漏れや異音がないかを確認し、気になる点は3日以内（土日祝を除く）に担当店へお伝えください。料金は「条件があります」と注記されており、本体の両側にファンがある機種はお掃除機能付きの料金になる、土日祝や夜間は受けられない・追加費用がかかる場合がある、作業前に下見の訪問がある、といった条件が公式サイトに記載されています。
+              作業後の水漏れや部品の破損に備えるうえで確認しておきたいのが、<strong className="font-semibold">満足の保証の申し出期限が短い</strong>点です。作業当日に運転して水漏れや異音がないかを確認し、気になる点は3日以内（土日祝を除く）に担当店へお伝えください。料金は「条件があります」と注記されており、本体の両側にファンがある機種はお掃除機能付きの料金になる、土日祝や夜間は受けられない・追加費用がかかる場合がある、作業前に下見の訪問がある、といった条件が公式サイトに記載されています。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
               他社との料金比較は、首都圏の<Link href="/company/r-cleaning/" className="text-sky-600 underline underline-offset-2">アールクリーニング</Link>（壁掛け9,680円・12月31日受付分までの特別価格・12月21日確認）、関東・関西・東海の<Link href="/company/seifu-ac/" className="text-sky-600 underline underline-offset-2">清風</Link>（壁掛け13,200円）など、同日に確認した各社の料金を<Link href="/cost/cleaning-fee/" className="text-sky-600 underline underline-offset-2">エアコンクリーニングの料金相場</Link>とあわせて見ると判断しやすくなります。
