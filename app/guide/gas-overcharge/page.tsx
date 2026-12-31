@@ -4,18 +4,23 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "エアコンのガス入れすぎ（過充填）｜メーカー説明書の記載と、規定量が配管長で決まる仕組み【2026年11月確認】",
+    "エアコンのガス入れすぎ（過充填）とは？起こる不具合と規定量の決まり方｜メーカー資料で確認",
   description:
-    "エアコンの冷媒ガスを入れすぎた場合について、メーカー5社の据付説明書で確認しました。規定量を超える充填は不具合の原因になるとゼネラルの説明書に明記されています。規定量は機種と配管長で決まります。5社の追加充填の条件の比較と、指定冷媒以外を補充してはいけない理由を掲載しています。",
+    "過充填とは、冷媒ガスを規定量より多く入れた状態です。三菱電機の業務用エアコンの資料では、高圧圧力の異常が出たときの確認項目に過充填が挙げられています。規定量は機種と配管長で決まります。メーカー5社の追加充填の条件と、入れすぎが心配な場合の相談先を掲載しています。",
   alternates: { canonical: "/guide/gas-overcharge/" },
 };
 
-const UPDATED = "2026年11月20日";
+const UPDATED = "2026年12月31日";
+const CHECKED = "2026年11月20日";
 
 const faqs = [
   {
+    q: "過充填とは何ですか？",
+    a: "エアコンの冷媒ガスを、機種ごとに決められた規定量より多く入れた状態を指します。規定量は、工場で封入された量と、配管の長さに応じた追加量で決まります。",
+  },
+  {
     q: "エアコンのガスを入れすぎるとどうなりますか？",
-    a: "ゼネラル（旧富士通ゼネラル）の室外機の据付説明書（英語版）には「Adding more refrigerant than the specified amount will cause a malfunction.（規定量を超えて冷媒を追加すると不具合の原因になります）」と記載されています（2026年11月20日確認）。一方、冷えにくくなる・圧縮機に負担がかかるといった具体的な症状を示した国内メーカーの公式資料は、当サイトでは確認できていません。",
+    a: "ゼネラル（旧富士通ゼネラル）の室外機の据付説明書（英語版）には「Adding more refrigerant than the specified amount will cause a malfunction.（規定量を超えて冷媒を追加すると不具合の原因になります）」と記載されています（2026年11月20日確認）。また、三菱電機の業務用エアコンの施工マニュアル（2001年）は、高圧圧力の異常（異常コードUE）が出たときの確認項目の1つに「ガスが過充填されていないか？」を挙げています（2026年12月31日確認）。家庭用エアコンについて、冷えにくくなるなどの具体的な症状を示した国内メーカーの公式資料は、当サイトでは確認できていません。",
   },
   {
     q: "エアコンのガスの「規定量」はどのように決まりますか？",
@@ -89,23 +94,24 @@ export default function GasOverchargePage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-11-20">最終更新：{UPDATED}</time>
+            <time dateTime="2026-12-31">最終更新：{UPDATED}</time>
           </div>
         </header>
 
         <div className="max-w-3xl mx-auto px-5 pt-4">
           <p className="text-[1.05rem] leading-8 text-slate-700">
-            エアコンの冷媒ガスは、<strong className="font-semibold text-slate-900">多く入れるほどよく冷えるものではなく、機種と配管長で決まる「規定量」を充填するもの</strong>です。
-            ゼネラルの据付説明書には、規定量を超える充填は不具合の原因になると明記されています。
-            本記事では、当サイトが{UPDATED}にメーカー5社の据付説明書を確認した結果をもとに、規定量の決まり方と正しい補充の進め方をご説明します。
+            過充填とは、エアコンの冷媒ガスを規定量より多く入れた状態です。冷媒ガスは、<strong className="font-semibold text-slate-900">多く入れるほどよく冷えるものではなく、機種と配管長で決まる「規定量」を充填するもの</strong>です。
+            ゼネラルの据付説明書には、規定量を超える充填は不具合の原因になると明記されています。三菱電機の業務用エアコンの資料では、高圧圧力の異常が出たときの確認項目に過充填が挙げられています。
+            本記事では、当サイトが確認したメーカーの説明書と施工マニュアルをもとに、規定量の決まり方と正しい補充の進め方をご説明します。
           </p>
           <div className="mt-5 rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
-            <p className="font-bold text-sky-900 mb-2">ガス入れすぎに関するメーカー資料の記載（{UPDATED}確認）</p>
+            <p className="font-bold text-sky-900 mb-2">ガス入れすぎに関するメーカー資料の記載</p>
             <ul className="text-sm leading-7 text-slate-700 list-disc pl-5 space-y-1">
               <li>規定量を超える充填：<strong>「不具合（malfunction）の原因になる」</strong>（ゼネラル・英語版据付説明書）</li>
+              <li>高圧圧力の異常が出たとき：<strong>「ガスが過充填されていないか？」を確認する</strong>（三菱電機・業務用エアコンの施工マニュアル）</li>
               <li>規定量の決まり方：<strong>工場封入量＋配管長に応じた追加量</strong>。チャージレスの配管長は機種により10m〜20m（国内4社の説明書）</li>
               <li>漏れがあった場合：<strong>漏れ箇所を修理し、本体ガスをすべて回収してから規定量を充てん</strong>（三菱電機）</li>
-              <li>具体的な症状（冷えにくい等）：国内メーカーの公式資料では<strong>確認できていません</strong></li>
+              <li>家庭用での具体的な症状（冷えにくい等）：国内メーカーの公式資料では<strong>確認できていません</strong></li>
             </ul>
           </div>
         </div>
@@ -124,7 +130,53 @@ export default function GasOverchargePage() {
             </p>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               国内メーカー（日立・アクア・シャープ・三菱電機・ゼネラル）の家庭用エアコンの据付説明書では、入れすぎた場合の影響そのものは記載されていませんでした。その代わりに、充填する量を配管長ごとに数値で指定し、重量で量って充填する手順を定めています。
-              なお、「入れすぎると冷えなくなる」「圧縮機に負担がかかる」といった具体的な症状を示した国内メーカーの公式資料は、当サイトでは確認できていません。症状から過充填かどうかを判断することはできないため、点検は専門業者にご依頼ください。
+              なお、「入れすぎると冷えなくなる」「圧縮機に負担がかかる」といった家庭用エアコンの具体的な症状を示した国内メーカーの公式資料は、当サイトでは確認できていません。症状から過充填かどうかを判断することはできないため、点検は専門業者にご依頼ください。
+            </p>
+          </section>
+
+          <section id="business" className="scroll-mt-24">
+            <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">業務用エアコンの資料にある過充填の記載（三菱電機）</h2>
+            <p className="text-sm leading-7 text-slate-700 mb-3">
+              三菱電機の業務用エアコン（スリムエアコン 新冷媒シリーズ・2001年）の施工マニュアルでは、異常コードごとの確認項目が一覧になっています。「高圧圧力異常（63H作動）」を示すコード「UE」の確認項目は次の3つです。
+            </p>
+            <ol className="list-decimal pl-6 space-y-1 text-sm leading-7 text-slate-700">
+              <li>ボールバルブは開いているか</li>
+              <li>室内機・室外機のショートサイクル（吹き出した空気を再び吸い込む状態）の確認</li>
+              <li><strong>ガスが過充填されていないか</strong></li>
+            </ol>
+            <p className="mt-4 text-sm leading-7 text-slate-700">
+              高圧の異常には過充填以外の原因もあるため、コードだけで入れすぎと判断することはできません。異常コードの意味は機種により異なり、家庭用エアコンにそのまま当てはまるものでもありません。
+            </p>
+            <h3 className="mt-6 text-lg font-bold text-slate-900 mb-3">冷媒が漏れたあとの「継ぎ足し」の可否は、冷媒の種類で異なります</h3>
+            <p className="text-sm leading-7 text-slate-700 mb-3">
+              同社の業務用エアコンの施工マニュアル（2003年度版）は、冷媒が漏れたときの追加充填の可否を次のように示しています。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm">
+                <thead>
+                  <tr>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2 text-left">冷媒</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2 text-left">漏れたときの追加充填</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold align-top">R22</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">可</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold align-top">R407C</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">応急対応可（恒久対策は、残りを回収して規定量を充填）</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-300 px-3 py-2 font-semibold align-top">R410A</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7 align-top">可</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-500">
+              ※出典（{UPDATED}確認）：三菱電機スリムエアコン 新冷媒シリーズ 施工マニュアル（2001年）、同 リプレースインバーター 施工マニュアル R410A対応（2003年度版）。いずれも業務用の古い資料で、R32の記載はありません。家庭用エアコンの場合は、お使いの機種の説明書の手順が優先されます。
             </p>
           </section>
 
@@ -156,7 +208,7 @@ export default function GasOverchargePage() {
               </table>
             </div>
             <p className="mt-2 text-xs leading-6 text-slate-400">
-              ※{UPDATED}確認。各社の公式サイトで公開されている据付説明書（工事説明書）の記載です。値は記載の機種のもので、他の機種には当てはまりません。ゼネラルは海外向けの英語版です。
+              ※{CHECKED}確認。各社の公式サイトで公開されている据付説明書（工事説明書）の記載です。値は記載の機種のもので、他の機種には当てはまりません。ゼネラルは海外向けの英語版です。
             </p>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               表の国内4社の機種では、配管長が10〜20m以内（機種により異なります）であれば追加充填は不要です。追加が必要な場合も、シャープ・ゼネラルの記載では1mあたり20gで、重量で量って充填します。適正な冷媒の量は、機種と実際の配管長がわかって初めて決まります。
@@ -239,8 +291,11 @@ export default function GasOverchargePage() {
           </section>
 
           <section id="sources" className="scroll-mt-24">
-            <h2 className="text-xl font-bold text-slate-900 mb-3">出典（{UPDATED}確認）</h2>
+            <h2 className="text-xl font-bold text-slate-900 mb-3">出典</h2>
             <ul className="list-disc pl-6 space-y-1 text-xs leading-6 text-slate-500 break-all">
+              <li>三菱電機スリムエアコン 新冷媒シリーズ 施工マニュアル https://dl.mitsubishielectric.co.jp/dl/ldg/wink/ssl/wink_doc/m_contents/doc/TEC_MANUAL_IPPAN/Mb000208.pdf（{UPDATED}確認）</li>
+              <li>三菱電機スリムエアコン リプレースインバーター 施工マニュアル https://dl.mitsubishielectric.co.jp/dl/ldg/wink/ssl/wink_doc/m_contents/doc/TEC_MANUAL_IPPAN/Mb000207.pdf（{UPDATED}確認）</li>
+              <li>以下は{CHECKED}確認</li>
               <li>ゼネラル（旧富士通ゼネラル）AIR CONDITIONER OUTDOOR UNIT INSTALLATION MANUAL（PART No. 9319205465-06）https://www.fujitsu-general.com/datafiles/W9319205465-0601_IM_En_AOYG36KBTA5.pdf</li>
               <li>三菱電機 三菱ルームエアコン 据付工事説明書（MSZ-JXV／MUZ-JXVシリーズ・JG79A863H01）https://dl.mitsubishielectric.co.jp/dl/ldg/wink/ssl/wink_doc/m_contents/wink/RAC_IM/jg79a863h01.pdf</li>
               <li>日立 日立ルームエアコン据付説明書（RAS-XJ2227S）https://kadenfan.hitachi.co.jp/support/raj/item/docs/ras_xj2227s_a_sue.pdf</li>
