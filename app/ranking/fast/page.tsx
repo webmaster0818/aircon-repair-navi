@@ -8,8 +8,8 @@ import { getAffiliate } from "@/lib/affiliates";
 import { getFelmat } from "@/lib/felmat";
 
 export const metadata: Metadata = {
-  title: "エアコン修理を当日・即日で頼める業者｜到着目安と受付時間を公式で比較【2026年11月】",
-  description: "エアコン修理を当日・即日で依頼したい方向けに、到着の目安（最短5分〜60分前後の公称値）と電話の受付時間を各社の公式サイトで確認して比較しました（2026年11月27日確認）。当日中に頼むための手順と、当日に直らないケースもまとめています。",
+  title: "エアコン修理を当日・即日で頼める業者｜到着目安・受付時間・キャンセル料を公式で比較【2026年12月】",
+  description: "エアコン修理を当日・即日で依頼したい方向けに、到着の目安（最短5分〜60分前後の公称値）、受付時間、夜間の対応、キャンセル料を5社の公式サイトで確認して比較しました（2026年12月31日確認）。当日中に頼む手順と、「即日」の広告で多い相談例も掲載しています。",
   alternates: { canonical: "/ranking/fast/" },
 };
 
@@ -27,6 +27,25 @@ const fastCompanies = [...companies]
     return getSpeed(a.responseTime) - getSpeed(b.responseTime);
   })
   .slice(0, 5);
+
+const faqs = [
+  {
+    q: "エアコン修理は当日に来てもらえますか？",
+    a: "受付時間内に連絡し、作業員の予定に空きがあれば可能です。当サイトが比較した5社は「最短5分」から「最短で60分前後」までの到着目安を公式サイトに掲載していますが、いずれも予定や距離、繁忙期によって変わる旨の注記があり、当日の訪問を保証するものではありません（2026年12月31日確認）。",
+  },
+  {
+    q: "夜間でもエアコンの修理を頼めますか？",
+    a: "テイクサービスは、夜間も相談すれば希望に合わせて伺うと案内しています。電気の工事屋さんは事前予約で夜間に対応しますが、屋外の作業や音の出る工事は翌日になる場合があります。DENKI110は電話の受付が22時までで、22時以降の現場到着・作業を希望した場合はキャンセル料がかかることがあります（いずれも2026年12月31日・公式サイトで確認）。",
+  },
+  {
+    q: "メーカーの修理は当日に来てもらえますか？",
+    a: "シャープは、訪問日を「サービス拠点の空き状況により、最短翌日からご指定いただけます」と案内しています（2026年12月31日確認）。当日の訪問を約束しているメーカーは、当サイトでは確認できていません。保証期間内の場合は無償修理の対象になることがあるため、急ぐ場合もメーカーまたは購入店の保証を先にご確認ください。",
+  },
+  {
+    q: "見積もりを聞いてから断ることはできますか？",
+    a: "テイクサービスとエアコントラブルセンターは施工を依頼する前のキャンセル、エアホームは作業が確定する前のキャンセルを無料としています。ただし、テイクサービスは器具の外し作業や漏電調査などに調査費用がかかり、エアホームは連絡なしのキャンセルに基本料金を請求するとしています（2026年12月31日確認）。調査費用の有無は、訪問の前に電話でご確認ください。",
+  },
+];
 
 export default function FastRankingPage() {
   return (
@@ -65,7 +84,7 @@ export default function FastRankingPage() {
         <section className="bg-white rounded-2xl p-6 border border-gray-200 mb-10">
           <h2 className="text-xl font-bold text-slate-900 mb-3">結論：当日の訪問は「受付時間内に電話して、空きがあれば」可能です</h2>
           <p className="text-sm text-slate-700 leading-relaxed mb-4">
-            当サイトが下表の5社の公式サイトを確認したところ、到着の目安は「最短5分」から「60分前後」まで公称されています。ただし、いずれの公式サイトにも「スケジュールや距離により時間が変動する」「夜間・繁忙期は対応できない場合がある」といった注記があり、当日の訪問を保証する記載ではありません。部品の取り寄せが必要な故障は、当日に訪問できても修理の完了が後日になることがあります（目安は<Link href="/guide/repair-days" className="text-sky-600 underline">修理にかかる日数</Link>をご覧ください）。
+            当サイトが下表の5社の公式サイトを確認したところ、到着の目安は「最短5分」から「60分前後」まで公称されています。ただし、公式サイトには「スケジュールや距離により時間が変動する」「夜間・繁忙期は素早い対応ができない場合がある」といった注記があり、当日の訪問を保証する記載ではありません。部品の取り寄せが必要な故障は、当日に訪問できても修理の完了が後日になることがあります（目安は<Link href="/guide/repair-days" className="text-sky-600 underline">修理にかかる日数</Link>をご覧ください）。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse min-w-[640px]">
@@ -82,42 +101,77 @@ export default function FastRankingPage() {
                 <tr>
                   <td className="border border-gray-200 p-2"><Link href="/company/take-service" className="text-sky-600 underline">テイクサービス</Link></td>
                   <td className="border border-gray-200 p-2">最短5分（FAQ「どの位で到着しますか？」の回答）</td>
-                  <td className="border border-gray-200 p-2">受付時間の記載なし（夜間は「ご相談いただければ希望に合わせて伺う」）</td>
+                  <td className="border border-gray-200 p-2">24時間365日対応可能（バナーの表記）</td>
                   <td className="border border-gray-200 p-2">夜間・繁忙期は他の業者を紹介する場合あり</td>
-                  <td className="border border-gray-200 p-2">2026年11月27日</td>
+                  <td className="border border-gray-200 p-2">2026年12月31日</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-200 p-2"><Link href="/company/airhome-support" className="text-sky-600 underline">エアホーム</Link></td>
                   <td className="border border-gray-200 p-2">最短10分で現場急行・場合によって即日対応も可能</td>
                   <td className="border border-gray-200 p-2">24時間365日受付</td>
                   <td className="border border-gray-200 p-2">一部地域は案内まで時間がかかる場合あり（対応は8都府県）</td>
-                  <td className="border border-gray-200 p-2">2026年10月15日（公式の画像内の表記。11月27日は文字情報として取得できず未再確認）</td>
+                  <td className="border border-gray-200 p-2">2026年12月31日（公式の画像内の表記）</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-200 p-2"><Link href="/company/denki-koujiya" className="text-sky-600 underline">電気の工事屋さん</Link></td>
                   <td className="border border-gray-200 p-2">都合が合えば最短30分</td>
                   <td className="border border-gray-200 p-2">10:00〜19:00・年中無休</td>
                   <td className="border border-gray-200 p-2">工事などは翌日となる場合あり</td>
-                  <td className="border border-gray-200 p-2">2026年11月27日</td>
+                  <td className="border border-gray-200 p-2">2026年12月31日</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-200 p-2"><Link href="/company/aircon-trouble-center" className="text-sky-600 underline">エアコントラブルセンター</Link></td>
                   <td className="border border-gray-200 p-2">電話の後30分以内に対応・1時間以内に現場へ向かう</td>
-                  <td className="border border-gray-200 p-2">受付時間の記載なし</td>
+                  <td className="border border-gray-200 p-2">365日。時間は「24時間」と「夜23時まで」の2通りの記載があり、深夜は要確認</td>
                   <td className="border border-gray-200 p-2">加盟スタッフのスケジュールや遠方の場合は時間が変動</td>
-                  <td className="border border-gray-200 p-2">2026年11月27日</td>
+                  <td className="border border-gray-200 p-2">2026年12月31日</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-200 p-2"><Link href="/company/denki110" className="text-sky-600 underline">DENKI110</Link></td>
                   <td className="border border-gray-200 p-2">電話は即日対応・到着時間は電話で案内（FAQでは最短60分前後）</td>
                   <td className="border border-gray-200 p-2">9:00〜22:00・年中無休（メールは24時間）</td>
                   <td className="border border-gray-200 p-2">現場対応はスケジュールにより別日の場合あり・交通状況で到着が前後</td>
-                  <td className="border border-gray-200 p-2">2026年11月27日（FAQの60分前後は2026年10月15日確認）</td>
+                  <td className="border border-gray-200 p-2">2026年12月31日</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-2">出典：各社公式サイト（aircon.assist-life-service.com／airhomesupport.com／denki-koji.work／aircon-troubleone.com／denki110.net）。到着目安はいずれも各社の公称値で、当サイトが実測したものではありません。</p>
+
+          <h3 className="text-lg font-bold text-slate-900 mt-8 mb-3">夜間の対応と、断った場合の費用</h3>
+          <p className="text-sm text-slate-700 leading-relaxed mb-4">
+            急いで依頼すると、費用の条件を確認しないまま訪問を頼みがちです。同じ5社について、夜間の対応とキャンセル時の費用を公式サイトで確認しました（2026年12月31日確認）。
+          </p>
+          <div className="space-y-3">
+            {[
+              ["テイクサービス", "相談すれば希望に合わせて訪問。対応できない場合は他の業者を紹介", "施工を依頼する前は無料。器具の外し作業・通電チェック・漏電調査などは調査費用がかかる"],
+              ["エアホーム", "夜間の作業についての記載なし。申込フォームで選べる訪問時間帯は9〜21時", "作業が確定する前は無料。連絡なしのキャンセルは基本料金を請求。調査費用がかかる場合は事前に説明"],
+              ["電気の工事屋さん", "事前予約で対応。屋外の作業や音の出る工事は翌日になる場合あり", "見積もりの結果で断っても構わないと案内（費用の記載はなし。2026年12月30日確認）"],
+              ["エアコントラブルセンター", "夜間の作業についての記載なし", "施工を依頼する前は無料。出張料・見積もり料も無料"],
+              ["DENKI110", "電話の受付は22時まで。22時以降の到着・作業を希望する場合は、費用の条件が変わることがある", "基本は無料。遠方への出張や、22時以降の到着・作業を希望した場合は、事前の了承のうえでキャンセル料がかかることがある"],
+            ].map(([name, night, cancel]) => (
+              <div key={name} className="rounded-xl border border-gray-200 p-4 text-sm leading-relaxed text-slate-700">
+                <p className="font-bold text-slate-900 mb-1">{name}</p>
+                <p><span className="font-semibold">夜間：</span>{night}</p>
+                <p><span className="font-semibold">断った場合：</span>{cancel}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* 国民生活センターの注意喚起（2026-12-31 追加） */}
+        <section className="bg-amber-50 rounded-2xl p-6 border border-amber-200 mb-10">
+          <h2 className="text-xl font-bold text-slate-900 mb-3">「即日対応」の広告から依頼する前に確認すること</h2>
+          <p className="text-sm text-slate-700 leading-relaxed mb-3">
+            国民生活センターは2026年6月3日、ネット広告で「安い」「即日対応」をうたう業者に依頼したものの直らなかった、という相談について注意を呼びかけています。エアコン修理の相談は、2021年度の451件から2025年度は1,251件に増えました。事例には、修理後に動作を確認せず帰った、見積額の提示がないまま作業が始まった、修理後に連絡が取れなくなった、というものがあります。
+          </p>
+          <ul className="space-y-1 text-sm text-slate-700 leading-relaxed">
+            <li>・作業の前に、故障の原因・修理の内容・総額の説明を受けます</li>
+            <li>・業者が帰る前に、エアコンが直ったことを一緒に確認します</li>
+            <li>・請求額や作業内容に納得できない場合は、その場で支払わずに説明を求めます</li>
+            <li>・不安な場合は、消費者ホットライン「188」に相談します</li>
+          </ul>
+          <p className="text-xs text-gray-500 mt-3">出典：<a href="https://www.kokusen.go.jp/news/data/n-20260603_1.html" target="_blank" rel="noopener noreferrer" className="text-sky-600 underline">国民生活センター「エアコン修理のトラブルに注意！」</a>（2026年6月3日公表・2026年12月31日確認）</p>
         </section>
 
         {/* Ranking */}
@@ -210,13 +264,39 @@ export default function FastRankingPage() {
             <ul className="space-y-2 text-sm text-slate-700">
               <li>・電源プラグを抜き差しして再起動します（リセットで解消する一時的な不具合もあります）</li>
               <li>・フィルターの目詰まりを確認・清掃し、室外機の周りの物を移動します（吸排気の確保のためです）</li>
+              <li>・冬に暖房が止まった場合は、霜取り運転の可能性があります。運転ランプの表示を確認し、しばらく待っても戻らないときに連絡してください（<Link href="/guide/heating-not-working/" className="text-sky-600 underline">暖房が効かないときの見分け方</Link>）</li>
               <li>・冷房が効かない間は、カーテンで直射日光を遮る、扇風機を併用する、水分を補給するなど、熱中症対策を最優先してください</li>
               <li>・<strong>焦げ臭い・煙・火花がある場合は使用を中止</strong>し、プラグを抜いて業者に連絡してください（火災のおそれがあるためです）</li>
             </ul>
             <p className="text-xs text-gray-500 mt-3">※分解を伴う作業や冷媒ガスの処置には専用の工具と技術が要ります。無理をせず、業者にご依頼ください。症状別の詳しい対処は<Link href="/symptom" className="text-sky-600 underline font-bold">症状から探す</Link>をご覧ください。</p>
           </div>
+          <div className="bg-white rounded-xl p-6 border border-gray-100 shadow-sm">
+            <h2 className="text-xl font-bold text-slate-900 mb-3">当日・即日のエアコン修理についてよくある質問</h2>
+            <div className="space-y-4">
+              {faqs.map((f) => (
+                <div key={f.q}>
+                  <h3 className="font-bold text-slate-900 text-sm mb-1">Q. {f.q}</h3>
+                  <p className="text-sm text-slate-700 leading-relaxed">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
         </section>
 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: faqs.map((f) => ({
+                "@type": "Question",
+                name: f.q,
+                acceptedAnswer: { "@type": "Answer", text: f.a },
+              })),
+            }),
+          }}
+        />
       </div>
     </>
   );

@@ -285,7 +285,7 @@ const faqs = [
   },
   {
     q: "大阪で即日対応が可能なエアコン修理業者はありますか？",
-    a: "エアコントラブルセンターは24時間365日受付で、公式サイトに「30分以内に駆け付けます」との案内があります（地域・混雑状況により変動）。ただし、7〜8月の繁忙期はどの業者も混み合うため、早い時間帯のご連絡をおすすめします。",
+    a: "エアコントラブルセンターは365日受付で、公式サイトに「30分以内に駆け付けます」との案内があります（地域・混雑状況により変動）。ただし、7〜8月の繁忙期はどの業者も混み合うため、早い時間帯のご連絡をおすすめします。",
   },
   {
     q: "修理とクリーニングのどちらを依頼すべきか判断できません。",
@@ -579,7 +579,7 @@ export default function OsakaAreaPage() {
           <div className="rounded-lg border border-slate-200 p-5">
             <p className="font-bold text-sky-600 mb-2">当日中の修理を希望する場合</p>
             <p>
-              24時間365日受付の<a href="#aircon-trouble-center" className="text-sky-600 font-semibold hover:underline">エアコントラブルセンター</a>をおすすめします。
+              365日受付の<a href="#aircon-trouble-center" className="text-sky-600 font-semibold hover:underline">エアコントラブルセンター</a>をおすすめします。
               公式サイトに「30分以内に駆け付けます」との案内があります（混雑状況により変動）。
             </p>
           </div>
