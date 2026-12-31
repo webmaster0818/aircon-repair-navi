@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/osouji-honpo/" },
 };
 
-const UPDATED = "2026年12月30日";
+const UPDATED = "2027年1月1日";
 // 口コミ・オリコン・運営会社の確認日。料金・キャンペーン・申し込みの流れは PRICE_CHECKED
 const CHECKED = "2026年12月15日確認";
 const PRICE_CHECKED = "2026年12月26日確認";
@@ -72,7 +72,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "おそうじ本舗のエアコンクリーニングの口コミ・評判",
   datePublished: "2026-12-15",
-  dateModified: "2026-12-30",
+  dateModified: "2027-01-01",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -150,7 +150,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-30">最終更新：{UPDATED}</time>
+            <time dateTime="2027-01-01">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -302,19 +302,19 @@ export default function Page() {
               通年で利用できる割引は、2台以上を同時に注文した場合の<strong className="font-semibold text-slate-900">まとめ割（1台あたり2,200円引き）</strong>です。お掃除機能なしと付きを組み合わせた場合も対象になります。ただし、同一世帯での注文に限られ、天井埋め込みタイプと、キャンペーンなどのセットメニューに含まれるエアコンは対象外です。
             </p>
             <p className="mt-4 mb-4 leading-8 text-slate-700">
-              2026年12月26日時点では、大掃除キャンペーンのセットも掲載されています。エアコンを含むセットのうち、主な2種類の料金は次のとおりです。2027年1月6日〜31日に作業する場合は「オフピーク割」として、セット料金からさらに2,200円引きになると案内されています。
+              2026年12月26日の確認時点では、大掃除キャンペーンのセットも掲載されていました。2027年1月6日〜31日に作業する場合は「オフピーク割」として、セット料金からさらに2,200円引きになると案内されています。エアコンを含むセットのうち、主な2種類の料金は次のとおりです。1月1日〜5日に作業する場合の料金は、公式の案内に記載が見当たりませんでした。
             </p>
             <Table
-              head={["セット（税込）", "2026年内の作業", "1月6日〜31日の作業（オフピーク割）"]}
+              head={["セット（税込）", "1月6日〜31日の作業（オフピーク割）", "参考：2026年内の作業（終了）"]}
               rows={[
-                ["エアコン（お掃除機能なし）＋室外機", "19,800円", "17,600円"],
-                ["エアコン（お掃除機能付き）＋室外機", "29,700円", "27,500円"],
-                ["エアコン（お掃除機能なし）＋換気扇", "29,700円", "27,500円"],
-                ["エアコン（お掃除機能付き）＋換気扇", "39,600円", "37,400円"],
+                ["エアコン（お掃除機能なし）＋室外機", "17,600円", "19,800円"],
+                ["エアコン（お掃除機能付き）＋室外機", "27,500円", "29,700円"],
+                ["エアコン（お掃除機能なし）＋換気扇", "27,500円", "29,700円"],
+                ["エアコン（お掃除機能付き）＋換気扇", "37,400円", "39,600円"],
               ]}
             />
             <p className="mt-4 leading-8 text-slate-700">
-              室外機とのセットは、単品の合計（お掃除機能なしの場合、14,300円＋5,500円＝19,800円）と同じ金額ですが、単品では3,300円の防カビチタンコーティングが無料で付きます。オフピーク割は自動では適用されません。お客様情報の入力画面で「オフピーク割」にチェックを入れるか、電話で希望を伝える必要があります。年末は混み合うため、作業日が1月以降になる場合があるとも案内されています。
+              オフピーク割を適用した室外機とのセットは、単品の合計（お掃除機能なしの場合、14,300円＋5,500円＝19,800円）より2,200円安く、単品では3,300円の防カビチタンコーティングも無料で付きます。オフピーク割は自動では適用されません。お客様情報の入力画面で「オフピーク割」にチェックを入れるか、電話で希望を伝える必要があります。
             </p>
             <p className="mt-2 text-xs text-slate-500 break-all">出典：おそうじ本舗「まとめ割」https://www.osoujihonpo.com/campaign/aircon-multiple-units/ ・「大掃除キャンペーン」https://www.osoujihonpo.com/campaign/yearend-oosouji/ ・お知らせ https://www.osoujihonpo.com/info/news/2026-1225-01/ （{PRICE_CHECKED}）。オフピーク割の金額は、セット料金から2,200円を引いた当サイトの計算です。キャンペーンの内容は予告なく変わる場合があります。</p>
           </section>
@@ -332,13 +332,13 @@ export default function Page() {
                 ["ダスキン", "15,400円", "26,400円", "2台セット25,300円"],
                 ["おそうじ革命", "9,980円", "18,700円", "2台目以降7,980円〜"],
                 ["清風", "13,200円", "18,700円", "記載なし（家庭用）"],
-                ["アールクリーニング（首都圏）", "9,680円（12月31日受付分までの特別価格）", "18,700円", "2台目以降9,350円"],
+                ["アールクリーニング（首都圏）", "9,680円（1月10日受付分までの特別価格）", "18,700円", "2台目以降9,350円"],
               ]}
             />
             <p className="mt-4 leading-8 text-slate-700">
               料金の差には、防カビコートを含むか、駐車料金がかかるかといった条件の違いも含まれます。総額での比較は<Link href="/guide/cheap-cleaning/" className={linkCls}>エアコンクリーニングを安く頼む方法</Link>、各社の口コミは<Link href="/company/duskin-servicemaster/" className={linkCls}>ダスキン</Link>・<Link href="/company/osouji-kakumei" className={linkCls}>おそうじ革命</Link>・<Link href="/company/seifu-ac/" className={linkCls}>清風</Link>・<Link href="/company/r-cleaning/" className={linkCls}>アールクリーニング</Link>の各ページをご覧ください。
             </p>
-            <p className="mt-2 text-xs text-slate-500">出典：各社公式サイトの掲載料金（税込）。おそうじ本舗とアールクリーニングは2026年12月26日、ほかの3社は2026年12月22日に確認しました。</p>
+            <p className="mt-2 text-xs text-slate-500">出典：各社公式サイトの掲載料金（税込）。アールクリーニングは2027年1月1日、おそうじ本舗は2026年12月26日、ほかの3社は2026年12月22日に確認しました。</p>
           </section>
 
           <section id="flow" className="scroll-mt-24">

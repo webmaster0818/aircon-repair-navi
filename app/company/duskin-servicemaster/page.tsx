@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/company/duskin-servicemaster" },
 };
 
-const UPDATED = "2026年12月30日";
+const UPDATED = "2027年1月1日";
 
 const toc = [
   { id: "summary", label: "ダスキン サービスマスターとは" },
@@ -96,7 +96,7 @@ const articleJsonLd = {
   headline:
     "ダスキンのエアコンクリーニングの口コミ・評判｜悪い口コミ・料金・満足の保証の調査結果【2026年12月】",
   datePublished: "2026-06-28",
-  dateModified: "2026-12-30",
+  dateModified: "2027-01-01",
   author: { "@type": "Organization", name: "エアコン修理ナビ編集部" },
   publisher: { "@type": "Organization", name: "エアコン修理ナビ" },
 };
@@ -137,7 +137,7 @@ export default function Page() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-30">最終更新：{UPDATED}</time>
+            <time dateTime="2027-01-01">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -225,7 +225,7 @@ export default function Page() {
               作業後の水漏れや部品の破損に備えるうえで確認しておきたいのが、<strong className="font-semibold">満足の保証の申し出期限が短い</strong>点です。作業当日に運転して水漏れや異音がないかを確認し、気になる点は3日以内（土日祝を除く）に担当店へお伝えください。料金は「条件があります」と注記されており、本体の両側にファンがある機種はお掃除機能付きの料金になる、土日祝や夜間は受けられない・追加費用がかかる場合がある、作業前に下見の訪問がある、といった条件が公式サイトに記載されています。
             </p>
             <p className="mt-4 leading-8 text-slate-700">
-              他社との料金比較は、首都圏の<Link href="/company/r-cleaning/" className="text-sky-600 underline underline-offset-2">アールクリーニング</Link>（壁掛け9,680円・12月31日受付分までの特別価格・12月21日確認）、関東・関西・東海の<Link href="/company/seifu-ac/" className="text-sky-600 underline underline-offset-2">清風</Link>（壁掛け13,200円）など、同日に確認した各社の料金を<Link href="/cost/cleaning-fee/" className="text-sky-600 underline underline-offset-2">エアコンクリーニングの料金相場</Link>とあわせて見ると判断しやすくなります。
+              他社との料金比較は、首都圏の<Link href="/company/r-cleaning/" className="text-sky-600 underline underline-offset-2">アールクリーニング</Link>（壁掛け9,680円・1月10日受付分までの特別価格・2027年1月1日確認）、関東・関西・東海の<Link href="/company/seifu-ac/" className="text-sky-600 underline underline-offset-2">清風</Link>（壁掛け13,200円）など、同日に確認した各社の料金を<Link href="/cost/cleaning-fee/" className="text-sky-600 underline underline-offset-2">エアコンクリーニングの料金相場</Link>とあわせて見ると判断しやすくなります。
             </p>
             <p className="mt-3 text-xs text-slate-400">出典：ダスキン公式サイト（エアコンクリーニング料金ページ・満足の保証、2026年10月14日確認／料金・キャンペーン表示は11月13日に再確認）。料金の適用条件は担当店にご確認ください。</p>
           </section>
@@ -447,7 +447,7 @@ export default function Page() {
                   {[
                     ["ダスキン", "15,400円（2台セット25,300円）", "26,400円", "2026年10月14日・11月13日（壁掛け）"],
                     ["おそうじ本舗", "14,300円（2台以上は1台12,100円）", "24,200円（2台以上は1台22,000円）", "2026年12月26日"],
-                    ["アールクリーニング", "9,680円（12月31日受付分までの特別価格・通常19,350円。12月21日確認）", "18,700円", "2026年10月14日・12月21日"],
+                    ["アールクリーニング", "9,680円（1月10日受付分までの特別価格・通常19,350円。2027年1月1日確認）", "18,700円", "2027年1月1日"],
                     ["エアコンクリーニング清風", "13,200円", "18,700円", "2026年10月14日"],
                   ].map(([a, b, c, d], i) => (
                     <tr key={a} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
