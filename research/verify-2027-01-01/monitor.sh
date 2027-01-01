@@ -1,4 +1,5 @@
 #!/bin/bash
+# 1/1 練馬区・立川市は受付終了を反映したため外した（次回以降）
 # 12/29 松本市・荒川区（低所得）は 12/28 で受付期間終了のため外した（次回以降）
 # 12/27 焼津市（1/29まで）・草津市エコ・アクション・ポイント（停止中→再開の確認）を追加
 # 12/26 前橋市は12/25で受付終了のため外した。三鷹市・立川市・中央区を追加
@@ -28,11 +29,9 @@ itabashi https://www.city.itabashi.tokyo.jp/bousai/kankyo/carbon/1065216.html
 sapporo https://www.city.sapporo.jp/s076/180654.html
 ota https://www.city.ota.tokyo.jp/seikatsu/fukushi/shien/eaconjosei.html
 nakano https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/hogo/teishotokueakonnjoseiR8.html
-nerima https://www.city.nerima.tokyo.jp/kurashi/jinken/komatta/airconjosei.html
 isesaki https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/sumai_seikatsu/hojokin_joseikin/22129.html
 machida https://www.city.machida.tokyo.jp/kurashi/kurashisoudan/engo/eakonnzyosei.html
 mitaka https://www.city.mitaka.lg.jp/c_service/119/119612.html
-tachikawa https://www.city.tachikawa.lg.jp/kenko/seikatsu/1026874.html
 chuo https://www.city.chuo.lg.jp/a0019/kenkouiryou/fukushiippan/seikatsushien/airconjosei.html
 yaizu https://www.city.yaizu.lg.jp/health-welfare/nursing-care/senior/aircon-hojo.html
 kusatsu https://www.city.kusatsu.shiga.jp/kurashi/kankyo/ondanka/ecoactionpoint.html
