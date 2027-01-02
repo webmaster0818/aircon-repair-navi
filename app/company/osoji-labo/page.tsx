@@ -210,7 +210,7 @@ export default function Page() {
                   ].map((r) => (
                     <tr key={r[0]}>
                       {r.map((v, i) => (
-                        <td key={i} className={`border border-slate-300 px-3 py-2 ${i === 0 ? "font-semibold" : "whitespace-nowrap"}`}>{v}</td>
+                        <td key={i} className={`border border-slate-300 px-3 py-2 ${i === 0 ? "font-semibold min-w-[8rem]" : "whitespace-nowrap"}`}>{v}</td>
                       ))}
                     </tr>
                   ))}
