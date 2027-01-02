@@ -10,28 +10,45 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/lifespan/" },
 };
 
-const UPDATED = "2026年10月25日";
+const UPDATED = "2027年1月2日";
+
+// 内閣府 消費動向調査 2026年3月実施分 時系列表（ルームエアコン）2027-01-02 に PDF で照合
+const trend: [string, string, string][] = [
+  ["2005年", "10.3年", "57.7%"],
+  ["2010年", "11.7年", "61.8%"],
+  ["2015年", "10.7年", "58.4%"],
+  ["2017年", "13.6年", "65.2%"],
+  ["2018年", "13.5年", "70.2%"],
+  ["2019年", "14.1年", "70.5%"],
+  ["2020年", "13.7年", "68.1%"],
+  ["2021年", "13.2年", "65.3%"],
+  ["2022年", "13.7年", "67.9%"],
+  ["2023年", "13.6年", "65.1%"],
+  ["2024年", "14.1年", "70.8%"],
+  ["2025年", "14.2年", "72.1%"],
+  ["2026年", "13.4年", "66.6%"],
+];
 
 const faqs = [
   {
     q: "エアコンの寿命は何年ですか？",
-    a: "目安は2つあります。安全に使用できる設計上の目安である「標準使用期間」は、多くのメーカーで10年とされています（本体のシールに表示・パナソニック公式解説、2026年10月25日確認）。一方、実際の使用年数は、内閣府の消費動向調査（2026年3月調査）で平均13.4年です。公的統計と公式の情報からは、10年が点検・買い替えを検討する目安であり、平均では13年以上使用されているといえます。",
+    a: "目安は2つあります。安全に使用できる設計上の目安である「標準使用期間」は、多くのメーカーで10年とされています（本体のシールに表示・パナソニック公式解説、2027年1月2日確認）。一方、実際の使用年数は、内閣府の消費動向調査（2026年3月調査）で平均13.4年です。公的統計と公式の情報からは、10年が点検・買い替えを検討する目安であり、平均では13年以上使用されているといえます。",
   },
   {
     q: "10年を超えたエアコンは修理できますか？",
-    a: "修理できる場合とできない場合があります。メーカーは修理用部品の保有期間（製造打ち切り後おおむね10年）を定めており、この期間を過ぎると部品の在庫がなく、修理を受け付けてもらえない場合があります（パナソニック公式「補修用性能部品の保有期間」でエアコンは10年・2026年10月25日確認）。製造から10年前後の機種は、修理を依頼する前にメーカーの部品の保有状況をご確認ください。",
+    a: "修理できる場合とできない場合があります。メーカーは修理用部品の保有期間（製造打ち切り後おおむね10年）を定めており、この期間を過ぎると部品の在庫がなく、修理を受け付けてもらえない場合があります（パナソニック公式「補修用性能部品の保有期間」でエアコンは10年・2027年1月2日確認）。製造から10年前後の機種は、修理を依頼する前にメーカーの部品の保有状況をご確認ください。",
   },
   {
     q: "寿命のサインにはどんな症状がありますか？",
-    a: "冷えない・暖まらない、水漏れ、異音、異臭、勝手に止まる・動かない、エラーコードの頻発などが挙げられます。ただし、これらの症状は経年劣化以外（フィルターの汚れ・ドレンの詰まり・リモコンの電池など）が原因であることも多く、症状ごとにご自身で確認できる切り分けの手順があります。当サイトの症状別ページでは、メーカー公式FAQにもとづく確認手順と修理費用の目安をご説明しています。",
+    a: "パナソニックは、故障のサインとして、冷えない・暖まらない、気になる異音、嫌なニオイ、室内機からの水漏れ、ブレーカーが落ちることを挙げています（2027年1月2日確認）。ただし、霜取り運転、エアフィルターの目詰まり、室外機まわりの障害物でも似た症状が出るため、修理や買い替えの前にご確認ください。当サイトの症状別ページでは、確認手順と修理費用の目安をご説明しています。",
   },
   {
     q: "修理と買い替えは、どちらを選ぶべきですか？",
-    a: "当サイトでは、「修理費と買い替え費用の比較」と「製造から10年を超えているかどうか」の2点で判断することをおすすめしています（公的な基準ではなく、当サイトの目安です）。10年を超える機種は、部品保有期間の終了に加え、修理しても他の部品が続けて故障する可能性があります。一方、保証期間内や購入から数年以内であれば、修理が基本となります。詳しくは、修理と買い替えの判断ガイドで、メーカー公式の修理目安額とあわせてご説明しています。",
+    a: "当サイトでは、「修理費と買い替え費用の比較」と「製造から10年を超えているかどうか」の2点で判断することをおすすめしています（公的な基準ではなく、当サイトの目安です）。10年を超える機種は、部品がなく修理できない場合があるため、先に部品の有無をご確認ください。一方、保証期間内や購入から数年以内であれば、修理が基本となります。詳しくは、修理と買い替えの判断ガイドで、メーカー公式の修理目安額とあわせてご説明しています。",
   },
   {
     q: "エアコンの寿命を延ばす方法はありますか？",
-    a: "フィルターのこまめな清掃と、室外機の吹き出し口をふさがない設置が基本です。フィルターの目詰まりは風量の低下や水漏れ・冷えの悪化につながり、機器に余分な負荷をかけます。内部の熱交換器やファンの汚れはご家庭では落としきれないため、汚れや臭いが気になる場合は、分解洗浄（エアコンクリーニング）もご検討ください。",
+    a: "フィルターのこまめな清掃と、室外機の吹き出し口をふさがない設置が基本です。パナソニックは、フィルターにホコリがつくと風の通りが悪くなり冷暖房の効きに影響すること、室外機のまわりが障害物でふさがれるとムダに電力を消費したり効きが弱くなったりすることを案内しています（2027年1月2日確認）。これらの手入れで寿命が何年延びるかを示した公的な数値は、当サイトでは確認できていません。内部の洗浄には専門知識が必要なため、汚れや臭いが気になる場合は、分解洗浄（エアコンクリーニング）もご検討ください。",
   },
 ];
 
@@ -56,7 +73,7 @@ export default function LifespanPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-10-25">最終更新：{UPDATED}</time>
+            <time dateTime="2027-01-02">最終更新：{UPDATED}</time>
           </div>
         </header>
 
@@ -86,7 +103,7 @@ export default function LifespanPage() {
               エアコン本体に貼ってあるシールなどの表示で確認できます（{UPDATED}確認）。
             </p>
             <p className="text-sm leading-7 text-slate-700">
-              この期間を超えてすぐに故障するわけではありませんが、経済産業省の長期使用製品安全表示制度では、標準使用期間を超えて使用すると経年劣化による発火・けが等の事故に至るおそれがあるとされています。そのため、
+              この期間を超えてすぐに故障するわけではありませんが、エアコンは長期使用製品安全表示制度の対象で、パナソニックは「長期にわたりお使いいただくと発火・けが等の事故に至るおそれがありますので、音やにおいなど製品の変化にご注意ください」と案内しています（{UPDATED}確認）。そのため、
               10年を超えた機種は、不調の兆候を放置しないことが重要です。
             </p>
           </section>
@@ -94,7 +111,7 @@ export default function LifespanPage() {
           <section id="actual" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">「13.4年」の根拠：公的統計の平均使用年数</h2>
             <div className="overflow-x-auto">
-              <table className="w-full border-collapse text-sm">
+              <table className="w-full border-collapse text-sm min-w-[560px]">
                 <thead>
                   <tr>
                     <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">指標</th>
@@ -116,10 +133,35 @@ export default function LifespanPage() {
                 </tbody>
               </table>
             </div>
+            <h3 className="text-lg font-bold text-slate-900 mt-8 mb-3">平均使用年数の推移（2005年〜2026年）</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm">
+                <thead>
+                  <tr>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">調査時期（各年3月）</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2 whitespace-nowrap">平均使用年数</th>
+                    <th className="border border-slate-300 bg-slate-100 px-3 py-2">買替え理由が「故障」</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {trend.map(([y, n, k]) => (
+                    <tr key={y}>
+                      <td className="border border-slate-300 px-3 py-2 whitespace-nowrap">{y}</td>
+                      <td className="border border-slate-300 px-3 py-2 whitespace-nowrap font-semibold text-slate-900">{n}</td>
+                      <td className="border border-slate-300 px-3 py-2 whitespace-nowrap">{k}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs leading-6 text-slate-500">出典：内閣府「消費動向調査」（令和8（2026）年3月実施分）の時系列表から当サイトが抜粋（二人以上の世帯・{UPDATED}確認）</p>
             <p className="mt-3 text-sm leading-7 text-slate-700">
-              実際には、故障するまで使用する方が多数を占めています。ただし、夏の最盛期に突然故障した場合は、修理・買い替え工事ともに混み合い、
-              <Link href="/guide/busy-season/" className="text-sky-600 underline underline-offset-2">繁忙期は日数がかかります</Link>。
-              10年を超えた機種は、シーズン前の試運転で不調の兆候がないかを確認しておくことをおすすめします。
+              2005年の10.3年と比べると、2026年は3.1年長くなっています。2017年以降は13.2年〜14.2年の範囲で推移し、直近の2026年は前年の14.2年から0.8年短くなりました。
+              なお、この平均は<strong>買い替えをした世帯だけを対象に計算された年数</strong>で、現在使用中のエアコンは含まれません。「13.4年までは故障しない」という意味ではないため、ご注意ください。
+            </p>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              買い替えをした世帯の約3分の2は、故障を理由に挙げています。製品評価技術基盤機構（NITE）は、本格的な暑さを迎える頃には点検・修理の依頼が集中し、不具合が見つかってもすぐに対応できない場合があるとして、6月中までに試運転を行うよう呼びかけています。
+              10年を超えた機種は、シーズン前の<Link href="/guide/test-run/" className="text-sky-600 underline underline-offset-2">試運転</Link>で不調の兆候がないかを確認しておくことをおすすめします。
             </p>
           </section>
 
@@ -137,8 +179,10 @@ export default function LifespanPage() {
           <section id="signs" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">寿命が疑われる場合の症状別の切り分け</h2>
             <p className="text-sm leading-7 text-slate-700 mb-4">
-              使用年数が長い場合でも、実際にはフィルターの汚れやドレンの詰まりなど、<strong>買い替えを必要としない原因</strong>であることが少なくありません。
-              当サイトでは、症状ごとにメーカー公式FAQにもとづく確認手順を掲載しています。
+              パナソニックは、故障のサインとして「冷えない、暖まらない」「気になる異音」「嫌なニオイ」「室内機からの水漏れ」「ブレーカーが落ちる」を挙げています。
+              一方で、修理や買い替えの前に、<strong>霜取り運転・エアフィルターの目詰まり・室外機まわりの障害物</strong>を確認するよう案内しています（{UPDATED}確認）。これらは故障と間違えやすい症状です。
+              ブレーカーが落ちる場合は、ショートや漏電の可能性があるため、使用を中止してください。
+              当サイトでは、症状ごとの確認手順を次のページに掲載しています。
             </p>
             <div className="grid sm:grid-cols-2 gap-3">
               {[
@@ -177,7 +221,7 @@ export default function LifespanPage() {
                   </tr>
                   <tr>
                     <td className="border border-slate-300 px-3 py-2 font-semibold whitespace-nowrap">製造から10年超</td>
-                    <td className="border border-slate-300 px-3 py-2 leading-7">部品保有期間の終了や連続した故障のリスクがあるため、買い替えが有利です。省エネ性能の向上もあわせてご考慮ください</td>
+                    <td className="border border-slate-300 px-3 py-2 leading-7">部品がなく修理できない場合があるため、先に型番を伝えて部品の有無を確認し、買い替えの見積もりとあわせてご検討ください（当サイトの目安です）</td>
                   </tr>
                 </tbody>
               </table>
@@ -203,12 +247,12 @@ export default function LifespanPage() {
           <section id="last" className="scroll-mt-24 pb-4">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">出典・注記</h2>
             <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-sm leading-7 text-slate-600">
-              <ul className="space-y-1">
-                <li>・パナソニック公式「エアコンの買い替え時はいつ？」：設計上の標準使用期間10年・部品保有期間・消費動向調査の引用値（{UPDATED}確認）</li>
-                <li>・内閣府「消費動向調査」（令和8（2026）年3月実施分）：ルームエアコンの平均使用年数13.4年・買替え理由 故障66.6%（{UPDATED}確認）</li>
-                <li>・パナソニック公式「補修用性能部品の保有期間」：エアコン10年（{UPDATED}確認）</li>
-                <li>・経済産業省「長期使用製品安全表示制度」（{UPDATED}確認）</li>
-                <li>・平均使用年数の最新値：内閣府の公表資料（調査年により変動）</li>
+              <ul className="space-y-1 break-all">
+                <li>・パナソニック公式「エアコンの買い替え時はいつ？」：設計上の標準使用期間10年・故障のサイン・故障と間違えやすい症状（{UPDATED}確認）https://panasonic.jp/aircon/contents/replacement.html</li>
+                <li>・内閣府「消費動向調査」（令和8（2026）年3月実施分）：第5表（平均使用年数・買替え理由）と2005年以降の推移（{UPDATED}確認）https://www.esri.cao.go.jp/jp/stat/shouhi/honbun202603.pdf</li>
+                <li>・パナソニック公式「補修用性能部品の保有期間」：エアコン10年（{UPDATED}確認）https://panasonic.jp/support/repair/warranty.html</li>
+                <li>・パナソニック公式「エアコン サポート」：長期使用製品安全表示制度・経年劣化に係る注意（{UPDATED}確認）https://panasonic.jp/aircon/support.html</li>
+                <li>・製品評価技術基盤機構（NITE）「ひと手間で！事故も熱中症も未然防止！」（2026年5月28日発表・{UPDATED}確認）https://www.nite.go.jp/jiko/chuikanki/press/2026fy/prs260528.html</li>
               </ul>
             </div>
           </section>

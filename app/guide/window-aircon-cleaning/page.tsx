@@ -10,28 +10,28 @@ export const metadata: Metadata = {
   alternates: { canonical: "/guide/window-aircon-cleaning/" },
 };
 
-const UPDATED = "2026年12月4日";
+const UPDATED = "2027年1月2日";
 
 const faqs = [
   {
     q: "窓用エアコンのクリーニングはいくらですか？",
-    a: "公式サイトに窓用エアコンの料金を掲載している業者では、エーシーサーブ（福岡市）が1台16,500円、アースクリーン（埼玉県草加市）が1台19,800円です（いずれも税込・2026年12月4日確認）。作業時間はどちらも2時間前後としています。",
+    a: "公式サイトに窓用エアコンの料金を掲載している業者では、エーシーサーブ（福岡市）が1台16,500円、アースクリーン（埼玉県草加市）が1台19,800円です（いずれも税込・2027年1月2日確認）。作業時間はどちらも2時間前後としています。",
   },
   {
     q: "大手のクリーニング会社に頼めますか？",
-    a: "おそうじ本舗は「床置きタイプ、ウィンドウタイプは対応できません」、カジタクは対象外として「ウィンドウエアコン」を明記しています（2026年12月4日確認）。パナソニックのエアコンクリーニングも「家庭用エアコン壁掛けタイプのみ対応」です。窓用は、対応を明記している専門業者に依頼するのが確実です。",
+    a: "おそうじ本舗は「床置きタイプ、ウィンドウタイプは対応できません」、カジタクは対象外として「ウィンドウエアコン」を明記しています（おそうじ本舗は2026年12月4日、カジタクは2027年1月2日確認）。パナソニックのエアコンクリーニングも「家庭用エアコン壁掛けタイプのみ対応」です。窓用は、対応を明記している専門業者に依頼するのが確実です。",
   },
   {
     q: "市販の洗浄スプレーで自分で掃除してもよいですか？",
-    a: "窓用エアコンのメーカーであるコロナは、エアコン内部の洗浄はお客様ご自身でなさらないよう案内しています。誤った洗浄剤の選定・使用方法で樹脂部分が破損したり水もれの原因になるほか、洗浄剤が電気部品やモーターにかかると故障や発煙・発火の原因になるためです（2026年12月4日確認）。",
+    a: "窓用エアコンのメーカーであるコロナは、エアコン内部の洗浄はお客様ご自身でなさらないよう案内しています。誤った洗浄剤の選定・使用方法で樹脂部分が破損したり水もれの原因になるほか、洗浄剤が電気部品やモーターにかかると故障や発煙・発火の原因になるためです（2027年1月2日確認）。",
   },
   {
     q: "シーズンオフにはどのようなお手入れをすればよいですか？",
-    a: "コロナの公式FAQでは、冷房シーズン終了後など長期間使わないときは、内部乾燥運転で内部をよく乾燥させ、終了後に電源プラグを抜き、エアフィルタを掃除してもとどおりに取り付け、リモコンの電池を外して保管するよう案内しています（2026年12月4日確認）。",
+    a: "コロナの公式FAQでは、冷房シーズン終了後など長期間使わないときは、内部乾燥運転で内部をよく乾燥させ、終了後に電源プラグを抜き、エアフィルタを掃除してもとどおりに取り付け、リモコンの電池を外して保管するよう案内しています（2027年1月2日確認）。",
   },
   {
     q: "古い窓用エアコンでもクリーニングしてもらえますか？",
-    a: "アースクリーンは、機種・年式・設置状況により作業できない場合があるとし、型番や本体写真を送ると対応できる機種か確認するとしています（2026年12月4日確認）。依頼前に本体の型番シールを確認しておくと、やり取りが早くなります。",
+    a: "アースクリーンは、機種・年式・設置状況により作業できない場合があるとし、型番や本体写真を送ると対応できる機種か確認するとしています（2027年1月2日確認）。依頼前に本体の型番シールを確認しておくと、やり取りが早くなります。",
   },
 ];
 
@@ -74,15 +74,15 @@ export default function WindowAirconCleaningPage() {
           <div className="mt-4 flex items-center gap-3 text-sm text-slate-500">
             <span>エアコン修理ナビ編集部</span>
             <span className="text-slate-300">|</span>
-            <time dateTime="2026-12-04">最終更新：{UPDATED}</time>
+            <time dateTime="2027-01-02">最終更新：{UPDATED}</time>
           </div>
         </header>
 
         <div className="max-w-3xl mx-auto px-5 pt-4">
           <p className="text-[1.05rem] leading-8 text-slate-700">
-            窓用（ウインドウ）エアコンクリーニングの完全分解洗浄とはは、対応を明記している専門業者に依頼します。公式サイトに料金を掲載している業者では<strong className="font-semibold text-slate-900">1台16,500円〜19,800円（税込）</strong>です。
+            窓用（ウインドウ）エアコンのクリーニングは、対応を明記している専門業者に依頼します。公式サイトに料金を掲載している業者では<strong className="font-semibold text-slate-900">1台16,500円〜19,800円（税込）</strong>です。
             大手のハウスクリーニング会社には窓用を対象外としているところがあり、メーカーのコロナは内部を自分で洗浄しないよう案内しています。
-            当サイトでは{UPDATED}に、クリーニング各社とコロナの公式ページを確認し、依頼先と料金、自分でできるお手入れの範囲を整理しました。
+            当サイトでは{UPDATED}に、クリーニング各社とコロナの公式ページを確認し（おそうじ本舗とくらしのマーケットの記載は2026年12月4日時点）、依頼先と料金、自分でできるお手入れの範囲を整理しました。
           </p>
           <div className="mt-5 rounded-2xl border border-sky-200 bg-sky-50/70 p-5">
             <p className="font-bold text-sky-900 mb-2">要点（{UPDATED}確認）</p>
@@ -120,7 +120,7 @@ export default function WindowAirconCleaningPage() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-2 text-xs leading-6 text-slate-400">出典：エーシーサーブ「窓用エアコンクリーニング」「エアコンクリーニング料金」・アースクリーン「窓用エアコンクリーニングの完全分解洗浄とは」（{UPDATED}確認）</p>
+            <p className="mt-2 text-xs leading-6 text-slate-400">出典：エーシーサーブ「窓用エアコンクリーニング」「エアコンクリーニング料金」・アースクリーン「窓用エアコンの分解クリーニング」（{UPDATED}確認）</p>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               アースクリーンは、窓用エアコンは構造や取り外し方が異なるため、一般的なエアコンクリーニング業者では対応していない場合があると説明しています。
               同社の壁掛け（ノーマル）は11,000円で、窓用はそれより8,800円高い設定です。エーシーサーブは壁掛けと窓用を同じ16,500円としています（当サイトで同じ業者の料金どうしを比較）。
@@ -131,10 +131,10 @@ export default function WindowAirconCleaningPage() {
           <section id="not-supported" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-slate-900 border-l-4 border-sky-600 pl-4 mb-5">窓用を対象外としている主なサービス</h2>
             <ul className="space-y-3 text-sm leading-7 text-slate-700">
-              <li className="rounded-xl border border-slate-200 p-4"><span className="font-bold text-slate-900">おそうじ本舗</span>：「床置きタイプ、ウィンドウタイプは対応できません。」（注文時の注意事項）</li>
+              <li className="rounded-xl border border-slate-200 p-4"><span className="font-bold text-slate-900">おそうじ本舗</span>：「床置きタイプ、ウィンドウタイプは対応できません。」（注文時の注意事項・2026年12月4日確認）</li>
               <li className="rounded-xl border border-slate-200 p-4"><span className="font-bold text-slate-900">カジタク</span>：対象外として「ウィンドウエアコン」を明記</li>
               <li className="rounded-xl border border-slate-200 p-4"><span className="font-bold text-slate-900">パナソニック（会員向けエアコンクリーニング）</span>：「家庭用エアコン壁掛けタイプのみ対応」</li>
-              <li className="rounded-xl border border-slate-200 p-4"><span className="font-bold text-slate-900">くらしのマーケット</span>：エアコンクリーニングのカテゴリは壁掛けと天井埋込のみで、窓用の相場表示はありません（窓用に対応する店舗は、店舗ごとの説明で確認が必要です）</li>
+              <li className="rounded-xl border border-slate-200 p-4"><span className="font-bold text-slate-900">くらしのマーケット</span>：エアコンクリーニングのカテゴリは壁掛けと天井埋込のみで、窓用の相場表示はありません（2026年12月4日確認。窓用に対応する店舗は、店舗ごとの説明で確認が必要です）</li>
             </ul>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               床置きエアコンも同じように対象外とする大手が多く、料金は<Link href="/guide/floor-standing-cleaning/" className="text-sky-700 underline">床置きエアコンのクリーニング料金</Link>で比較しています。
@@ -173,12 +173,12 @@ export default function WindowAirconCleaningPage() {
             <ul className="list-disc pl-6 space-y-1 text-xs leading-6 text-slate-500 break-all">
               <li>エーシーサーブ「窓用エアコンクリーニング」https://acsave.biz/plan/windowac/</li>
               <li>エーシーサーブ「エアコンクリーニング料金」https://acsave.biz/plan/ac-price/</li>
-              <li>アースクリーン「窓用エアコンクリーニングの完全分解洗浄とは」https://housecleaning-earthclean.com/window-airconditioner/</li>
+              <li>アースクリーン「窓用エアコンの分解クリーニング」https://housecleaning-earthclean.com/window-airconditioner/</li>
               <li>アースクリーン「料金表」https://housecleaning-earthclean.com/price/</li>
-              <li>おそうじ本舗「エアコンクリーニング（壁掛け）」https://www.osoujihonpo.com/house-cleaning/aircon/wall/</li>
+              <li>おそうじ本舗「エアコンクリーニング（壁掛け）」https://www.osoujihonpo.com/house-cleaning/aircon/wall/（2026年12月4日確認）</li>
               <li>カジタク「エアコンクリーニング」https://www.kajitaku.com/house-cleaning/airconditioner/</li>
               <li>パナソニック「エアコンクリーニング」https://panasonic.jp/membership/cleaning/aircon.html</li>
-              <li>くらしのマーケット「エアコンクリーニング」https://curama.jp/aircon/</li>
+              <li>くらしのマーケット「エアコンクリーニング」https://curama.jp/aircon/（2026年12月4日確認）</li>
               <li>コロナ「市販の洗浄剤でエアコン内部のお手入れはできますか？」https://www.corona.co.jp/support/faq/2486.html</li>
               <li>コロナ「冷房シーズン終了後など長期間使わないときはどのようにすればよいですか」https://www.corona.co.jp/support/faq/2487.html</li>
             </ul>

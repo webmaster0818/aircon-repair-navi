@@ -128,7 +128,7 @@ export default function FloorStandingCleaningPage() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-2 text-xs leading-6 text-slate-400">出典：おそうじ革命「家庭用床置き型エアコンクリーニング」「料金表」・アースクリーン「床置きエアコンクリーニングの完全分解洗浄とは」「料金表」（{UPDATED}確認）</p>
+            <p className="mt-2 text-xs leading-6 text-slate-400">出典：おそうじ革命「家庭用床置き型エアコンクリーニング」「料金表」・アースクリーン「床置きエアコンの分解クリーニング」「料金表」（{UPDATED}確認）</p>
             <p className="mt-4 text-sm leading-7 text-slate-700">
               壁掛け（お掃除機能なし）との差は、おそうじ革命で4,320円、アースクリーンで11,000円です（当サイトで同じ業者の1台目の料金どうしを比較）。
               アースクリーンは「種類の違うエアコンには、2台目の料金は適用されません」としており、壁掛けと床置きを同時に頼む場合は2台目割引の対象外になります。
@@ -183,7 +183,7 @@ export default function FloorStandingCleaningPage() {
               <li>おそうじ革命「家庭用床置き型エアコンクリーニング」https://www.osoujikakumei.jp/aircon-cleaning/floor-residential</li>
               <li>おそうじ革命「業務用床置き型エアコンクリーニング」https://www.osoujikakumei.jp/aircon-cleaning/floor-business</li>
               <li>おそうじ革命「料金表」https://www.osoujikakumei.jp/price/</li>
-              <li>アースクリーン「床置きエアコンクリーニングの完全分解洗浄とは」https://housecleaning-earthclean.com/floor-standing-ac-cleaning/</li>
+              <li>アースクリーン「床置きエアコンの分解クリーニング」https://housecleaning-earthclean.com/floor-standing-ac-cleaning/</li>
               <li>アースクリーン「料金表」https://housecleaning-earthclean.com/price/</li>
               <li>おそうじ本舗「エアコンクリーニング（壁掛け）」https://www.osoujihonpo.com/house-cleaning/aircon/wall/</li>
               <li>カジタク「エアコンクリーニング」https://www.kajitaku.com/house-cleaning/airconditioner/</li>
